@@ -120,6 +120,26 @@
     "slug": "kicillof-y-alak-reinauguraron-el-teatro-municipal-coliseo-podesta-de-la-plata"
   },
   {
+    "titulo": "SE MONTARÁ UNA NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
+    "descripcion": "Lanús Gobierno informa que el lunes 30 de noviembre, miércoles 2 y viernes 4 de diciembre, de 13:30 a 16:30, se desarrollarán nuevas jornadas del tradicional Paseo de Compras 25 de Mayo, ubicado en Santiago Plaul N° 3201, en Lanús Oeste.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/jpeg-9f2vR.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4700-se-montara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo",
+    "fecha": "2026-11-28",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "se-montara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo"
+  },
+  {
+    "titulo": "NUEVA JORNADA DEL QUIRÓFANO MÓVIL EN EL PARQUE MUNICIPAL GENERAL SAN MARTÍN",
+    "descripcion": "Lanús Gobierno informa que el lunes 30 de noviembre, a partir de las 9 y hasta agotar cupos, se otorgarán nuevos turnos presenciales para efectuar castraciones gratuitas de perros y gatos en el Quirófano Móvil emplazado en el Parque Municipal General San Martín, situado en Coronel Sayos N° 2302, en Valentín Alsina.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/img-20260112-124128-569-Zm6mC.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4699-nueva-jornada-del-quirofano-movil-en-el-parque-municipal-general-san-martin",
+    "fecha": "2026-11-28",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "nueva-jornada-del-quirofano-movil-en-el-parque-municipal-general-san-martin"
+  },
+  {
     "titulo": "SIGUEN LAS JORNADAS DE AUTOCUIDADO \"LANÚS SE PREPARA\" EN VALENTÍN ALSINA",
     "descripcion": "Lanús Gobierno realizará una nueva edición de las Jornadas de Autocuidado “Lanús se prepara para afrontar riesgos climatológicos” este lunes 30 de noviembre, a las 19, en el Club Sportivo Campos (Sdor. F. Quindimil N° 3899, Valentín Alsina) con la finalidad de brindar herramientas y conocimientos a la ciudadanía para evitar situaciones de riesgo y actuar con efectividad ante posibles emergencias.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-27-at-45737-pm-1-HLgTb.jpeg",
@@ -188,26 +208,6 @@
     "volanta": "Salud",
     "fuente": "lanus",
     "slug": "se-desarrollara-una-nueva-edicion-del-punto-de-castracion-itinerante-en-lanus-oeste"
-  },
-  {
-    "titulo": "CONTINÚA EL AVANCE DEL PLAN DE PAVIMENTACIÓN EN VALENTÍN ALSINA",
-    "descripcion": "Lanús Gobierno sigue con la ejecución del Plan de Pavimentación 2024- 2027 en diferentes barrios del distrito, con financiamiento 100% municipal, cuyo propósito es mejorar la circulación vehicular y peatonal, la seguridad vial y la calidad de vida de las y los lanusenses.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/continua-el-avance-del-plan-de-pavimentacion-en-valentin-alsina-1-Vl3cq.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4691-continua-el-avance-del-plan-de-pavimentacion-en-valentin-alsina",
-    "fecha": "2026-11-25",
-    "volanta": "Obras Públicas",
-    "fuente": "lanus",
-    "slug": "continua-el-avance-del-plan-de-pavimentacion-en-valentin-alsina"
-  },
-  {
-    "titulo": "LLEGA UN NUEVO OPERATIVO DE “SÁBADOS DE SALUD EN EL BARRIO” A LANÚS ESTE",
-    "descripcion": "Lanús Gobierno realizará este sábado 28 de noviembre, de 10 a 14, otra jornada del operativo “Sábados de Salud en el Barrio” en la intersección de la avenida 9 de Julio y 29 de Septiembre, en Lanús Este, con el objetivo de facilitar el acceso de las ciudadanas y los ciudadanos al sistema de salud municipal.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-25-at-34726-pm-jfdAR.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4689-llega-un-nuevo-operativo-de-sabados-de-salud-en-el-barrio-a-lanus-este",
-    "fecha": "2026-11-25",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "llega-un-nuevo-operativo-de-sabados-de-salud-en-el-barrio-a-lanus-este"
   },
   {
     "titulo": "Avellaneda lanzó una licitación pública para incorporar cámaras corporales portátiles para su Policía Municipal",
@@ -330,6 +330,56 @@
     "slug": "la-intendenta-sierra-superviso-el-entrenamiento-de-la-policia-municipal-de-avellaneda"
   },
   {
+    "titulo": "9 DE ABRIL: DOS DETENIDOS POR VENTA DE DROGAS",
+    "descripcion": "Tras una extensa investigación, la Policía de la Provincia de Buenos Aires logró la detención de dos personas acusadas de comercializar estupefacientes en la localidad de 9 de Abril. El operativo se inició a raíz de las denuncias de vecinas y vecinos del barrio, y las tareas de inteligencia incluyeron observaciones encubiertas, filmaciones y el seguimiento de vendedores y compradores mediante el análisis de cámaras de seguridad particulares y del Centro Operativo de Monitoreo (COM) de Esteban Echeverría. Con las pruebas reunidas, la Justicia ordenó un allanamiento en el lugar señalado como punto de venta de drogas, una vivienda ubicada en 9 de Abril. El mismo dio como resultado la detención de dos personas y el secuestro de 500 envoltorios con clorhidrato de cocaína, 450 envoltorios y un trozo compacto de pasta base, siete sobres que contenían &#8220;Tusi&#8221;, siete teléfonos celulares, un revólver calibre 32 con municiones, otro revólver calibre 38 con municiones, una pistola calibre 22, una pistola calibre 380, una escopeta calibre 16 y $450.000 en efectivo. Los dos aprehendidos, conocidos en el barrio por su alto grado de peligrosidad y por amedrentar a los compradores con armas de fuego, fueron derivados a la Comisaría 3° de Transradio, quedando a disposición de la UFIJ N° 14 del Departamento Judicial de Lomas de Zamora. El Centro Operativo de Monitoreo municipal cuenta actualmente con 1.783 cámaras fijas y domos de 360 grados en funcionamiento durante las 24 horas.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/9-de-abril-dos-detenidos-por-venta-de-drogas/",
+    "fecha": "2026-11-28",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "9-de-abril-dos-detenidos-por-venta-de-drogas"
+  },
+  {
+    "titulo": "FERNANDO GRAY SE REUNIÓ CON LAS AUTORIDADES DEL CLUB PORTUGUÉS",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, mantuvo un encuentro con las autoridades del Club Portugués, ubicado en Canning, en el marco del 48º aniversario de la institución. “Desde el Municipio seguimos acompañando el crecimiento de las instituciones de nuestro distrito, que cumplen un rol fundamental en la comunidad. Es importante contribuir a su desarrollo y a la generación de nuevos espacios para el deporte y la cultura”, expresó Fernando Gray, quien estuvo acompañado por la directora general de Colectividades, María Oliva; el presidente del club, Juan Manuel Dias Da Silva; y el vicepresidente, Horacio Manuel de Magalhaes. Durante la reunión dialogaron sobre los proyectos de la institución para ampliar las propuestas deportivas y promover la cultura y la historia de la comunidad portuguesa en Esteban Echeverría. Además, el intendente hizo entrega de materiales para la construcción de dos nuevos baños para la entidad. Con 48 años de trayectoria en el distrito, el Club Portugués desarrolla actividades deportivas, recreativas y culturales, y constituye un espacio de encuentro para la comunidad.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-se-reuni-con-las-autoridades-del-club-portugus/",
+    "fecha": "2026-11-28",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-se-reunio-con-las-autoridades-del-club-portugues"
+  },
+  {
+    "titulo": "FERNANDO GRAY PARTICIPÓ DE LA PRESENTACIÓN DEL LIBRO DE GUSTAVO SYLVESTRE: “EL MUNDO QUE NOS QUEDA: LEGADO POLÍTICO Y SOCIAL DEL PAPA FRANCISCO”",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, participó de la presentación del libro “El mundo que nos queda: legado político y social del papa Francisco”, del periodista Gustavo Sylvestre. El encuentro se realizó en el Salón de los Espejos del Polo Judicial de Monte Grande. “Francisco nos dejó un legado enorme, con la justicia social como uno de los pilares centrales de su pensamiento. Nos enseñó que la política debe estar al servicio de quienes más lo necesitan y que nuestra responsabilidad es trabajar por una sociedad más justa”, expresó el jefe comunal, acompañado por el secretario de Cultura, Alejandro Correa; el subsecretario de Comunicación, Fernando Pazos; y vecinas y vecinos del distrito. Luego, le hizo entrega de un mate como obsequio al periodista para homenajear su visita. Por su parte, Gustavo Sylvestre recordó su encuentro y sus intercambios epistolares con el Papa y destacó su capacidad de reflexión política: “El Papa era una persona con mucha humanidad. Tenía una picardía política para hablar de ciertas cosas. Cuando le consulté cómo se combatía la crueldad de la derecha, me respondió: ‘Con justicia social’. Él nos dio la herramienta perfecta”. La obra propone un recorrido por el pensamiento, la mirada geopolítica y el compromiso social del sumo pontífice oriundo de Argentina. Además, se realizó una charla abierta con el público, en la que Sylvestre reflexionó sobre los principales ejes del libro y la vigencia del mensaje de Francisco.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-participo-de-la-presentacion-del-libro-de-gustavo-sylvestre-el-mundo-que-nos-queda-legado-politico-y-social-del-papa-francisco/",
+    "fecha": "2026-11-28",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-participo-de-la-presentacion-del-libro-de-gustavo-sylvestre-el-mundo-que-nos-queda-legado-politico-y-social-del-papa-francisco"
+  },
+  {
+    "titulo": "FERNANDO GRAY PARTICIPÓ DEL 60° ANIVERSARIO DEL JARDÍN DE INFANTES N° 905 “JUANA PAULA MANSO” DE LUIS GUILLÓN",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, participó de la celebración por el 60° aniversario del Jardín de Infantes N° 905 “Juana Paula Manso”, de Luis Guillón. “Es una alegría acompañar a esta comunidad educativa en sus 60 años de trayectoria. Quiero reconocer el compromiso de quienes trabajan diariamente en la formación y el cuidado de las niñas y los niños, y destacar la importancia de estos espacios en la educación y el desarrollo de nuestra comunidad”, expresó Fernando Gray, acompañado por el presidente del Consejo Escolar, David de Lio; la jefa distrital de Educación de la Provincia de Buenos Aires, Lucía Ibarra; la inspectora de nivel inicial, Valeria García; y la directora de Entidades Intermedias, Micaela Lagrotta; además de la directora del jardín, Josefina Medina y la vicedirectora, Liliana Zalazar. Durante el encuentro, el intendente descubrió una placa conmemorativa y otorgó un aporte destinado a colaborar con los gastos que ocasionarán la compra de juegos de parque y elementos de pinturería. El Jardín de Infantes N° 905 cumple seis décadas de trabajo educativo en Esteban Echeverría, brindando en la actualidad acompañamiento y formación a 268 niñas y niños de la comunidad de Luis Guillón.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-participo-del-60-aniversario-del-jardin-de-infantes-n-905-juana-paula-manso-de-luis-guillon/",
+    "fecha": "2026-11-28",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-participo-del-60-aniversario-del-jardin-de-infantes-n-905-juana-paula-manso-de-luis-guillon"
+  },
+  {
+    "titulo": "PROGRAMA OFTALMOLÓGICO ECHEverRÍA: EL MUNICIPIO ENTREGÓ LENTES A ESTUDIANTES DE LUIS GUILLÓN",
+    "descripcion": "Los equipos del Municipio de Esteban Echeverría, acompañados por la presidenta del Honorable Concejo Deliberante local, Valeria Bellizzi, llevaron adelante la entrega de 182 pares de lentes en instituciones educativas de Luis Guillón, en el marco del Programa Oftalmológico EcheVERría. En la Escuela Primaria N° 47 se otorgaron 81 anteojos, mientras que en la Escuela Secundaria N° 35 se entregaron un total de 101 pares de lentes a chicas y chicos con dificultades en la visión. Previamente, profesionales de la salud del Municipio asistieron a los establecimientos para realizar los controles de agudeza visual y determinar quiénes necesitaban los anteojos, los cuales fueron elegidos y entregados de forma totalmente gratuita a cada estudiante. El Programa Oftalmológico EcheVERría es una política del Gobierno local destinada a la detección, el diagnóstico y el tratamiento de los problemas de visión, con el objetivo de mejorar la salud, la calidad de vida y el desempeño escolar de las y los estudiantes, reafirmando el compromiso de estar siempre cerca de las familias echeverrianas. En lo que va de 2026, mediante este programa ya se entregaron 3.012 pares de anteojos.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/programa-oftalmologico-echeverria-el-municipio-entrego-lentes-a-estudiantes-de-luis-guillon/",
+    "fecha": "2026-11-28",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "programa-oftalmologico-echeverria-el-municipio-entrego-lentes-a-estudiantes-de-luis-guillon"
+  },
+  {
     "titulo": "LUIS GUILLÓN: EL MUNICIPIO REALIZÓ UN NUEVO OPERATIVO DE RECARGA DE GARRAFAS",
     "descripcion": "El Municipio de Esteban Echeverría llevó adelante un nuevo operativo de recarga de garrafas a precio accesible, en esta oportunidad en la plaza Colonia Monte Grande, en la localidad de Luis Guillón. Durante la jornada, las vecinas y los vecinos accedieron a la recarga del envase de 10 kg por $25.500, un valor inferior al que ofrece el mercado. Esta iniciativa forma parte de las políticas que impulsa el Municipio para facilitar el acceso a servicios esenciales y acompañar la economía de la comunidad.",
     "imagenUrl": null,
@@ -378,6 +428,26 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "continua-la-obra-de-repavimentacion-de-la-calle-juana-de-arco-en-canning"
+  },
+  {
+    "titulo": "CONTINÚA EL AVANCE DEL PLAN DE PAVIMENTACIÓN EN VALENTÍN ALSINA",
+    "descripcion": "Lanús Gobierno sigue con la ejecución del Plan de Pavimentación 2024- 2027 en diferentes barrios del distrito, con financiamiento 100% municipal, cuyo propósito es mejorar la circulación vehicular y peatonal, la seguridad vial y la calidad de vida de las y los lanusenses.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/continua-el-avance-del-plan-de-pavimentacion-en-valentin-alsina-1-Vl3cq.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4691-continua-el-avance-del-plan-de-pavimentacion-en-valentin-alsina",
+    "fecha": "2026-11-25",
+    "volanta": "Obras Públicas",
+    "fuente": "lanus",
+    "slug": "continua-el-avance-del-plan-de-pavimentacion-en-valentin-alsina"
+  },
+  {
+    "titulo": "LLEGA UN NUEVO OPERATIVO DE “SÁBADOS DE SALUD EN EL BARRIO” A LANÚS ESTE",
+    "descripcion": "Lanús Gobierno realizará este sábado 28 de noviembre, de 10 a 14, otra jornada del operativo “Sábados de Salud en el Barrio” en la intersección de la avenida 9 de Julio y 29 de Septiembre, en Lanús Este, con el objetivo de facilitar el acceso de las ciudadanas y los ciudadanos al sistema de salud municipal.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-25-at-34726-pm-jfdAR.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4689-llega-un-nuevo-operativo-de-sabados-de-salud-en-el-barrio-a-lanus-este",
+    "fecha": "2026-11-25",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "llega-un-nuevo-operativo-de-sabados-de-salud-en-el-barrio-a-lanus-este"
   },
   {
     "titulo": "LUIS GUILLÓN: NUEVO OPERATIVO DE RECARGA DE GARRAFAS A PRECIO ACCESIBLE",
