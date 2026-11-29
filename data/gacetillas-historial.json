@@ -120,12 +120,32 @@
     "slug": "kicillof-y-alak-reinauguraron-el-teatro-municipal-coliseo-podesta-de-la-plata"
   },
   {
+    "titulo": "JULIÁN ÁLVAREZ ENCABEZÓ EL ACTO POR EL 40° ANIVERSARIO DEL EMPLAZAMIENTO DEL AVIÓN EN HOMENAJE A LOS VETERANOS DE MALVINAS",
+    "descripcion": "El intendente de Lanús, Julián Álvarez, encabezó el acto en conmemoración al 40° aniversario del emplazamiento del avión F-86-F Sabre en homenaje a los Héroes de Malvinas, en la plazoleta ubicada en la intersección de la avenida Remedios de Escalada de San Martín y Concejal H. Noya, en Gerli, junto a miembros de la comunidad.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/julian-alvarez-en-el-400-aniversario-del-avion-homenaje-a-los-heroes-de-malvinas-2-M9vNj.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4702-julian-alvarez-encabezo-el-acto-por-el-400-aniversario-del-emplazamiento-del-avion-en-homenaje-a-los-veteranos-de-malvinas",
+    "fecha": "2026-11-29",
+    "volanta": "Institucional",
+    "fuente": "lanus",
+    "slug": "julian-alvarez-encabezo-el-acto-por-el-40-aniversario-del-emplazamiento-del-avion-en-homenaje-a-los-veteranos-de-malvinas"
+  },
+  {
+    "titulo": "SE VIENE UNA NUEVA EDICIÓN DEL OPERATIVO ¡AMBIENTE SÍ!",
+    "descripcion": "Lanús Gobierno informa que desde el lunes 30 de noviembre hasta el sábado 5 de diciembre se desarrollará una nueva edición del operativo ¡Ambiente Sí! en diferentes espacios públicos del distrito. La iniciativa permitirá que las vecinas y los vecinos acerquen materiales reciclables, retiren semillas de temporada y participen de acciones destinadas al cuidado del ambiente. Las postas funcionarán de lunes a viernes de 10 a 13 y el sábado de 10 a 17.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/foto-SJwAE.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4701-se-viene-una-nueva-edicion-del-operativo-ambiente-si",
+    "fecha": "2026-11-29",
+    "volanta": "Ambiente",
+    "fuente": "lanus",
+    "slug": "se-viene-una-nueva-edicion-del-operativo-ambiente-si"
+  },
+  {
     "titulo": "SE MONTARÁ UNA NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
     "descripcion": "Lanús Gobierno informa que el lunes 30 de noviembre, miércoles 2 y viernes 4 de diciembre, de 13:30 a 16:30, se desarrollarán nuevas jornadas del tradicional Paseo de Compras 25 de Mayo, ubicado en Santiago Plaul N° 3201, en Lanús Oeste.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/jpeg-9f2vR.jpeg",
     "urlNoticia": "https://www.lanus.gob.ar/noticias/4700-se-montara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo",
     "fecha": "2026-11-28",
-    "volanta": null,
+    "volanta": "Control Comunal",
     "fuente": "lanus",
     "slug": "se-montara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo"
   },
@@ -188,26 +208,6 @@
     "volanta": null,
     "fuente": "lanus",
     "slug": "feria-hecho-en-lanus-nuevas-jornadas-en-el-distrito"
-  },
-  {
-    "titulo": "JULIÁN ÁLVAREZ INAUGURÓ LA PRIMERA JORNADA DEL III CONGRESO DE SALUD DE LANÚS",
-    "descripcion": "El intendente de Lanús, Julián Álvarez, encabezó el acto de apertura de la primera jornada del III Congreso de Salud de Lanús (COSAL) que se hizo bajo el lema “Sostener lo construido para seguir transformando la salud en cada barrio” en el Auditorio Hugo del Carril del Palacio Municipal, donde aprovechó la ocasión para reconocer a cada uno de los actores del Sistema de Emergencias Local que trabajaron intensamente durante la explosión del viernes 13 de noviembre en Remedios de Escalada.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-26-at-160317-SIGRh.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4693-julian-alvarez-inauguro-la-primera-jornada-del-iii-congreso-de-salud-de-lanus",
-    "fecha": "2026-11-26",
-    "volanta": "Institucional",
-    "fuente": "lanus",
-    "slug": "julian-alvarez-inauguro-la-primera-jornada-del-iii-congreso-de-salud-de-lanus"
-  },
-  {
-    "titulo": "SE DESARROLLARÁ UNA NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE EN LANÚS OESTE",
-    "descripcion": "Lanús Gobierno informa que el viernes 27 de noviembre, a partir de las 9 y hasta agotar cupos, se asignará una nueva tanda de turnos presenciales para utilizar el servicio de castración itinerante gratuito de perros y gatos en el Club ATA, situado en Catamarca N° 2985 en Lanús Oeste.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-26-at-105218-cw5Ij.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4692-se-desarrollara-una-nueva-edicion-del-punto-de-castracion-itinerante-en-lanus-oeste",
-    "fecha": "2026-11-26",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "se-desarrollara-una-nueva-edicion-del-punto-de-castracion-itinerante-en-lanus-oeste"
   },
   {
     "titulo": "Avellaneda lanzó una licitación pública para incorporar cámaras corporales portátiles para su Policía Municipal",
@@ -330,6 +330,16 @@
     "slug": "la-intendenta-sierra-superviso-el-entrenamiento-de-la-policia-municipal-de-avellaneda"
   },
   {
+    "titulo": "SIGUEN LAS TAREAS DE FUMIGACIÓN EN ESTEBAN ECHEVERRÍA",
+    "descripcion": "Los equipos del Municipio de Esteban Echeverría continúan realizando tareas de fumigación en todo el distrito para prevenir la reproducción del mosquito Aedes aegypti, transmisor de enfermedades virales como el dengue. En esta oportunidad, los trabajos se realizaron en los barrios San Francisco y Primero de Mayo (9 de Abril); Parísh Robertson y Santa Catalina (Luis Guillón); Las Talitas, Don Conrado, Primo, Federal y Nuestras Malvinas (Monte Grande); Siglo XX, El Ensueño, San Ignacio, Antártida Argentina, Martínez Moreno, El Jagüel, Santa María y La Sofía (El Jagüel); y San Roque y Cercanías (Monte Grande Sur). Como complemento de estas acciones, se recomienda a la comunidad realizar la limpieza de jardines, eliminar objetos que puedan acumular agua y utilizar repelentes, tanto ambientales como personales. Los operativos son gratuitos y están a cargo de personal autorizado por la comuna. Se recuerda que dicho personal no está facultado para realizar cobros por estos trabajos en la vía pública. Ante cualquier consulta o denuncia, las vecinas y los vecinos pueden comunicarse con el Centro de Atención al Vecino (CAV) llamando al 0810-999-6800, por WhatsApp al 15-5131-6800 (solo para chats) o enviando un correo electrónico a cavee@estebanecheverria.gob.ar.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/siguen-las-tareas-de-fumigacion-en-esteban-echeverria-2/",
+    "fecha": "2026-11-29",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "siguen-las-tareas-de-fumigacion-en-esteban-echeverria"
+  },
+  {
     "titulo": "9 DE ABRIL: DOS DETENIDOS POR VENTA DE DROGAS",
     "descripcion": "Tras una extensa investigación, la Policía de la Provincia de Buenos Aires logró la detención de dos personas acusadas de comercializar estupefacientes en la localidad de 9 de Abril. El operativo se inició a raíz de las denuncias de vecinas y vecinos del barrio, y las tareas de inteligencia incluyeron observaciones encubiertas, filmaciones y el seguimiento de vendedores y compradores mediante el análisis de cámaras de seguridad particulares y del Centro Operativo de Monitoreo (COM) de Esteban Echeverría. Con las pruebas reunidas, la Justicia ordenó un allanamiento en el lugar señalado como punto de venta de drogas, una vivienda ubicada en 9 de Abril. El mismo dio como resultado la detención de dos personas y el secuestro de 500 envoltorios con clorhidrato de cocaína, 450 envoltorios y un trozo compacto de pasta base, siete sobres que contenían &#8220;Tusi&#8221;, siete teléfonos celulares, un revólver calibre 32 con municiones, otro revólver calibre 38 con municiones, una pistola calibre 22, una pistola calibre 380, una escopeta calibre 16 y $450.000 en efectivo. Los dos aprehendidos, conocidos en el barrio por su alto grado de peligrosidad y por amedrentar a los compradores con armas de fuego, fueron derivados a la Comisaría 3° de Transradio, quedando a disposición de la UFIJ N° 14 del Departamento Judicial de Lomas de Zamora. El Centro Operativo de Monitoreo municipal cuenta actualmente con 1.783 cámaras fijas y domos de 360 grados en funcionamiento durante las 24 horas.",
     "imagenUrl": null,
@@ -418,6 +428,26 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "tu-foto-con-papa-noel-2026"
+  },
+  {
+    "titulo": "JULIÁN ÁLVAREZ INAUGURÓ LA PRIMERA JORNADA DEL III CONGRESO DE SALUD DE LANÚS",
+    "descripcion": "El intendente de Lanús, Julián Álvarez, encabezó el acto de apertura de la primera jornada del III Congreso de Salud de Lanús (COSAL) que se hizo bajo el lema “Sostener lo construido para seguir transformando la salud en cada barrio” en el Auditorio Hugo del Carril del Palacio Municipal, donde aprovechó la ocasión para reconocer a cada uno de los actores del Sistema de Emergencias Local que trabajaron intensamente durante la explosión del viernes 13 de noviembre en Remedios de Escalada.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-26-at-160317-SIGRh.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4693-julian-alvarez-inauguro-la-primera-jornada-del-iii-congreso-de-salud-de-lanus",
+    "fecha": "2026-11-26",
+    "volanta": "Institucional",
+    "fuente": "lanus",
+    "slug": "julian-alvarez-inauguro-la-primera-jornada-del-iii-congreso-de-salud-de-lanus"
+  },
+  {
+    "titulo": "SE DESARROLLARÁ UNA NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE EN LANÚS OESTE",
+    "descripcion": "Lanús Gobierno informa que el viernes 27 de noviembre, a partir de las 9 y hasta agotar cupos, se asignará una nueva tanda de turnos presenciales para utilizar el servicio de castración itinerante gratuito de perros y gatos en el Club ATA, situado en Catamarca N° 2985 en Lanús Oeste.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-26-at-105218-cw5Ij.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4692-se-desarrollara-una-nueva-edicion-del-punto-de-castracion-itinerante-en-lanus-oeste",
+    "fecha": "2026-11-26",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "se-desarrollara-una-nueva-edicion-del-punto-de-castracion-itinerante-en-lanus-oeste"
   },
   {
     "titulo": "CONTINÚA LA OBRA DE REPAVIMENTACIÓN DE LA CALLE JUANA DE ARCO EN CANNING",
