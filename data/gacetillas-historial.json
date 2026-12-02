@@ -1,5 +1,25 @@
 [
   {
+    "titulo": "Kicillof y Alak presentaron la 3° etapa del Plan Integral de Seguridad Municipal",
+    "descripcion": "El programa incorpora 1.200 cámaras nuevas, 2.400 dispositivos de videovigilancia, más de 500 km de fibra óptica, drones, un anillo digital de lectura de patentes y la formación del Grupo Especial de Prevención (GEP)",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/COM.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_alak_presentaron_la_3%C2%B0_etapa_del_plan_integral_de",
+    "fecha": null,
+    "volanta": "LA PLATA",
+    "fuente": "gba",
+    "slug": "kicillof-y-alak-presentaron-la-3-etapa-del-plan-integral-de-seguridad-municipal"
+  },
+  {
+    "titulo": "Kicillof entregó 156 viviendas a familias de Ensenada",
+    "descripcion": "Las obras fueron reactivadas por la Provincia y el municipio luego de haber sido abandonadas por el Gobierno nacional pese a contar con un 60% de avance.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_231.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_156_viviendas_familias_de_ensenada",
+    "fecha": null,
+    "volanta": "HÁBITAT",
+    "fuente": "gba",
+    "slug": "kicillof-entrego-156-viviendas-a-familias-de-ensenada"
+  },
+  {
     "titulo": "Kicillof se reunió con intendentes y entregó equipamiento para fortalecer la respuesta ante el fenómeno de El Niño",
     "descripcion": "Cada kit de gestión del riesgo cuenta con una motobomba, un generador eléctrico, gomones, catres, motosierras, podadoras de altura, motoguadañas, como así también indumentaria de trabajo y de protección.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20EL%20NI%C3%91O.jpg",
@@ -100,24 +120,44 @@
     "slug": "kicillof-entrego-55-viviendas-a-familias-de-dock-sud-2"
   },
   {
-    "titulo": "Kicillof participó de la 5º Jornada de Economía para el Desarrollo de la Provincia",
-    "descripcion": "En ese marco, se entregó el 5° Premio Anual de Investigación Aldo Ferrer, que impulsa proyectos de interés para nutrir políticas públicas bonaerenses.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_229.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_particip%C3%B3_de_la_5%C2%BA_jornada_de_econom%C3%ADa_para_el_desarrollo",
-    "fecha": null,
-    "volanta": "LA PLATA",
-    "fuente": "gba",
-    "slug": "kicillof-participo-de-la-5-jornada-de-economia-para-el-desarrollo-de-la-provincia"
+    "titulo": "SIGUEN LAS OBRAS DEL PLAN DE PAVIMENTACIÓN EN VILLA CARAZA",
+    "descripcion": "Lanús Gobierno continúa con el desarrollo del Plan de Pavimentación 2024 - 2027 en diferentes barrios del distrito, con financiamiento 100% municipal, cuyo propósito es mejorar la circulación vehicular y peatonal, la seguridad vial y la calidad de vida de las y los lanusenses.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-01-at-173124-1-hqtx6.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4709-siguen-las-obras-del-plan-de-pavimentacion-en-villa-caraza",
+    "fecha": "2026-12-01",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "siguen-las-obras-del-plan-de-pavimentacion-en-villa-caraza"
   },
   {
-    "titulo": "Kicillof y Alak reinauguraron el Teatro Municipal Coliseo Podestá de La Plata",
-    "descripcion": "El proyecto se llevó a cabo en dos etapas que contemplaron la reparación de cubiertas y techados; trabajos de impermeabilización; la recuperación del lucernario; y reformas en el escenario.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_228.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_alak_reinauguraron_el_teatro_municipal_coliseo_podest%C3%A1_de",
-    "fecha": null,
-    "volanta": "CULTURA",
-    "fuente": "gba",
-    "slug": "kicillof-y-alak-reinauguraron-el-teatro-municipal-coliseo-podesta-de-la-plata"
+    "titulo": "SE DESARROLLARÁ UNA NUEVA EDICIÓN DEL OPERATIVO TERRITORIAL “LANÚS TU GOBIERNO” EN LANÚS OESTE",
+    "descripcion": "Lanús Gobierno realizará una nueva edición del operativo territorial “Lanús Tu Gobierno” este viernes 4 de diciembre, de 9 a 13, en la Estación Villa Caraza (Tagle y 1º de Mayo, Lanús Oeste) con el objetivo de que la ciudadanía pueda contar con asesorías, información sobre políticas públicas y efectuar trámites vinculados a distintas áreas de la gestión en cercanía a sus hogares, entre otros beneficios.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-01-at-150432-FFVW1.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4708-se-desarrollara-una-nueva-edicion-del-operativo-territorial-lanus-tu-gobierno-en-lanus-oeste",
+    "fecha": "2026-12-01",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "se-desarrollara-una-nueva-edicion-del-operativo-territorial-lanus-tu-gobierno-en-lanus-oeste"
+  },
+  {
+    "titulo": "SE LLEVARÁ A CABO UNA NUEVA JORNADA DEL PROGRAMA “TARDES DE VACUNACIÓN” EN REMEDIOS DE ESCALADA",
+    "descripcion": "Lanús Gobierno realizará este viernes 4 de diciembre, de 17 a 20, una nueva jornada del programa “Tardes de Vacunación” en el Parque Central Las Colonias, ubicado en Salta y Purita, en la localidad de Remedios de Escalada.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-01-at-132638-mq0Y9.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4707-se-llevara-a-cabo-una-nueva-jornada-del-programa-tardes-de-vacunacion-en-remedios-de-escalada",
+    "fecha": "2026-12-01",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "se-llevara-a-cabo-una-nueva-jornada-del-programa-tardes-de-vacunacion-en-remedios-de-escalada"
+  },
+  {
+    "titulo": "JULIÁN ÁLVAREZ PRESENTÓ LAS 30 NUEVAS CAMIONETAS DE LA FLAMANTE PATRULLA DE PREVENCIÓN Y DISUASIÓN DE LANÚS",
+    "descripcion": "El intendente de Lanús, Julián Álvarez, llevó a cabo la presentación de las 30 camionetas Volkswagen Amarok que serán utilizadas por la nueva Patrulla de Prevención y Disuasión de Lanús, para aumentar las tareas de disuasión del delito en los diferentes barrios del distrito.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-01-at-084133-VuaYT.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4706-julian-alvarez-presento-las-30-nuevas-camionetas-de-la-flamante-patrulla-de-prevencion-y-disuasion-de-lanus",
+    "fecha": "2026-12-01",
+    "volanta": "Seguridad",
+    "fuente": "lanus",
+    "slug": "julian-alvarez-presento-las-30-nuevas-camionetas-de-la-flamante-patrulla-de-prevencion-y-disuasion-de-lanus"
   },
   {
     "titulo": "JULIÁN ÁLVAREZ ENCABEZÓ EL ACTO DE COLACIÓN DE LA PRIMERA COHORTE DE LA POLICÍA MUNICIPAL DE LANÚS",
@@ -170,44 +210,24 @@
     "slug": "se-viene-una-nueva-edicion-del-operativo-ambiente-si"
   },
   {
-    "titulo": "SE MONTARÁ UNA NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
-    "descripcion": "Lanús Gobierno informa que el lunes 30 de noviembre, miércoles 2 y viernes 4 de diciembre, de 13:30 a 16:30, se desarrollarán nuevas jornadas del tradicional Paseo de Compras 25 de Mayo, ubicado en Santiago Plaul N° 3201, en Lanús Oeste.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/jpeg-9f2vR.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4700-se-montara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo",
-    "fecha": "2026-11-28",
-    "volanta": "Control Comunal",
-    "fuente": "lanus",
-    "slug": "se-montara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo"
-  },
-  {
-    "titulo": "NUEVA JORNADA DEL QUIRÓFANO MÓVIL EN EL PARQUE MUNICIPAL GENERAL SAN MARTÍN",
-    "descripcion": "Lanús Gobierno informa que el lunes 30 de noviembre, a partir de las 9 y hasta agotar cupos, se otorgarán nuevos turnos presenciales para efectuar castraciones gratuitas de perros y gatos en el Quirófano Móvil emplazado en el Parque Municipal General San Martín, situado en Coronel Sayos N° 2302, en Valentín Alsina.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/img-20260112-124128-569-Zm6mC.jpg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4699-nueva-jornada-del-quirofano-movil-en-el-parque-municipal-general-san-martin",
-    "fecha": "2026-11-28",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "nueva-jornada-del-quirofano-movil-en-el-parque-municipal-general-san-martin"
-  },
-  {
-    "titulo": "SIGUEN LAS JORNADAS DE AUTOCUIDADO \"LANÚS SE PREPARA\" EN VALENTÍN ALSINA",
-    "descripcion": "Lanús Gobierno realizará una nueva edición de las Jornadas de Autocuidado “Lanús se prepara para afrontar riesgos climatológicos” este lunes 30 de noviembre, a las 19, en el Club Sportivo Campos (Sdor. F. Quindimil N° 3899, Valentín Alsina) con la finalidad de brindar herramientas y conocimientos a la ciudadanía para evitar situaciones de riesgo y actuar con efectividad ante posibles emergencias.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-27-at-45737-pm-1-HLgTb.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4698-siguen-las-jornadas-de-autocuidado-lanus-se-prepara-en-valentin-alsina",
-    "fecha": "2026-11-27",
+    "titulo": "Magdalena Sierra presenta el Plan Hídrico 2026-2027 por los barrios de la ciudad",
+    "descripcion": "Ante la comunidad, la jefa comunal detalla cómo se prepara la gestión frente al fenómeno climático de “El Niño”.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-17.55.17-8-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-presenta-el-plan-hidrico-2026-2027-por-los-barrios-de-la-ciudad/",
+    "fecha": "2026-12-01",
     "volanta": null,
-    "fuente": "lanus",
-    "slug": "siguen-las-jornadas-de-autocuidado-lanus-se-prepara-en-valentin-alsina"
+    "fuente": "avellaneda",
+    "slug": "magdalena-sierra-presenta-el-plan-hidrico-2026-2027-por-los-barrios-de-la-ciudad"
   },
   {
-    "titulo": "NUEVO \"BAILE POR LA INCLUSIÓN\" EN GERLI",
-    "descripcion": "Lanús Gobierno llevará adelante una nueva edición del programa “Baile por la Inclusión” este sábado 28 de noviembre, de 18 a 20, en el Club Leloir ubicado en la avenida Hipólito Yrigoyen N° 2956, en Gerli. La propuesta tiene como objetivo brindar un espacio de encuentro, recreación y disfrute a través de la música y el baile.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-27-at-114457-CO0u5.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4697-nuevo-baile-por-la-inclusion-en-gerli",
-    "fecha": "2026-11-27",
-    "volanta": "Control Comunal",
-    "fuente": "lanus",
-    "slug": "nuevo-baile-por-la-inclusion-en-gerli"
+    "titulo": "Más de 1500 inscriptos en el plan de viviendas “Tu casa, tu futuro” de Avellaneda",
+    "descripcion": "La mayor parte del total de registrados para las 326 viviendas, distribuidas en cuatro edificios, pertenece al sector privado (35,4 %).",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/mas-de-1500-inscriptos-en-el-plan-de-viviendas-tu-casa-tu-futuro-de-avellaneda/",
+    "fecha": "2026-12-01",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "mas-de-1500-inscriptos-en-el-plan-de-viviendas-tu-casa-tu-futuro-de-avellaneda"
   },
   {
     "titulo": "Avellaneda lanzó una licitación pública para incorporar cámaras corporales portátiles para su Policía Municipal",
@@ -310,24 +330,24 @@
     "slug": "la-policia-municipal-de-avellaneda-se-capacita-en-el-uso-de-armas-y-dispositivos-de-baja-letalidad"
   },
   {
-    "titulo": "Magdalena Sierra compartió la primera jornada de fin de curso de las y los egresados de las primarias",
-    "descripcion": "Organizados por el Municipio de Avellaneda y el Consejo Escolar, los encuentros se desarrollan en el Polideportivo Delfo Cabrera.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-10-at-15.32.46-1-350x240.jpeg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-compartio-la-primera-jornada-de-fin-de-curso-de-las-y-los-egresados-de-las-primarias/",
-    "fecha": "2026-11-10",
+    "titulo": "SE VIENE UNA NUEVA EDICIÓN DE EXPO ESTEBAN ECHEVERRÍA EN CAMPO AMAT",
+    "descripcion": "El sábado 5 y el domingo 6 de diciembre, Campo Amat será sede de una nueva edición de Expo Esteban Echeverría, el evento gratuito que reúne propuestas para toda la familia en el distrito. Durante ambas jornadas, de 12 a 23 horas, las vecinas y los vecinos podrán recorrer stands de emprendimientos locales, disfrutar de una amplia oferta gastronómica y participar de distintas actividades recreativas. Además, habrá espectáculos en vivo y presentaciones artísticas con participación de talentos locales. Expo Esteban Echeverría es una iniciativa del Gobierno municipal destinada a fortalecer la producción local, acompañar a emprendedoras y emprendedores, impulsar el comercio y generar espacios de encuentro para la comunidad. La actividad se suspende en caso de lluvia.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/se-viene-una-nueva-edicion-de-expo-esteban-echeverria-en-campo-amat-2/",
+    "fecha": "2026-12-01",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "magdalena-sierra-compartio-la-primera-jornada-de-fin-de-curso-de-las-y-los-egresados-de-las-primarias"
+    "fuente": "esteban-echeverria",
+    "slug": "se-viene-una-nueva-edicion-de-expo-esteban-echeverria-en-campo-amat"
   },
   {
-    "titulo": "La intendenta Sierra supervisó el entrenamiento de la Policía Municipal de Avellaneda",
-    "descripcion": "“Buscamos excelencia”, sostuvo la jefa comunal durante las demostraciones de destrezas operativas, tácticas y técnicas adquiridas durante la formación de las y los cadetes.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-8-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/la-intendenta-sierra-superviso-el-entrenamiento-de-la-policia-municipal-de-avellaneda/",
-    "fecha": "2026-11-06",
+    "titulo": "CONTINUAMOS CON LA ENTREGA DE LENTES DEL PROGRAMA OFTALMOLÓGICO ECHEverRÍA EN MONTE GRANDE",
+    "descripcion": "En el marco del Programa Oftalmológico EcheVERría, el Municipio de Esteban Echeverría junto con la concejal local, Magui Gray, llevaron a cabo la entrega de 321 pares de lentes a estudiantes dos escuelas en Monte Grande.&#160; En la Escuela Primaria N° 24 se otorgaron 94 pares de anteojos, mientras que en la Escuela Secundaria N° 11 se distribuyeron otros 227 lentes a chicas y chicos de la institución.&#160; Previo a las entregas, profesionales de la salud del Municipio asistieron a dichos establecimientos para realizar controles de agudeza visual y así determinar quiénes necesitaban anteojos. Luego, cada estudiante eligió los marcos de los lentes que hoy se entregaron de forma gratuita en esas escuelas. El Programa Oftalmológico EcheVERría es una política pública local destinada a la detección temprana, diagnóstico y tratamiento de problemas de visión, garantizando el acceso a la salud visual y mejorar la calidad de vida de quienes no pueden acceder a este servicio. En lo que va de 2026, a través de este programa ya se entregaron 3.151 pares de anteojos.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/continuamos-con-la-entrega-de-lentes-del-programa-oftalmologico-echeverria-en-monte-grande/",
+    "fecha": "2026-11-30",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "la-intendenta-sierra-superviso-el-entrenamiento-de-la-policia-municipal-de-avellaneda"
+    "fuente": "esteban-echeverria",
+    "slug": "continuamos-con-la-entrega-de-lentes-del-programa-oftalmologico-echeverria-en-monte-grande"
   },
   {
     "titulo": "OPERATIVO DE SEGURIDAD Y CONTROL VEHICULAR EN MONTE GRANDE",
@@ -360,6 +380,16 @@
     "slug": "avanza-la-campana-puerta-a-puerta-para-la-prevencion-del-dengue"
   },
   {
+    "titulo": "Lunes 30-11-26",
+    "descripcion": null,
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/lunes-30-11-26/",
+    "fecha": "2026-11-30",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "lunes-30-11-26"
+  },
+  {
     "titulo": "OPERATIVOS DE SEGURIDAD Y CONTROL VEHICULAR EN 9 DE ABRIL Y EL JAGÜEL",
     "descripcion": "El Municipio de Esteban Echeverría con el apoyo de la Policía bonaerense realizaron operativos nocturnos de seguridad y control vehicular en las plazas Manuel Belgrano y San Francisco de 9 de Abril, y en la Plaza de la Cultura de El Jagüel.&#160; El personal realizó test de alcoholemia y estupefacientes; y revisó la documentación obligatoria para circular (licencia de conducir, VTV, seguro y cédula). Además, concientizaron a conductoras y conductores acerca del uso de casco y cinturón de seguridad.&#160; Como resultado de los operativos realizados en la noche del sábado 28 de noviembre, se secuestraron cinco vehículos por faltas a la Ley Nacional de Tránsito Nº 24.449.",
     "imagenUrl": null,
@@ -388,6 +418,96 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "siguen-las-tareas-de-fumigacion-en-esteban-echeverria"
+  },
+  {
+    "titulo": "Domingo 29-11-26",
+    "descripcion": null,
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/domingo-29-11-26/",
+    "fecha": "2026-11-29",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "domingo-29-11-26"
+  },
+  {
+    "titulo": "Kicillof participó de la 5º Jornada de Economía para el Desarrollo de la Provincia",
+    "descripcion": "En ese marco, se entregó el 5° Premio Anual de Investigación Aldo Ferrer, que impulsa proyectos de interés para nutrir políticas públicas bonaerenses.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_229.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_particip%C3%B3_de_la_5%C2%BA_jornada_de_econom%C3%ADa_para_el_desarrollo",
+    "fecha": null,
+    "volanta": "LA PLATA",
+    "fuente": "gba",
+    "slug": "kicillof-participo-de-la-5-jornada-de-economia-para-el-desarrollo-de-la-provincia"
+  },
+  {
+    "titulo": "Kicillof y Alak reinauguraron el Teatro Municipal Coliseo Podestá de La Plata",
+    "descripcion": "El proyecto se llevó a cabo en dos etapas que contemplaron la reparación de cubiertas y techados; trabajos de impermeabilización; la recuperación del lucernario; y reformas en el escenario.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_228.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_alak_reinauguraron_el_teatro_municipal_coliseo_podest%C3%A1_de",
+    "fecha": null,
+    "volanta": "CULTURA",
+    "fuente": "gba",
+    "slug": "kicillof-y-alak-reinauguraron-el-teatro-municipal-coliseo-podesta-de-la-plata"
+  },
+  {
+    "titulo": "SE MONTARÁ UNA NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
+    "descripcion": "Lanús Gobierno informa que el lunes 30 de noviembre, miércoles 2 y viernes 4 de diciembre, de 13:30 a 16:30, se desarrollarán nuevas jornadas del tradicional Paseo de Compras 25 de Mayo, ubicado en Santiago Plaul N° 3201, en Lanús Oeste.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/jpeg-9f2vR.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4700-se-montara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo",
+    "fecha": "2026-11-28",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "se-montara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo"
+  },
+  {
+    "titulo": "NUEVA JORNADA DEL QUIRÓFANO MÓVIL EN EL PARQUE MUNICIPAL GENERAL SAN MARTÍN",
+    "descripcion": "Lanús Gobierno informa que el lunes 30 de noviembre, a partir de las 9 y hasta agotar cupos, se otorgarán nuevos turnos presenciales para efectuar castraciones gratuitas de perros y gatos en el Quirófano Móvil emplazado en el Parque Municipal General San Martín, situado en Coronel Sayos N° 2302, en Valentín Alsina.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/img-20260112-124128-569-Zm6mC.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4699-nueva-jornada-del-quirofano-movil-en-el-parque-municipal-general-san-martin",
+    "fecha": "2026-11-28",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "nueva-jornada-del-quirofano-movil-en-el-parque-municipal-general-san-martin"
+  },
+  {
+    "titulo": "SIGUEN LAS JORNADAS DE AUTOCUIDADO \"LANÚS SE PREPARA\" EN VALENTÍN ALSINA",
+    "descripcion": "Lanús Gobierno realizará una nueva edición de las Jornadas de Autocuidado “Lanús se prepara para afrontar riesgos climatológicos” este lunes 30 de noviembre, a las 19, en el Club Sportivo Campos (Sdor. F. Quindimil N° 3899, Valentín Alsina) con la finalidad de brindar herramientas y conocimientos a la ciudadanía para evitar situaciones de riesgo y actuar con efectividad ante posibles emergencias.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-27-at-45737-pm-1-HLgTb.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4698-siguen-las-jornadas-de-autocuidado-lanus-se-prepara-en-valentin-alsina",
+    "fecha": "2026-11-27",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "siguen-las-jornadas-de-autocuidado-lanus-se-prepara-en-valentin-alsina"
+  },
+  {
+    "titulo": "NUEVO \"BAILE POR LA INCLUSIÓN\" EN GERLI",
+    "descripcion": "Lanús Gobierno llevará adelante una nueva edición del programa “Baile por la Inclusión” este sábado 28 de noviembre, de 18 a 20, en el Club Leloir ubicado en la avenida Hipólito Yrigoyen N° 2956, en Gerli. La propuesta tiene como objetivo brindar un espacio de encuentro, recreación y disfrute a través de la música y el baile.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-27-at-114457-CO0u5.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4697-nuevo-baile-por-la-inclusion-en-gerli",
+    "fecha": "2026-11-27",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "nuevo-baile-por-la-inclusion-en-gerli"
+  },
+  {
+    "titulo": "Magdalena Sierra compartió la primera jornada de fin de curso de las y los egresados de las primarias",
+    "descripcion": "Organizados por el Municipio de Avellaneda y el Consejo Escolar, los encuentros se desarrollan en el Polideportivo Delfo Cabrera.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-10-at-15.32.46-1-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-compartio-la-primera-jornada-de-fin-de-curso-de-las-y-los-egresados-de-las-primarias/",
+    "fecha": "2026-11-10",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "magdalena-sierra-compartio-la-primera-jornada-de-fin-de-curso-de-las-y-los-egresados-de-las-primarias"
+  },
+  {
+    "titulo": "La intendenta Sierra supervisó el entrenamiento de la Policía Municipal de Avellaneda",
+    "descripcion": "“Buscamos excelencia”, sostuvo la jefa comunal durante las demostraciones de destrezas operativas, tácticas y técnicas adquiridas durante la formación de las y los cadetes.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-8-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/la-intendenta-sierra-superviso-el-entrenamiento-de-la-policia-municipal-de-avellaneda/",
+    "fecha": "2026-11-06",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "la-intendenta-sierra-superviso-el-entrenamiento-de-la-policia-municipal-de-avellaneda"
   },
   {
     "titulo": "9 DE ABRIL: DOS DETENIDOS POR VENTA DE DROGAS",
