@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Kicillof suscribió convenios de cooperación en la provincia de Santa Fe",
+    "descripcion": "El Gobernador firmó acuerdos con el presidente provisional del Senado, Felipe Michlig, y el intendente de Reconquista, Enrique Vallejos.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_5AB3420.jpg.jpeg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_suscribi%C3%B3_convenios_de_cooperaci%C3%B3n_en_la_provincia_de_santa",
+    "fecha": null,
+    "volanta": "SANTA FE",
+    "fuente": "gba",
+    "slug": "kicillof-suscribio-convenios-de-cooperacion-en-la-provincia-de-santa-fe"
+  },
+  {
     "titulo": "Kicillof y Alak presentaron la 3° etapa del Plan Integral de Seguridad Municipal",
     "descripcion": "El programa incorpora 1.200 cámaras nuevas, 2.400 dispositivos de videovigilancia, más de 500 km de fibra óptica, drones, un anillo digital de lectura de patentes y la formación del Grupo Especial de Prevención (GEP)",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/COM.jpg",
@@ -110,14 +120,14 @@
     "slug": "kicillof-no-importa-de-que-potencia-hablemos-la-argentina-no-va-a-ser-el-patio-trasero-de-nadie"
   },
   {
-    "titulo": "Kicillof entregó 55 viviendas a familias de Dock Sud",
-    "descripcion": "Las obras contemplaron también redes de agua, cloacas, tendido eléctrico, gas envasado, luminarias y veredas.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_1AB3222%20%282%29ed.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_55_viviendas_familias_de_dock_sud",
-    "fecha": null,
-    "volanta": "AVELLANEDA",
-    "fuente": "gba",
-    "slug": "kicillof-entrego-55-viviendas-a-familias-de-dock-sud-2"
+    "titulo": "ABRIÓ LA PREINSCRIPCIÓN PARA LA COLONIA DE VERANO 2027",
+    "descripcion": "Lanús Gobierno informa que se encuentra abierta la preinscripción para que niños y niñas lanusenses, de 6 a 12 años inclusive, puedan participar de la Colonia de Verano 2027 en el distrito, con el objetivo de que disfruten de distintas actividades recreativas por la temporada estival.La misma se desarrollará de forma quincenal: del 4 al 15 de enero y del 18 al 29 de enero, de lunes a viernes, en los turnos de 8 a 12 y de 13 a 17. La propuesta incluye tres sedes: el Parque Central Las Colonias (Salta y Purita), el Club Social y Deportivo Belgrano (Suipacha N° 3641) y el Club Atlético Talleres (Cnel. Timote N° 3401), todos ubicados en Remedios de Escalada.Los interesados y las interesadas en formar parte, deberán realizar la preinscripción de sus hijos, hijas o familiares a través del sitio web www.lanus.gob.ar/colonia y, como segundo paso, tendrán que concurrir presencialmente al Parque Central Las Colonias de lunes a viernes, de 9 a 18 y hasta el 21 de diciembre, para entregar la ficha de autorización impresa, con fotocopia del DNI del menor y del tutor, madre o padre.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/colonia-de-veranooo-yKeks.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4710-abrio-la-preinscripcion-para-la-colonia-de-verano-2027",
+    "fecha": "2026-12-02",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "abrio-la-preinscripcion-para-la-colonia-de-verano-2027"
   },
   {
     "titulo": "SIGUEN LAS OBRAS DEL PLAN DE PAVIMENTACIÓN EN VILLA CARAZA",
@@ -200,14 +210,14 @@
     "slug": "julian-alvarez-encabezo-el-acto-por-el-40-aniversario-del-emplazamiento-del-avion-en-homenaje-a-los-veteranos-de-malvinas"
   },
   {
-    "titulo": "SE VIENE UNA NUEVA EDICIÓN DEL OPERATIVO ¡AMBIENTE SÍ!",
-    "descripcion": "Lanús Gobierno informa que desde el lunes 30 de noviembre hasta el sábado 5 de diciembre se desarrollará una nueva edición del operativo ¡Ambiente Sí! en diferentes espacios públicos del distrito. La iniciativa permitirá que las vecinas y los vecinos acerquen materiales reciclables, retiren semillas de temporada y participen de acciones destinadas al cuidado del ambiente. Las postas funcionarán de lunes a viernes de 10 a 13 y el sábado de 10 a 17.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/foto-SJwAE.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4701-se-viene-una-nueva-edicion-del-operativo-ambiente-si",
-    "fecha": "2026-11-29",
-    "volanta": "Ambiente",
-    "fuente": "lanus",
-    "slug": "se-viene-una-nueva-edicion-del-operativo-ambiente-si"
+    "titulo": "Se inaugura el Parque Navideño de Avellaneda",
+    "descripcion": "El sábado 5 será el encendido del árbol en el Parque La Estación y la expo temática se extenderá hasta el 23 de diciembre. El sábado 12 y domingo 13, se sumará la “Fiesta Nacional del Pan Dulce”. Entrada libre y gratuita.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-1-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/se-inaugura-el-parque-navideno-de-avellaneda/",
+    "fecha": "2026-12-02",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "se-inaugura-el-parque-navideno-de-avellaneda"
   },
   {
     "titulo": "Magdalena Sierra presenta el Plan Hídrico 2026-2027 por los barrios de la ciudad",
@@ -320,14 +330,34 @@
     "slug": "el-municipio-de-avellaneda-renovo-el-convenio-con-provincia-microcreditos-para-fortalecer-emprendimientos-locales"
   },
   {
-    "titulo": "La Policía Municipal de Avellaneda se capacita en el uso de armas y dispositivos de baja letalidad",
-    "descripcion": "Magdalena Sierra presenció una clase en el polígono de tiro del Polo de Formación y Entrenamiento Policial local.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-10.19.05-350x240.jpeg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/la-policia-municipal-de-avellaneda-se-capacita-en-el-uso-de-armas-y-dispositivos-de-baja-letalidad/",
-    "fecha": "2026-11-12",
+    "titulo": "EL JAGÜEL: CONTINÚAN LOS TRABAJOS DE TOMADO DE JUNTAS",
+    "descripcion": "El Municipio de Esteban Echeverría sigue adelante con las obras de tomado de juntas en los distintos puntos del distrito. En esta oportunidad, los equipos trabajaron en Avenida Fair y P. Gandulfo, en la localidad de El Jagüel. Estas intervenciones se realizan con el fin de preservar la calidad y durabilidad del pavimento, y así mejorar la circulación en la vía pública para las vecinas y los vecinos de la localidad. Las obras de tomado de juntas forman parte de un plan integral de mantenimiento vial que incluye pavimentación en el asfalto y hormigón, bacheo con asfalto caliente y repavimentación.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/el-jaguel-continuan-los-trabajos-de-tomado-de-juntas-2/",
+    "fecha": "2026-12-02",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "la-policia-municipal-de-avellaneda-se-capacita-en-el-uso-de-armas-y-dispositivos-de-baja-letalidad"
+    "fuente": "esteban-echeverria",
+    "slug": "el-jaguel-continuan-los-trabajos-de-tomado-de-juntas-2"
+  },
+  {
+    "titulo": "EN NOVIEMBRE, EL MUNICIPIO INVIRTIÓ $2.679.121,10 EN COMBUSTIBLE PARA LA ASOCIACIÓN DE BOMBEROS VOLUNTARIOS",
+    "descripcion": "Durante noviembre de 2026, el Municipio de Esteban Echeverría entregó 1.080,8 litros de combustible al Destacamento de Bomberos Voluntarios, en el marco del programa local de asistencia a instituciones de bien público. El aporte equivale a $2.679.121,10. En lo que va del año, la entidad recibió ya un total de 18.593,61 litros, por un valor acumulado de $39.448.664,81. Este suministro se realiza mensualmente desde hace más de 15 años a través de los recursos obtenidos por la recaudación municipal. Como cada mes, el Municipio continuará informando las partidas de combustible asignadas a la mencionada institución.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/en-noviembre-el-municipio-invirtio-2-679-12110-en-combustible-para-la-asociacion-de-bomberos-voluntarios/",
+    "fecha": "2026-12-01",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "en-noviembre-el-municipio-invirtio-267912110-en-combustible-para-la-asociacion-de-bomberos-voluntarios"
+  },
+  {
+    "titulo": "TRES DETENIDOS POR EL ROBO DE UN AUTO EN MONTE GRANDE",
+    "descripcion": "Con el apoyo de las imágenes aportadas por las cámaras de seguridad del Centro Operativo de Monitoreo (COM), personal de la Policía bonaerense detuvo a tres delincuentes que le habían robado el auto a un hombre en Monte Grande. El operativo comenzó tras una denuncia al 911 realizada por el dueño del vehículo. Según indicó, dos personas descendieron de una moto en el cruce de las calles Fiambalá y Chimondegui, en el barrio Nuestras Malvinas, y, armadas y con el apoyo de un Toyota Etios, le robaron su Chevrolet Prisma. A partir de la denuncia, y con el acompañamiento de las imágenes suministradas por las cámaras del COM, un móvil policial inició la persecución del Toyota Etios por distintas calles del distrito. Tras un operativo cerrojo, los efectivos interceptaron el vehículo en la intersección de Camino de Cintura y Petracca. Como resultado, fueron aprehendidos un hombre y dos mujeres, todos mayores de edad y con domicilio en 9 de Abril. Además, se secuestraron el Toyota Etios y un teléfono celular perteneciente a la víctima. Minutos más tarde, la Policía recuperó el Chevrolet Prisma, que había sido abandonado en Camino de Cintura y Moreno, en Luis Guillón. Las tres personas fueron trasladadas a la Comisaría Nuestras Malvinas. En la causa interviene la UFI N° 4 Descentralizada de Esteban Echeverría. El Centro Operativo de Monitoreo cuenta actualmente con 1.783 cámaras fijas y domos de 360 grados en funcionamiento durante las 24 horas. Este sistema de prevención se complementa con paradas seguras, tótems de emergencia y el Anillo Digital de Seguridad, que incorpora lectoras de patentes para detectar vehículos con pedido de secuestro o denuncia de robo.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/tres-detenidos-por-el-robo-de-un-auto-en-monte-grande/",
+    "fecha": "2026-12-01",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "tres-detenidos-por-el-robo-de-un-auto-en-monte-grande"
   },
   {
     "titulo": "SE VIENE UNA NUEVA EDICIÓN DE EXPO ESTEBAN ECHEVERRÍA EN CAMPO AMAT",
@@ -398,6 +428,36 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "operativos-de-seguridad-y-control-vehicular-en-9-de-abril-y-el-jaguel"
+  },
+  {
+    "titulo": "Kicillof entregó 55 viviendas a familias de Dock Sud",
+    "descripcion": "Las obras contemplaron también redes de agua, cloacas, tendido eléctrico, gas envasado, luminarias y veredas.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_1AB3222%20%282%29ed.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_55_viviendas_familias_de_dock_sud",
+    "fecha": null,
+    "volanta": "AVELLANEDA",
+    "fuente": "gba",
+    "slug": "kicillof-entrego-55-viviendas-a-familias-de-dock-sud-2"
+  },
+  {
+    "titulo": "SE VIENE UNA NUEVA EDICIÓN DEL OPERATIVO ¡AMBIENTE SÍ!",
+    "descripcion": "Lanús Gobierno informa que desde el lunes 30 de noviembre hasta el sábado 5 de diciembre se desarrollará una nueva edición del operativo ¡Ambiente Sí! en diferentes espacios públicos del distrito. La iniciativa permitirá que las vecinas y los vecinos acerquen materiales reciclables, retiren semillas de temporada y participen de acciones destinadas al cuidado del ambiente. Las postas funcionarán de lunes a viernes de 10 a 13 y el sábado de 10 a 17.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/foto-SJwAE.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4701-se-viene-una-nueva-edicion-del-operativo-ambiente-si",
+    "fecha": "2026-11-29",
+    "volanta": "Ambiente",
+    "fuente": "lanus",
+    "slug": "se-viene-una-nueva-edicion-del-operativo-ambiente-si"
+  },
+  {
+    "titulo": "La Policía Municipal de Avellaneda se capacita en el uso de armas y dispositivos de baja letalidad",
+    "descripcion": "Magdalena Sierra presenció una clase en el polígono de tiro del Polo de Formación y Entrenamiento Policial local.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-10.19.05-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/la-policia-municipal-de-avellaneda-se-capacita-en-el-uso-de-armas-y-dispositivos-de-baja-letalidad/",
+    "fecha": "2026-11-12",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "la-policia-municipal-de-avellaneda-se-capacita-en-el-uso-de-armas-y-dispositivos-de-baja-letalidad"
   },
   {
     "titulo": "CONTINÚA LA INSCRIPCIÓN A LAS TECNICATURAS DE LA UTN",
