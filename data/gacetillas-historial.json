@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "Kicillof y Bianco encabezaron el cierre del 4° Encuentro provincial del Programa Puentes",
+    "descripcion": "Además se lanzó oficialmente Puentes Digital, programa destinado a promover el acceso a internet y computadoras en los establecimientos de la Red Bonaerense de Centros Universitarios.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/puentes%204.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_bianco_encabezaron_el_cierre_del_4%C2%B0_encuentro_provincial",
+    "fecha": null,
+    "volanta": "TEATRO ARGENTINO",
+    "fuente": "gba",
+    "slug": "kicillof-y-bianco-encabezaron-el-cierre-del-4-encuentro-provincial-del-programa-puentes"
+  },
+  {
+    "titulo": "La Provincia fue designada como la Capital Mundial de la Salud Mental 2026-2029",
+    "descripcion": "El reconocimiento de la Federación Mundial de Salud Mental reconoce el proceso de transformación del modelo de atención impulsado por el Gobierno bonaerense.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_232.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/la_provincia_fue_designada_como_la_capital_mundial_de_la_salud",
+    "fecha": null,
+    "volanta": "DISTINCIÓN INTERNACIONAL",
+    "fuente": "gba",
+    "slug": "la-provincia-fue-designada-como-la-capital-mundial-de-la-salud-mental-2026-2029"
+  },
+  {
+    "titulo": "Kicillof se reunió con representantes de distintos sectores productivos",
+    "descripcion": "Además, el Gobernador encabezó un encuentro con referentes gremiales en la sede de la CGT regional.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20SANTA%20FE.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_se_reuni%C3%B3_con_representantes_de_distintos_sectores_1",
+    "fecha": null,
+    "volanta": "SANTA FE",
+    "fuente": "gba",
+    "slug": "kicillof-se-reunio-con-representantes-de-distintos-sectores-productivos"
+  },
+  {
     "titulo": "Kicillof suscribió convenios de cooperación en la provincia de Santa Fe",
     "descripcion": "El Gobernador firmó acuerdos con el presidente provisional del Senado, Felipe Michlig, y el intendente de Reconquista, Enrique Vallejos.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_5AB3420.jpg.jpeg",
@@ -90,34 +120,34 @@
     "slug": "kicillof-anuncio-la-obra-de-profundizacion-del-calado-del-estuario-de-bahia-blanca"
   },
   {
-    "titulo": "La Provincia presentó el portal Servicio Bonaerense de Empleo",
-    "descripcion": "El acto fue encabezado por el gobernador Axel Kicillof y el ministro de Trabajo Walter Correa. La plataforma vincula a personas que buscan empleo con oportunidades laborales, y ofrece formación y capacitación gratuita.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_DAE3039.JPG",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/la_provincia_present%C3%B3_el_portal_servicio_bonaerense_de_empleo",
-    "fecha": null,
-    "volanta": "TRABAJO",
-    "fuente": "gba",
-    "slug": "la-provincia-presento-el-portal-servicio-bonaerense-de-empleo"
+    "titulo": "SE REALIZARÁ UNA NUEVA EDICIÓN DE LA FERIA DE ARTESANÍAS",
+    "descripcion": "Lanús Gobierno informa que este viernes 4, sábado 5 y domingo 6 de diciembre se realizará la tradicional Feria de Artesanías, Paseo de Compras y Puestos Gastronómicos en diferentes lugares abiertos del distrito, con la finalidad de respaldar la labor comercial de los emprendedores y las emprendedoras locales y acercar alternativas de consumo a precios populares.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-03-at-155352-mNlgD.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4713-se-realizara-una-nueva-edicion-de-la-feria-de-artesanias",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "se-realizara-una-nueva-edicion-de-la-feria-de-artesanias"
   },
   {
-    "titulo": "Kicillof inauguró el Parque Solar de Pipinas",
-    "descripcion": "Además, el Gobernador puso en funcionamiento un Centro de Desarrollo Infantil y entregó viviendas, obras que habían sido paralizadas por el Gobierno nacional.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_1AB7866%20%281%29.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_inaugur%C3%B3_el_parque_solar_de_pipinas",
-    "fecha": null,
-    "volanta": "PUNTA INDIO",
-    "fuente": "gba",
-    "slug": "kicillof-inauguro-el-parque-solar-de-pipinas"
+    "titulo": "SE LLEVARÁN ADELANTE NUEVAS EDICIONES DE LA FERIA DE LA ECONOMÍA SOCIAL “HECHO EN LANÚS”",
+    "descripcion": "Lanús Gobierno informa que el sábado 5 y domingo 6 de noviembre, de 16 a 20, se desarrollarán nuevas jornadas de la Feria de la Economía Social “Hecho en Lanús” en el Centro Cultural Leonardo Favio (avenida 25 de Mayo Nº 131, Lanús Oeste) y en la plaza Villa Obrera (Eva Perón N° 2400, Lanús Este). Durante ambos días, las vecinas y los vecinos tendrán la oportunidad de recorrer los puestos de emprendedores y emprendedoras locales, y comenzar a realizar las compras de cara a la festividad de la Navidad.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-03-at-144607-g6vs4.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4712-se-llevaran-adelante-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "se-llevaran-adelante-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus"
   },
   {
-    "titulo": "Kicillof: “No importa de qué potencia hablemos, la Argentina no va a ser el patio trasero de nadie”",
-    "descripcion": "El Gobernador encabezó el acto en el municipio de Punta Indio, junto al intendente local, David Angueira.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_230.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_%E2%80%9Cno_importa_de_qu%C3%A9_potencia_hablemos_la_argentina_no_va_ser",
-    "fecha": null,
-    "volanta": "DÍA DE LA SOBERANÍA NACIONAL",
-    "fuente": "gba",
-    "slug": "kicillof-no-importa-de-que-potencia-hablemos-la-argentina-no-va-a-ser-el-patio-trasero-de-nadie"
+    "titulo": "SE INAUGURARON LAS OBRAS DE PUESTA EN VALOR DE LA PLAZA SAN JOSÉ OBRERO",
+    "descripcion": "Lanús Gobierno llevó a cabo la inauguración de las obras de puesta en valor de la Plaza San José Obrero, delimitada por las calles Ucrania, Grecia, Dr. Ricardo Balbín y San Vladimiro en Lanús Oeste, con la finalidad de que la comunidad del barrio pueda disfrutar de un espacio público de calidad y con las mejores condiciones.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/inauguracion-1-vy9Li.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4711-se-inauguraron-las-obras-de-puesta-en-valor-de-la-plaza-san-jose-obrero",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "se-inauguraron-las-obras-de-puesta-en-valor-de-la-plaza-san-jose-obrero"
   },
   {
     "titulo": "ABRIÓ LA PREINSCRIPCIÓN PARA LA COLONIA DE VERANO 2027",
@@ -180,34 +210,24 @@
     "slug": "julian-alvarez-encabezo-el-acto-de-colacion-de-la-primera-cohorte-de-la-policia-municipal-de-lanus"
   },
   {
-    "titulo": "EL COLECTIVO SANITARIO LLEGA AL PARQUE MUNICIPAL EL CICLÓN",
-    "descripcion": "Lanús Gobierno informa que el Colectivo Sanitario estará presente este miércoles 2, jueves 3 y viernes 4 de diciembre, de 10 a 14, en el Parque Municipal El Ciclón ubicado en Colón N° 4902, en Lanús Oeste, con el fin de facilitar el acceso a controles preventivos y a distintas prestaciones médicas gratuitas para las y los lanusenses del distrito.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-10-26-at-102631-am-HE8BE.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4704-el-colectivo-sanitario-llega-al-parque-municipal-el-ciclon",
-    "fecha": "2026-11-30",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "el-colectivo-sanitario-llega-al-parque-municipal-el-ciclon"
+    "titulo": "Magdalena Sierra entregó 640 diplomas a egresados y egresadas de FinEs",
+    "descripcion": "Además, a través del programa “Avellaneda Conectada”, las y los estudiantes recibieron netbooks.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-3-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-entrego-640-diplomas-a-egresados-y-egresadas-de-fines/",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "magdalena-sierra-entrego-640-diplomas-a-egresados-y-egresadas-de-fines"
   },
   {
-    "titulo": "SE REALIZARÁN NUEVAS JORNADAS DE AUTOCUIDADO \"LANÚS SE PREPARA\"",
-    "descripcion": "Lanús Gobierno desarrollará nuevas Jornadas de Autocuidado bajo el lema “Lanús se prepara para afrontar riesgos climatológicos”, con el objetivo de brindar herramientas y conocimientos a las vecinas y a los vecinos para prevenir situaciones de riesgo y saber cómo actuar ante posibles emergencias.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-30-at-121220-kefTX.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4703-se-realizaran-nuevas-jornadas-de-autocuidado-lanus-se-prepara",
-    "fecha": "2026-11-30",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "se-realizaran-nuevas-jornadas-de-autocuidado-lanus-se-prepara"
-  },
-  {
-    "titulo": "JULIÁN ÁLVAREZ ENCABEZÓ EL ACTO POR EL 40° ANIVERSARIO DEL EMPLAZAMIENTO DEL AVIÓN EN HOMENAJE A LOS VETERANOS DE MALVINAS",
-    "descripcion": "El intendente de Lanús, Julián Álvarez, encabezó el acto en conmemoración al 40° aniversario del emplazamiento del avión F-86-F Sabre en homenaje a los Héroes de Malvinas, en la plazoleta ubicada en la intersección de la avenida Remedios de Escalada de San Martín y Concejal H. Noya, en Gerli, junto a miembros de la comunidad.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/julian-alvarez-en-el-400-aniversario-del-avion-homenaje-a-los-heroes-de-malvinas-2-M9vNj.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4702-julian-alvarez-encabezo-el-acto-por-el-400-aniversario-del-emplazamiento-del-avion-en-homenaje-a-los-veteranos-de-malvinas",
-    "fecha": "2026-11-29",
-    "volanta": "Institucional",
-    "fuente": "lanus",
-    "slug": "julian-alvarez-encabezo-el-acto-por-el-40-aniversario-del-emplazamiento-del-avion-en-homenaje-a-los-veteranos-de-malvinas"
+    "titulo": "UNICEF reconoció a Avellaneda por su trabajo en políticas públicas de infancias y adolescencias",
+    "descripcion": "Fue durante una jornada donde se destacó el compromiso con la niñez de 100 municipios de la Provincia de Buenos Aires.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-2-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/unicef-reconocio-a-avellaneda-por-su-trabajo-en-politicas-publicas-de-infancias-y-adolescencias/",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "unicef-reconocio-a-avellaneda-por-su-trabajo-en-politicas-publicas-de-infancias-y-adolescencias"
   },
   {
     "titulo": "Se inaugura el Parque Navideño de Avellaneda",
@@ -310,24 +330,24 @@
     "slug": "la-intendenta-sierra-supervisa-la-formacion-de-la-policia-municipal-de-avellaneda"
   },
   {
-    "titulo": "Convocatoria abierta para la Fiesta Nacional del Pan Dulce",
-    "descripcion": null,
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/pan-dulce2026-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/convocatoria-abierta-para-la-fiesta-nacional-del-pan-dulce/",
-    "fecha": "2026-11-16",
+    "titulo": "JORNADA DE GESTIÓN AMBIENTAL EN CAMPO AMAT",
+    "descripcion": "El Municipio de Esteban Echeverría desplegó una jornada de promoción de gestión ambiental en Campo Amat, en la localidad de Monte Grande.&#160; Las vecinas y los vecinos se acercaron a dejar pilas gastadas y aceite de cocina usado para colaborar con su reciclado. Además, se les brindó información sobre cómo proteger, mantener y presentar el entorno natural. En simultáneo, se llevó a cabo una jornada de promoción de hábitos saludables, en la que profesionales de la salud realizaron controles de presión arterial, evaluaciones clínicas, aplicación de vacunas de Calendario Nacional Obligatorio y brindaron consejos para la prevención de la hipertensión y diabetes.&#160; La jornada se replica el primer miércoles de cada mes en Campo Amat (Belgrano y Origone, Monte Grande), con el objetivo de fomentar la concientización. Por otro lado, la recolección de pilas y aceite usado se lleva adelante también en la Puerta Histórica, de lunes a viernes, de 8 a 15 horas, en Nuestras Malvinas 119 (Monte Grande). El Municipio lleva adelante semana a semana distintas acciones para fomentar el cuidado de nuestros entornos. También se lleva adelante la limpieza y saneamiento de canales y arroyos para mejorar la calidad de vida de las vecinas y los vecinos.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/jornada-de-gestion-ambiental-en-campo-amat/",
+    "fecha": "2026-12-03",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "convocatoria-abierta-para-la-fiesta-nacional-del-pan-dulce"
+    "fuente": "esteban-echeverria",
+    "slug": "jornada-de-gestion-ambiental-en-campo-amat"
   },
   {
-    "titulo": "El Municipio de Avellaneda renovó el convenio con Provincia Microcréditos para fortalecer emprendimientos locales",
-    "descripcion": "Se amplían los recursos disponibles para que más vecinos puedan acceder a créditos con tasas subsidiadas para impulsar sus proyectos.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-17.31.31-1-350x240.jpeg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/el-municipio-de-avellaneda-renovo-el-convenio-con-provincia-microcreditos-para-fortalecer-emprendimientos-locales/",
-    "fecha": "2026-11-13",
+    "titulo": "ENTREGA DE LENTES DEL PROGRAMA OFTALMOLÓGICO ECHEverRÍA EN ESCUELAS DE MONTE GRANDE Y EL JAGÜEL",
+    "descripcion": "En el marco del Programa Oftalmológico EcheVERría, el Municipio de Esteban Echeverría junto con la concejal local, Magui Gray, entregaron 458 pares de lentes a estudiantes de dos escuelas primarias y una escuela secundaria. En la Primaria N° 46 de Monte Grande se entregaron 153 anteojos, mientras que en la Primaria N° 23 de El Jagüel se distribuyeron otros 151 pares, al tiempo que se otorgaron otros 154 lentes en la Escuela Secundaria N° 13, también de El Jagüel.&#160; Anteriormente, profesionales de la salud del Municipio asistieron a dichos establecimientos para realizar controles de agudeza visual y así determinar quiénes necesitaban anteojos. Luego, cada estudiante eligió los marcos de los lentes que hoy se entregaron de forma gratuita en esas escuelas. El Programa Oftalmológico EcheVERría es una política pública local destinada a la detección temprana, diagnóstico y tratamiento de problemas de visión, garantizando el acceso a la salud visual y mejorar la calidad de vida de quienes no pueden acceder a este servicio. En lo que va de 2026, mediante este programa ya se entregaron 3.470 pares de anteojos.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/entrega-de-lentes-del-programa-oftalmologico-echeverria-en-escuelas-de-monte-grande-y-el-jaguel/",
+    "fecha": "2026-12-03",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "el-municipio-de-avellaneda-renovo-el-convenio-con-provincia-microcreditos-para-fortalecer-emprendimientos-locales"
+    "fuente": "esteban-echeverria",
+    "slug": "entrega-de-lentes-del-programa-oftalmologico-echeverria-en-escuelas-de-monte-grande-y-el-jaguel"
   },
   {
     "titulo": "EL JAGÜEL: CONTINÚAN LOS TRABAJOS DE TOMADO DE JUNTAS",
@@ -408,6 +428,86 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "avanza-la-campana-puerta-a-puerta-para-la-prevencion-del-dengue"
+  },
+  {
+    "titulo": "La Provincia presentó el portal Servicio Bonaerense de Empleo",
+    "descripcion": "El acto fue encabezado por el gobernador Axel Kicillof y el ministro de Trabajo Walter Correa. La plataforma vincula a personas que buscan empleo con oportunidades laborales, y ofrece formación y capacitación gratuita.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_DAE3039.JPG",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/la_provincia_present%C3%B3_el_portal_servicio_bonaerense_de_empleo",
+    "fecha": null,
+    "volanta": "TRABAJO",
+    "fuente": "gba",
+    "slug": "la-provincia-presento-el-portal-servicio-bonaerense-de-empleo"
+  },
+  {
+    "titulo": "Kicillof inauguró el Parque Solar de Pipinas",
+    "descripcion": "Además, el Gobernador puso en funcionamiento un Centro de Desarrollo Infantil y entregó viviendas, obras que habían sido paralizadas por el Gobierno nacional.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_1AB7866%20%281%29.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_inaugur%C3%B3_el_parque_solar_de_pipinas",
+    "fecha": null,
+    "volanta": "PUNTA INDIO",
+    "fuente": "gba",
+    "slug": "kicillof-inauguro-el-parque-solar-de-pipinas"
+  },
+  {
+    "titulo": "Kicillof: “No importa de qué potencia hablemos, la Argentina no va a ser el patio trasero de nadie”",
+    "descripcion": "El Gobernador encabezó el acto en el municipio de Punta Indio, junto al intendente local, David Angueira.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_230.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_%E2%80%9Cno_importa_de_qu%C3%A9_potencia_hablemos_la_argentina_no_va_ser",
+    "fecha": null,
+    "volanta": "DÍA DE LA SOBERANÍA NACIONAL",
+    "fuente": "gba",
+    "slug": "kicillof-no-importa-de-que-potencia-hablemos-la-argentina-no-va-a-ser-el-patio-trasero-de-nadie"
+  },
+  {
+    "titulo": "EL COLECTIVO SANITARIO LLEGA AL PARQUE MUNICIPAL EL CICLÓN",
+    "descripcion": "Lanús Gobierno informa que el Colectivo Sanitario estará presente este miércoles 2, jueves 3 y viernes 4 de diciembre, de 10 a 14, en el Parque Municipal El Ciclón ubicado en Colón N° 4902, en Lanús Oeste, con el fin de facilitar el acceso a controles preventivos y a distintas prestaciones médicas gratuitas para las y los lanusenses del distrito.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-10-26-at-102631-am-HE8BE.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4704-el-colectivo-sanitario-llega-al-parque-municipal-el-ciclon",
+    "fecha": "2026-11-30",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "el-colectivo-sanitario-llega-al-parque-municipal-el-ciclon"
+  },
+  {
+    "titulo": "SE REALIZARÁN NUEVAS JORNADAS DE AUTOCUIDADO \"LANÚS SE PREPARA\"",
+    "descripcion": "Lanús Gobierno desarrollará nuevas Jornadas de Autocuidado bajo el lema “Lanús se prepara para afrontar riesgos climatológicos”, con el objetivo de brindar herramientas y conocimientos a las vecinas y a los vecinos para prevenir situaciones de riesgo y saber cómo actuar ante posibles emergencias.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-11-30-at-121220-kefTX.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4703-se-realizaran-nuevas-jornadas-de-autocuidado-lanus-se-prepara",
+    "fecha": "2026-11-30",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "se-realizaran-nuevas-jornadas-de-autocuidado-lanus-se-prepara"
+  },
+  {
+    "titulo": "JULIÁN ÁLVAREZ ENCABEZÓ EL ACTO POR EL 40° ANIVERSARIO DEL EMPLAZAMIENTO DEL AVIÓN EN HOMENAJE A LOS VETERANOS DE MALVINAS",
+    "descripcion": "El intendente de Lanús, Julián Álvarez, encabezó el acto en conmemoración al 40° aniversario del emplazamiento del avión F-86-F Sabre en homenaje a los Héroes de Malvinas, en la plazoleta ubicada en la intersección de la avenida Remedios de Escalada de San Martín y Concejal H. Noya, en Gerli, junto a miembros de la comunidad.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/julian-alvarez-en-el-400-aniversario-del-avion-homenaje-a-los-heroes-de-malvinas-2-M9vNj.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4702-julian-alvarez-encabezo-el-acto-por-el-400-aniversario-del-emplazamiento-del-avion-en-homenaje-a-los-veteranos-de-malvinas",
+    "fecha": "2026-11-29",
+    "volanta": "Institucional",
+    "fuente": "lanus",
+    "slug": "julian-alvarez-encabezo-el-acto-por-el-40-aniversario-del-emplazamiento-del-avion-en-homenaje-a-los-veteranos-de-malvinas"
+  },
+  {
+    "titulo": "Convocatoria abierta para la Fiesta Nacional del Pan Dulce",
+    "descripcion": null,
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/pan-dulce2026-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/convocatoria-abierta-para-la-fiesta-nacional-del-pan-dulce/",
+    "fecha": "2026-11-16",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "convocatoria-abierta-para-la-fiesta-nacional-del-pan-dulce"
+  },
+  {
+    "titulo": "El Municipio de Avellaneda renovó el convenio con Provincia Microcréditos para fortalecer emprendimientos locales",
+    "descripcion": "Se amplían los recursos disponibles para que más vecinos puedan acceder a créditos con tasas subsidiadas para impulsar sus proyectos.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-12-at-17.31.31-1-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/el-municipio-de-avellaneda-renovo-el-convenio-con-provincia-microcreditos-para-fortalecer-emprendimientos-locales/",
+    "fecha": "2026-11-13",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "el-municipio-de-avellaneda-renovo-el-convenio-con-provincia-microcreditos-para-fortalecer-emprendimientos-locales"
   },
   {
     "titulo": "Lunes 30-11-26",
