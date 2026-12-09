@@ -120,6 +120,16 @@
     "slug": "kicillof-inauguro-el-nuevo-parque-solar-de-pehuen-co"
   },
   {
+    "titulo": "SE LLEVARÁ A CABO UNA NUEVA EDICIÓN DEL OPERATIVO “LANÚS TU GOBIERNO” EN LANÚS ESTE",
+    "descripcion": "Lanús Gobierno informa que este viernes 11 de diciembre, de 9 a 13, se realizará una nueva edición del operativo territorial “Lanús Tu Gobierno” en General Pico y Pitágoras en Lanús Este. La iniciativa permitirá que las vecinas y los vecinos accedan a asesorías, información sobre políticas públicas y gestiones vinculadas a distintas áreas del Municipio cerca de sus hogares.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-08-at-42217-pm-bh4xI.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4722-se-llevara-a-cabo-una-nueva-edicion-del-operativo-lanus-tu-gobierno-en-lanus-este",
+    "fecha": "2026-12-08",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "se-llevara-a-cabo-una-nueva-edicion-del-operativo-lanus-tu-gobierno-en-lanus-este"
+  },
+  {
     "titulo": "EL COLECTIVO SANITARIO LLEGA A MONTE CHINGOLO",
     "descripcion": "Lanús Gobierno informa que este miércoles 9, jueves 10 y viernes 11 de diciembre, de 10 a 14, el Colectivo Sanitario estará presente en la plaza Cavia (Tte. Cnel. Bueras y Cnel. Maure, Monte Chingolo). La propuesta busca acercar controles preventivos y distintas prestaciones médicas gratuitas a las vecinas y los vecinos.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-08-at-23814-pm-vRmOi.jpeg",
@@ -198,16 +208,6 @@
     "volanta": "Institucional",
     "fuente": "lanus",
     "slug": "julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste"
-  },
-  {
-    "titulo": "SE REALIZARÁ UNA NUEVA EDICIÓN DE LA FERIA DE ARTESANÍAS",
-    "descripcion": "Lanús Gobierno informa que este viernes 4, sábado 5 y domingo 6 de diciembre se realizará la tradicional Feria de Artesanías, Paseo de Compras y Puestos Gastronómicos en diferentes lugares abiertos del distrito, con la finalidad de respaldar la labor comercial de los emprendedores y las emprendedoras locales y acercar alternativas de consumo a precios populares.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-03-at-155352-mNlgD.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4713-se-realizara-una-nueva-edicion-de-la-feria-de-artesanias",
-    "fecha": "2026-12-03",
-    "volanta": null,
-    "fuente": "lanus",
-    "slug": "se-realizara-una-nueva-edicion-de-la-feria-de-artesanias"
   },
   {
     "titulo": "Magdalena Sierra inauguró el Parque Navideño de Avellaneda",
@@ -428,6 +428,16 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "continuan-los-trabajos-de-tomado-de-juntas-en-luis-guillon"
+  },
+  {
+    "titulo": "SE REALIZARÁ UNA NUEVA EDICIÓN DE LA FERIA DE ARTESANÍAS",
+    "descripcion": "Lanús Gobierno informa que este viernes 4, sábado 5 y domingo 6 de diciembre se realizará la tradicional Feria de Artesanías, Paseo de Compras y Puestos Gastronómicos en diferentes lugares abiertos del distrito, con la finalidad de respaldar la labor comercial de los emprendedores y las emprendedoras locales y acercar alternativas de consumo a precios populares.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-03-at-155352-mNlgD.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4713-se-realizara-una-nueva-edicion-de-la-feria-de-artesanias",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "se-realizara-una-nueva-edicion-de-la-feria-de-artesanias"
   },
   {
     "titulo": "SE LLEVARÁN ADELANTE NUEVAS EDICIONES DE LA FERIA DE LA ECONOMÍA SOCIAL “HECHO EN LANÚS”",
