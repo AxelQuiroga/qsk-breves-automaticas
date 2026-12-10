@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Más de 500 agentes municipales participaron de las capacitaciones en comunicación en 2026",
+    "descripcion": "Con el cierre de las propuestas virtuales y presenciales, consolidaron un año de formación continua destinada a fortalecer las capacidades técnicas de los equipos de comunicación de los 135 distritos bonaerenses.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/WhatsApp%20Image%202026-12-09%20at%2016.10.39.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/m%C3%A1s_de_500_agentes_municipales_participaron_de_las_capacitaciones_en",
+    "fecha": null,
+    "volanta": "FORMACIÓN",
+    "fuente": "gba",
+    "slug": "mas-de-500-agentes-municipales-participaron-de-las-capacitaciones-en-comunicacion-en-2026"
+  },
+  {
     "titulo": "Kicillof participó de la inauguración del camping de SATSAID",
     "descripcion": "Durante el acto se descubrieron dos esculturas en homenaje a los excombatientes de Malvinas y a los 30.000 desaparecidos durante la última dictadura cívico-militar.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_233.jpg",
@@ -110,14 +120,34 @@
     "slug": "kicillof-y-alak-inauguraron-el-nuevo-centro-de-atencion-de-salud-municipal-2"
   },
   {
-    "titulo": "Kicillof entregó 120 viviendas a familias de Tres Arroyos",
-    "descripcion": "Además, el Gobernador inauguró un nuevo SUM de la Comunidad y otorgó netbooks a estudiantes secundarios del distrito.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20VIVIENDA.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_120_viviendas_familias_de_tres_arroyos",
-    "fecha": null,
-    "volanta": "HÁBITAT",
-    "fuente": "gba",
-    "slug": "kicillof-entrego-120-viviendas-a-familias-de-tres-arroyos"
+    "titulo": "SE HARÁN NUEVAS EDICIONES DE LA FERIA DE LA ECONOMÍA SOCIAL \"HECHO EN LANÚS\"",
+    "descripcion": "Lanús Gobierno informa que el sábado 12 y domingo 13 de diciembre, de 16 a 20, se realizarán dos nuevas jornadas de la Feria de la Economía Social “Hecho en Lanús” en las plazas Sarmiento (avenida 9 de Julio Nº 1900) y Villa Obrera (Eva Perón N° 2400), situadas en Lanús Este.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus-0gU7z.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4727-se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus",
+    "fecha": "2026-12-10",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus"
+  },
+  {
+    "titulo": "CONTINÚAN LOS TRABAJOS DE REPOTENCIACIÓN DE LUMINARIAS EN GERLI",
+    "descripcion": "Lanús Gobierno avanza con las tareas de repotenciación lumínica sobre la avenida Teodoro Sánchez de Bustamante, en el tramo entre Gral. Deheza y Cnel. Martín Paulino Lacarra en Gerli, con el objetivo de reforzar la iluminación existente con tecnología LED, mejorar la visibilidad nocturna y brindar mayor prevención en materia de seguridad a las y los lanusenses.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli-N1UnC.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4726-continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli",
+    "fecha": "2026-12-10",
+    "volanta": "Espacios y Servicios Públicos",
+    "fuente": "lanus",
+    "slug": "continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli"
+  },
+  {
+    "titulo": "LLEGA UNA NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
+    "descripcion": "Lanús Gobierno informa que el viernes 11 de diciembre, a partir de las 9 y hasta agotar cupos, se entregarán una nueva tanda de turnos presenciales para acceder al servicio de castración itinerante gratuito de perros y gatos en la sede NIDO Jardín, ubicada en la calle José María Moreno N° 3864, en Lanús Oeste.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-10-at-113418-1DxjL.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4725-llega-una-nueva-edicion-del-punto-de-castracion-itinerante",
+    "fecha": "2026-12-10",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "llega-una-nueva-edicion-del-punto-de-castracion-itinerante"
   },
   {
     "titulo": "SIGUEN LOS TRABAJOS DE RENOVACIÓN DE LOS ESPACIOS PÚBLICOS EN LANÚS ESTE",
@@ -180,37 +210,27 @@
     "slug": "se-llevaran-adelante-nuevas-jornadas-de-autocuidado-lanus-se-prepara"
   },
   {
-    "titulo": "SE BRINDAN IMPORTANTES DESCUENTOS EN EL PAGO DE MULTAS",
-    "descripcion": "Lanús Gobierno informa que hasta el 31 de enero del 2027, los vecinos y las vecinas podrán abonar el 20% del total de sus multas de tránsito, siempre y cuando posean domicilio en el distrito y hayan hecho el curso virtual de Educación Vial.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/lanus-gobierno-brinda-descuentos-en-el-pago-de-multas-5io0i.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4718-se-brindan-importantes-descuentos-en-el-pago-de-multas",
-    "fecha": "2026-12-07",
-    "volanta": "Desarrollo Social",
-    "fuente": "lanus",
-    "slug": "se-brindan-importantes-descuentos-en-el-pago-de-multas"
+    "titulo": "Más de 25 mil personas ya visitaron el Parque Navideño de Avellaneda",
+    "descripcion": "Este fin de semana se suma “La Fiesta Nacional del Pan Dulce”, con la mejor gastronomía, sorteos y recitales en vivo.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-20.55.45-3-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/mas-de-25-mil-personas-ya-visitaron-el-parque-navideno-de-avellaneda/",
+    "fecha": "2026-12-10",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "mas-de-25-mil-personas-ya-visitaron-el-parque-navideno-de-avellaneda"
   },
   {
-    "titulo": "NUEVA EDICIÓN DE “PLAZAS SALUDABLES”: CONOCÉ CUÁLES SON LOS PUNTOS ASIGNADOS",
-    "descripcion": "Lanús Gobierno informa que del miércoles 9 al viernes 11 de diciembre, de 9 a 12, se desarrollarán nuevas jornadas del programa “Plazas Saludables” en distintos espacios públicos de Lanús Oeste. La iniciativa busca facilitar el acceso a controles médicos gratuitos, incentivar la actividad física y promover hábitos saludables entre las vecinas y los vecinos.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5129604825053072320-0HtQZ.jpg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4717-nueva-edicion-de-plazas-saludables-conoce-cuales-son-los-puntos-asignados",
-    "fecha": "2026-12-06",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "nueva-edicion-de-plazas-saludables-conoce-cuales-son-los-puntos-asignados"
+    "titulo": "Gran convocatoria en la “Batukada 2026” en el Parque Domínico",
+    "descripcion": "Las y los egresados celebraron el fin del ciclo lectivo con shows de DJ Tao, Matt Sebastián y Ventu.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-04-at-17.36.06-1-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/gran-convocatoria-en-la-batukada-2026-en-el-parque-dominico/",
+    "fecha": "2026-12-10",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "gran-convocatoria-en-la-batukada-2026-en-el-parque-dominico"
   },
   {
-    "titulo": "LLEGA UNA NUEVA EDICIÓN DEL OPERATIVO ¡AMBIENTE SÍ!",
-    "descripcion": "Lanús Gobierno informa que del miércoles 9 al sábado 12 de diciembre se llevará adelante una nueva edición del operativo ¡Ambiente Sí! en distintos espacios públicos del distrito. A través de esta propuesta, las vecinas y los vecinos podrán acercar materiales reciclables, retirar semillas de temporada y contribuir al cuidado del ambiente. Las postas funcionarán de miércoles a viernes de 10 a 13 y el sábado de 10 a 17.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5129604825053072331-1-1-Yxk0e.jpg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4716-llega-una-nueva-edicion-del-operativo-ambiente-si",
-    "fecha": "2026-12-06",
-    "volanta": "Ambiente",
-    "fuente": "lanus",
-    "slug": "llega-una-nueva-edicion-del-operativo-ambiente-si"
-  },
-  {
-    "titulo": "Magdalena Sierra inauguró el Parque Navideño de Avellaneda",
+    "titulo": "Magdalena Sierra inauguró el Parque Navideño",
     "descripcion": "Ubicado en Güemes 700, estará abierto de lunes a viernes, de 16 a 21 hs. Sábados, domingos y feriados, de 14 a 21 hs. El lunes 7 y martes 8, funcionará en horario de feriado. Entrada libre y gratuita.",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-350x240.jpg",
     "urlNoticia": "https://www.mda.gob.ar/noticias/33040/",
@@ -310,24 +330,24 @@
     "slug": "comenzo-la-entrega-de-medallas-y-diplomas-a-las-y-los-egresados-de-los-jardines-de-infantes-municipales"
   },
   {
-    "titulo": "Entrega de certificados en el cierre de la capacitación sobre el Protocolo de Actuación ante Derechos Vulnerados",
-    "descripcion": "El Municipio de Avellaneda, junto a UNICEF y el gobierno de la Provincia de Buenos Aires, promueve la formación permanente para construir una ciudad que cuida y protege a sus infancias y adolescencias.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-2-2-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/entrega-de-certificados-en-el-cierre-de-la-capacitacion-sobre-el-protocolo-de-actuacion-ante-derechos-vulnerados/",
-    "fecha": "2026-11-20",
+    "titulo": "MONTE GRANDE SUR: EL MUNICIPIO CONTINÚA CON LAS OBRAS DE BACHEO",
+    "descripcion": "El Municipio de Esteban Echeverría avanza con las tareas de bacheo en calles y avenidas de todas las localidades del distrito. En esta oportunidad, los trabajos se llevaron adelante en la intersección de las calles Gral. Las Heras y Luján, en Monte Grande Sur. Las intervenciones estuvieron a cargo de cuadrillas municipales que realizaron la reparación de sectores con deterioro del pavimento mediante la aplicación de asfalto caliente. Este procedimiento consiste principalmente en la colocación de mezcla asfáltica a alta temperatura, lo que permite recomponer la superficie de la calzada y garantizar condiciones adecuadas de circulación. Los trabajos se enmarcan en el plan integral de mantenimiento vial que el Municipio ejecuta con financiamiento propio, el cual contempla tareas de bacheo, pavimentación, repavimentación y sellado de juntas en calles y avenidas de las distintas localidades del distrito.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/monte-grande-sur-el-municipio-continua-con-las-obras-de-bacheo/",
+    "fecha": "2026-12-10",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "entrega-de-certificados-en-el-cierre-de-la-capacitacion-sobre-el-protocolo-de-actuacion-ante-derechos-vulnerados"
+    "fuente": "esteban-echeverria",
+    "slug": "monte-grande-sur-el-municipio-continua-con-las-obras-de-bacheo"
   },
   {
-    "titulo": "Axel Kicillof y Magdalena Sierra entregaron 55 viviendas en Avellaneda",
-    "descripcion": "El Municipio de Avellaneda, en articulación con el Gobierno provincial, garantizó la continuidad de las obras y finalizó proyectos interrumpidos por falta de financiamiento del Gobierno nacional.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-2-1-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/axel-kicillof-y-magdalena-sierra-entregaron-55-viviendas-en-avellaneda/",
-    "fecha": "2026-11-19",
+    "titulo": "FERNANDO GRAY PARTICIPÓ DEL ALMUERZO DE FIN DE AÑO DEL CENTRO DE ALMACENEROS DE ESTEBAN ECHEVERRÍA",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, participó del almuerzo de cierre de año del Centro de Almaceneros Minoristas, Autoservicios y Afines de Esteban Echeverría. “Cerramos un nuevo año junto a las trabajadoras y los trabajadores del distrito. En la situación complicada que se encuentra atravesando el país, es muy importante acompañar y fortalecer a estos espacios que diariamente impulsan el desarrollo de nuestra comunidad”, expresó Fernando Gray, quien estuvo acompañado por el presidente de la institución, Marcelo Andrade; el vicepresidente, Juan Carlos Tronchín; el subsecretario de Gobierno, Alejandro Bonomo; la directora general de Entidades Intermedias, Tamara Crosta; y la directora general de Habilitaciones, Elizabeth Duca. Durante el encuentro, el intendente compartió un almuerzo con integrantes de la institución y comerciantes del distrito. Además, hizo entrega de un subsidio destinado a colaborar con la compra de elementos de pinturería, sanitarios, iluminación, equipamiento de cocina y griferías para la sede de la entidad. El Centro de Almaceneros Minoristas, Autoservicios y Afines de Esteban Echeverría lleva 61 años de funcionamiento en el municipio. Es un espacio que nuclea a comerciantes del distrito y desarrolla acciones orientadas a representar los intereses del sector y acompañar el crecimiento de la actividad comercial local.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-participo-del-almuerzo-de-fin-de-ano-del-centro-de-almaceneros-de-esteban-echeverria/",
+    "fecha": "2026-12-09",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "axel-kicillof-y-magdalena-sierra-entregaron-55-viviendas-en-avellaneda"
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-participo-del-almuerzo-de-fin-de-ano-del-centro-de-almaceneros-de-esteban-echeverria"
   },
   {
     "titulo": "PROGRAMA OFTALMOLÓGICO ECHEverRÍA: EL MUNICIPIO ENTREGÓ 4.068 PARES DE LENTES EN 2026",
@@ -408,6 +428,66 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "fernando-gray-recorrio-la-expo-esteban-echeverria"
+  },
+  {
+    "titulo": "Kicillof entregó 120 viviendas a familias de Tres Arroyos",
+    "descripcion": "Además, el Gobernador inauguró un nuevo SUM de la Comunidad y otorgó netbooks a estudiantes secundarios del distrito.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20VIVIENDA.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_120_viviendas_familias_de_tres_arroyos",
+    "fecha": null,
+    "volanta": "HÁBITAT",
+    "fuente": "gba",
+    "slug": "kicillof-entrego-120-viviendas-a-familias-de-tres-arroyos"
+  },
+  {
+    "titulo": "SE BRINDAN IMPORTANTES DESCUENTOS EN EL PAGO DE MULTAS",
+    "descripcion": "Lanús Gobierno informa que hasta el 31 de enero del 2027, los vecinos y las vecinas podrán abonar el 20% del total de sus multas de tránsito, siempre y cuando posean domicilio en el distrito y hayan hecho el curso virtual de Educación Vial.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/lanus-gobierno-brinda-descuentos-en-el-pago-de-multas-5io0i.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4718-se-brindan-importantes-descuentos-en-el-pago-de-multas",
+    "fecha": "2026-12-07",
+    "volanta": "Desarrollo Social",
+    "fuente": "lanus",
+    "slug": "se-brindan-importantes-descuentos-en-el-pago-de-multas"
+  },
+  {
+    "titulo": "NUEVA EDICIÓN DE “PLAZAS SALUDABLES”: CONOCÉ CUÁLES SON LOS PUNTOS ASIGNADOS",
+    "descripcion": "Lanús Gobierno informa que del miércoles 9 al viernes 11 de diciembre, de 9 a 12, se desarrollarán nuevas jornadas del programa “Plazas Saludables” en distintos espacios públicos de Lanús Oeste. La iniciativa busca facilitar el acceso a controles médicos gratuitos, incentivar la actividad física y promover hábitos saludables entre las vecinas y los vecinos.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5129604825053072320-0HtQZ.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4717-nueva-edicion-de-plazas-saludables-conoce-cuales-son-los-puntos-asignados",
+    "fecha": "2026-12-06",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "nueva-edicion-de-plazas-saludables-conoce-cuales-son-los-puntos-asignados"
+  },
+  {
+    "titulo": "LLEGA UNA NUEVA EDICIÓN DEL OPERATIVO ¡AMBIENTE SÍ!",
+    "descripcion": "Lanús Gobierno informa que del miércoles 9 al sábado 12 de diciembre se llevará adelante una nueva edición del operativo ¡Ambiente Sí! en distintos espacios públicos del distrito. A través de esta propuesta, las vecinas y los vecinos podrán acercar materiales reciclables, retirar semillas de temporada y contribuir al cuidado del ambiente. Las postas funcionarán de miércoles a viernes de 10 a 13 y el sábado de 10 a 17.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5129604825053072331-1-1-Yxk0e.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4716-llega-una-nueva-edicion-del-operativo-ambiente-si",
+    "fecha": "2026-12-06",
+    "volanta": "Ambiente",
+    "fuente": "lanus",
+    "slug": "llega-una-nueva-edicion-del-operativo-ambiente-si"
+  },
+  {
+    "titulo": "Entrega de certificados en el cierre de la capacitación sobre el Protocolo de Actuación ante Derechos Vulnerados",
+    "descripcion": "El Municipio de Avellaneda, junto a UNICEF y el gobierno de la Provincia de Buenos Aires, promueve la formación permanente para construir una ciudad que cuida y protege a sus infancias y adolescencias.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-2-2-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/entrega-de-certificados-en-el-cierre-de-la-capacitacion-sobre-el-protocolo-de-actuacion-ante-derechos-vulnerados/",
+    "fecha": "2026-11-20",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "entrega-de-certificados-en-el-cierre-de-la-capacitacion-sobre-el-protocolo-de-actuacion-ante-derechos-vulnerados"
+  },
+  {
+    "titulo": "Axel Kicillof y Magdalena Sierra entregaron 55 viviendas en Avellaneda",
+    "descripcion": "El Municipio de Avellaneda, en articulación con el Gobierno provincial, garantizó la continuidad de las obras y finalizó proyectos interrumpidos por falta de financiamiento del Gobierno nacional.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-2-1-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/axel-kicillof-y-magdalena-sierra-entregaron-55-viviendas-en-avellaneda/",
+    "fecha": "2026-11-19",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "axel-kicillof-y-magdalena-sierra-entregaron-55-viviendas-en-avellaneda"
   },
   {
     "titulo": "CRONOGRAMA DE SERVICIOS DURANTE LOS PRÓXIMOS FERIADOS",
