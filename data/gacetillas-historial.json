@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Kicillof participó de la inauguración del camping de SATSAID",
+    "descripcion": "Durante el acto se descubrieron dos esculturas en homenaje a los excombatientes de Malvinas y a los 30.000 desaparecidos durante la última dictadura cívico-militar.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_233.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_particip%C3%B3_de_la_inauguraci%C3%B3n_del_camping_de_satsaid",
+    "fecha": null,
+    "volanta": "LA PLATA",
+    "fuente": "gba",
+    "slug": "kicillof-participo-de-la-inauguracion-del-camping-de-satsaid"
+  },
+  {
     "titulo": "Kicillof asistió a un acto de reconocimiento a Lula da Silva y se reunió con el presidente Yamandú Orsi",
     "descripcion": "En el marco del reconocimiento al mandatario brasileño por su compromiso con la unidad latinoamericana, el gobernador bonaerense acompañó la distinción en la Intendencia de Montevideo.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK_Lula1.jpg",
@@ -110,14 +120,24 @@
     "slug": "kicillof-entrego-120-viviendas-a-familias-de-tres-arroyos"
   },
   {
-    "titulo": "Kicillof inauguró el nuevo Parque Solar de Pehuen Có",
-    "descripcion": "Además, el Gobernador puso en funcionamiento un SUM de la comunidad para el desarrollo de talleres y actividades culturales.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_AK%20PANEL%20SOLAR.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_inaugur%C3%B3_el_nuevo_parque_solar_de_pehuen_c%C3%B3",
-    "fecha": null,
-    "volanta": "CORONEL ROSALES",
-    "fuente": "gba",
-    "slug": "kicillof-inauguro-el-nuevo-parque-solar-de-pehuen-co"
+    "titulo": "SIGUEN LOS TRABAJOS DE RENOVACIÓN DE LOS ESPACIOS PÚBLICOS EN LANÚS ESTE",
+    "descripcion": "Lanús Gobierno continúa con el mejoramiento de los espacios públicos en diversos barrios del distrito, con el objetivo de que las y los lanusenses puedan disfrutar en familia de lugares de calidad, con equipamiento renovado y en las mejores condiciones.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/siguen-los-trabajos-de-renovacion-de-los-espacios-publicos-en-lanus-este-1-uLbiQ.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4724-siguen-los-trabajos-de-renovacion-de-los-espacios-publicos-en-lanus-este",
+    "fecha": "2026-12-09",
+    "volanta": "Obras Públicas",
+    "fuente": "lanus",
+    "slug": "siguen-los-trabajos-de-renovacion-de-los-espacios-publicos-en-lanus-este"
+  },
+  {
+    "titulo": "LLEGA UNA NUEVA JORNADA DEL PROGRAMA “TARDES DE VACUNACIÓN” A VALENTÍN ALSINA",
+    "descripcion": "Lanús Gobierno realizará este viernes 11 de diciembre, de 17 a 20, una nueva jornada del programa “Tardes de Vacunación” en el Parque Municipal San Martín, ubicado en Cnel. Sayos N° 2302, en la localidad de Valentín Alsina.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-09-at-100724-TK0TE.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4723-llega-una-nueva-jornada-del-programa-tardes-de-vacunacion-a-valentin-alsina",
+    "fecha": "2026-12-09",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "llega-una-nueva-jornada-del-programa-tardes-de-vacunacion-a-valentin-alsina"
   },
   {
     "titulo": "SE LLEVARÁ A CABO UNA NUEVA EDICIÓN DEL OPERATIVO “LANÚS TU GOBIERNO” EN LANÚS ESTE",
@@ -188,26 +208,6 @@
     "volanta": "Ambiente",
     "fuente": "lanus",
     "slug": "llega-una-nueva-edicion-del-operativo-ambiente-si"
-  },
-  {
-    "titulo": "SE VIENE UNA NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
-    "descripcion": "Lanús Gobierno llevará adelante este lunes 7, miércoles 9 y viernes 11 de diciembre, de 13:30 a 16:30, una nueva edición del Paseo de Compras 25 de Mayo, ubicado en Santiago Plaul N° 3201, en Lanús Oeste.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5150180334032235971-rgdhL.jpg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4715-se-viene-una-nueva-edicion-del-paseo-de-compras-25-de-mayo",
-    "fecha": "2026-12-05",
-    "volanta": "Control Comunal",
-    "fuente": "lanus",
-    "slug": "se-viene-una-nueva-edicion-del-paseo-de-compras-25-de-mayo"
-  },
-  {
-    "titulo": "JULIÁN ÁLVAREZ ENTREGÓ UN SUBSIDIO A LOS BOMBEROS VOLUNTARIOS DE LANÚS Y DE LANÚS OESTE",
-    "descripcion": "El intendente de Lanús, Julián Álvarez, encabezó la entrega de un subsidio a los Bomberos Voluntarios de Lanús y Lanús Oeste que está destinado a fortalecer su equipamiento e infraestructura, con el objetivo de contar con más y mejores elementos de trabajo frente a las distintas emergencias que se presenten en el distrito.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste-r0mZo.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4714-julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste",
-    "fecha": "2026-12-04",
-    "volanta": "Institucional",
-    "fuente": "lanus",
-    "slug": "julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste"
   },
   {
     "titulo": "Magdalena Sierra inauguró el Parque Navideño de Avellaneda",
@@ -330,6 +330,26 @@
     "slug": "axel-kicillof-y-magdalena-sierra-entregaron-55-viviendas-en-avellaneda"
   },
   {
+    "titulo": "PROGRAMA OFTALMOLÓGICO ECHEverRÍA: EL MUNICIPIO ENTREGÓ 4.068 PARES DE LENTES EN 2026",
+    "descripcion": "Con un total de 4.068 pares de lentes otorgados en 2026 a estudiantes de escuelas primarias y secundarias del distrito, el Municipio de Esteban Echeverría cerró el año con una última entrega en dos instituciones educativas de Monte Grande Sur. Junto con la concejal Magui Gray, en esta oportunidad los equipos repartieron un total de 279 anteojos. En la Escuela Primaria N° 39 se entregaron 139 anteojos, mientras que en la Escuela Secundaria N° 31 se otorgaron un total de 140 pares a chicas y chicos. Anteriormente, profesionales de la salud del Municipio asistieron a dichos establecimientos para realizar controles de agudeza visual y así determinar quiénes necesitaban anteojos. Luego, cada estudiante eligió los marcos de los lentes que posteriormente se entregaron de forma gratuita en esas escuelas. El Programa Oftalmológico EcheVERría es una política pública local destinada a la detección temprana, diagnóstico y tratamiento de problemas de visión, garantizando el acceso a la salud visual y mejorar la calidad de vida de quienes no pueden acceder a este servicio.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/programa-oftalmologico-echeverria-el-municipio-entrego-4-068-pares-de-lentes-en-2026/",
+    "fecha": "2026-12-09",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "programa-oftalmologico-echeverria-el-municipio-entrego-4068-pares-de-lentes-en-2026"
+  },
+  {
+    "titulo": "FERNANDO GRAY ASISTIÓ A LA MISA POR EL DÍA DE LA INMACULADA CONCEPCIÓN DE LA VIRGEN MARÍA",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, participó de la misa por el Día de la Inmaculada Concepción de la Virgen María, patrona del distrito. La ceremonia religiosa se realizó en la parroquia homónima de Monte Grande, ubicada frente a la plaza Mitre. “Un año más celebrando un momento muy importante para la comunidad. Además, acompañamos esta fecha tan especial con otro evento que reúne a todas las familias, como es la puesta en funcionamiento de las luces de nuestro árbol de Navidad”, expresó Fernando Gray, tras la celebración oficiada por el cura párroco, el padre Waldo Britez. Finalizada la ceremonia, el jefe comunal, junto con vecinas y vecinos, presenció el primer encendido del año de las luces del árbol navideño, una estructura tradicional a la que se acercan cientos de familias para sacarse fotos. Como en cada edición, el Municipio de Esteban Echeverría instaló el emblemático árbol en el centro de la plaza Mitre, frente al edificio municipal. La estructura metálica mide 15 metros de altura y cuenta con 11 círculos concéntricos de hierro, donde se distribuyen luminarias LED que cambian de tono y cascadas de luces cálidas. En la cúspide, luce una estrella iluminada con tiras LED en todas sus caras.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-asistio-a-la-misa-por-el-dia-de-la-inmaculada-concepcion-de-la-virgen-maria-2/",
+    "fecha": "2026-12-09",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-asistio-a-la-misa-por-el-dia-de-la-inmaculada-concepcion-de-la-virgen-maria"
+  },
+  {
     "titulo": "EL MUNICIPIO AVANZA CON LAS TAREAS DE BACHEO EN MONTE GRANDE SUR",
     "descripcion": "Como parte de las acciones permanentes de mantenimiento de la red vial urbana de todo el distrito, los equipos de trabajo del Municipio de Esteban Echeverría llevaron adelante tareas de bacheo con asfalto caliente en la localidad de Monte Grande Sur. Las mismas se realizaron en la calle Uruguay entre Cristóbal Colón y Pedro Farina. Las cuadrillas realizaron la reparación de sectores con deterioro del pavimento mediante la aplicación de asfalto caliente. Este procedimiento consiste principalmente en la colocación de mezcla asfáltica a alta temperatura, lo que permite recomponer la superficie de la calzada y garantizar condiciones adecuadas de circulación. Los trabajos se enmarcan en el plan integral de mantenimiento vial que el Municipio ejecuta con financiamiento propio, el cual contempla tareas de bacheo, pavimentación, repavimentación y sellado de juntas en calles y avenidas de las distintas localidades del distrito.",
     "imagenUrl": null,
@@ -408,6 +428,36 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "con-gran-concurrencia-finalizo-el-primer-dia-de-expo-esteban-echeverria"
+  },
+  {
+    "titulo": "Kicillof inauguró el nuevo Parque Solar de Pehuen Có",
+    "descripcion": "Además, el Gobernador puso en funcionamiento un SUM de la comunidad para el desarrollo de talleres y actividades culturales.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_AK%20PANEL%20SOLAR.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_inaugur%C3%B3_el_nuevo_parque_solar_de_pehuen_c%C3%B3",
+    "fecha": null,
+    "volanta": "CORONEL ROSALES",
+    "fuente": "gba",
+    "slug": "kicillof-inauguro-el-nuevo-parque-solar-de-pehuen-co"
+  },
+  {
+    "titulo": "SE VIENE UNA NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
+    "descripcion": "Lanús Gobierno llevará adelante este lunes 7, miércoles 9 y viernes 11 de diciembre, de 13:30 a 16:30, una nueva edición del Paseo de Compras 25 de Mayo, ubicado en Santiago Plaul N° 3201, en Lanús Oeste.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5150180334032235971-rgdhL.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4715-se-viene-una-nueva-edicion-del-paseo-de-compras-25-de-mayo",
+    "fecha": "2026-12-05",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "se-viene-una-nueva-edicion-del-paseo-de-compras-25-de-mayo"
+  },
+  {
+    "titulo": "JULIÁN ÁLVAREZ ENTREGÓ UN SUBSIDIO A LOS BOMBEROS VOLUNTARIOS DE LANÚS Y DE LANÚS OESTE",
+    "descripcion": "El intendente de Lanús, Julián Álvarez, encabezó la entrega de un subsidio a los Bomberos Voluntarios de Lanús y Lanús Oeste que está destinado a fortalecer su equipamiento e infraestructura, con el objetivo de contar con más y mejores elementos de trabajo frente a las distintas emergencias que se presenten en el distrito.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste-r0mZo.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4714-julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste",
+    "fecha": "2026-12-04",
+    "volanta": "Institucional",
+    "fuente": "lanus",
+    "slug": "julian-alvarez-entrego-un-subsidio-a-los-bomberos-voluntarios-de-lanus-y-de-lanus-oeste"
   },
   {
     "titulo": "AVANZAN LAS TAREAS DE FUMIGACIÓN EN ESTEBAN ECHEVERRÍA",
