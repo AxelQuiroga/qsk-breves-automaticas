@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Kicillof encabezó el acto de egreso de 2.600 oficiales de la Policía provincial",
+    "descripcion": "Fue en el marco del 205º aniversario de la creación de la fuerza, donde además se entregaron reconocimientos y distinciones al personal.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_234.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_encabez%C3%B3_el_acto_de_egreso_de_2600_oficiales_de_la_polic%C3%ADa",
+    "fecha": null,
+    "volanta": "INSTITUTO VUCETICH",
+    "fuente": "gba",
+    "slug": "kicillof-encabezo-el-acto-de-egreso-de-2600-oficiales-de-la-policia-provincial"
+  },
+  {
     "titulo": "Kicillof encabezó una clase magistral de Economía Política",
     "descripcion": "Fue dictada en el marco de la Maestría en Economía Política de la institución.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_1AB1142%20%282%29.jpg",
@@ -110,14 +120,14 @@
     "slug": "kicillof-se-reunio-con-intendentes-y-entrego-equipamiento-para-fortalecer-la-respuesta-ante-el-fenomeno-de-el-nino"
   },
   {
-    "titulo": "Finalizó la segunda edición del curso \"Gestión en Comunicación de Riesgos\"",
-    "descripcion": "De la propuesta participaron 22 municipios bonaerenses, 19 provincias argentinas y dos países, en un espacio de formación e intercambio sobre el rol de la comunicación en la gestión del riesgo",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Foto_curso_riesgo.jfif_.jpeg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/finaliz%C3%B3_la_segunda_edici%C3%B3n_del_curso_gesti%C3%B3n_en_comunicaci%C3%B3n_de",
-    "fecha": null,
-    "volanta": "COMUNICACIÓN",
-    "fuente": "gba",
-    "slug": "finalizo-la-segunda-edicion-del-curso-gestion-en-comunicacion-de-riesgos"
+    "titulo": "SE DESARROLLARÁ UNA NUEVA JORNADA DE AUTOCUIDADO “LANÚS SE PREPARA” EN EL PARQUE CENTRAL LAS COLONIAS",
+    "descripcion": "Lanús Gobierno llevará adelante una nueva Jornada de Autocuidado “Lanús se prepara para afrontar riesgos climatológicos” este sábado 12 de diciembre, de 15 a 18, en el Anfiteatro Natural del Parque Central Las Colonias, ubicado en Salta y Purita en Remedios de Escalada, que en esta oportunidad estará a cargo de los Bomberos Voluntarios de Lanús.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-11-at-41143-pm-qymMd.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4729-se-desarrollara-una-nueva-jornada-de-autocuidado-lanus-se-prepara-en-el-parque-central-las-colonias",
+    "fecha": "2026-12-11",
+    "volanta": "Espacios y Servicios Públicos",
+    "fuente": "lanus",
+    "slug": "se-desarrollara-una-nueva-jornada-de-autocuidado-lanus-se-prepara-en-el-parque-central-las-colonias"
   },
   {
     "titulo": "SE LLEVA A CABO UNA NUEVA EDICIÓN DE LA FERIA DE ARTESANÍAS",
@@ -198,16 +208,6 @@
     "volanta": "Salud",
     "fuente": "lanus",
     "slug": "el-colectivo-sanitario-llega-a-monte-chingolo"
-  },
-  {
-    "titulo": "LLEGA EL FESTIVAL “UNIDOS POR ESCALADA” CON LOS SHOWS DE RÁFAGA, LOS AUTÉNTICOS DECADENTES Y LOS TULIPANES",
-    "descripcion": "Lanús Gobierno informa que el sábado 12 de diciembre, a partir de las 16, se realizará el Festival Solidario “Unidos por Escalada” en la plaza Mariano Moreno, ubicada en la avenida Hipólito Yrigoyen N° 6200, en Remedios de Escalada, donde se presentarán variados conjuntos musicales y también habrá propuestas gastronómicas, sorteos y muchas más sorpresas.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/slide-j2Tw2.jpg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4720-llega-el-festival-unidos-por-escalada-con-los-shows-de-rafaga-los-autenticos-decadentes-y-los-tulipanes",
-    "fecha": "2026-12-07",
-    "volanta": null,
-    "fuente": "lanus",
-    "slug": "llega-el-festival-unidos-por-escalada-con-los-shows-de-rafaga-los-autenticos-decadentes-y-los-tulipanes"
   },
   {
     "titulo": "En el Día de los Derechos Humanos, Magdalena Sierra participó del “Encuentro de Soberanía y Género” en el Museo Malvinas",
@@ -330,6 +330,26 @@
     "slug": "magdalena-sierra-lanzo-el-plan-de-viviendas-tu-casa-tu-futuro-en-avellaneda"
   },
   {
+    "titulo": "EL JAGÜEL: CONTINÚAN LAS OBRAS DE BACHEO",
+    "descripcion": "Los equipos del Municipio de Esteban Echeverría llevaron adelante tareas de bacheo en la localidad de El Jagüel. En esta oportunidad, los trabajos se centraron sobre la calle Yapeyú entre Edison y 12 de Octubre. Las intervenciones se focalizaron en la reparación de sectores con deterioro del pavimento mediante la aplicación de asfalto caliente. Este procedimiento consiste en la colocación de mezcla asfáltica a alta temperatura, lo que permite recomponer la superficie de la calzada y garantizar condiciones adecuadas de circulación. Los trabajos se enmarcan en el plan integral de mantenimiento vial que el Municipio ejecuta con financiamiento propio, el cual contempla tareas de bacheo, pavimentación, repavimentación y sellado de juntas en calles y avenidas de las distintas localidades del distrito.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/el-jaguel-continuan-las-obras-de-bacheo/",
+    "fecha": "2026-12-11",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "el-jaguel-continuan-las-obras-de-bacheo"
+  },
+  {
+    "titulo": "CONTINÚAN LOS TRABAJOS DE FUMIGACIÓN EN ESTEBAN ECHEVERRÍA",
+    "descripcion": "Los equipos del Municipio de Esteban Echeverría siguen realizando tareas de fumigación en todo el distrito para prevenir la reproducción del mosquito Aedes aegypti, transmisor de enfermedades virales como el dengue. En esta oportunidad, las tareas se llevaron a cabo en los barrios San Sebastián Oeste, Sarmiento, Patria Grande, Transradio, El Gaucho, Las Praderas, San Carlos, San Sebastián Este, Santa Adela y Olimpo (9 de Abril); Parish Robertson (Luis Guillón); Las Talitas, Primo, 25 de Mayo, Noroeste Centro, Chimondegui, Esteban Echeverría y La Campana (Monte Grande); La Victoria, Los Pinos, Santa Mónica, Las Marinas, Las Chacritas, Maipú y San Roque (Monte Grande Sur); y El Jagüel, Don Mariano, Altos de Monte Grande, Santa María, La Sofía, Siglo XX y Coca Cola (El Jagüel). Como complemento de estas acciones, se recomienda a la comunidad realizar la limpieza de jardines, eliminar objetos que puedan acumular agua y utilizar repelentes, tanto ambientales como personales. Los operativos son gratuitos y están a cargo de personal autorizado por la comuna. Se recuerda que dicho personal no está facultado para realizar cobros por estos trabajos en la vía pública. Ante cualquier consulta o denuncia, las vecinas y los vecinos pueden comunicarse con el Centro de Atención al Vecino (CAV) llamando al 0810-999-6800, por WhatsApp al 15-5131-6800 (solo para chats) o enviando un correo electrónico a cavee@estebanecheverria.gob.ar.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/continuan-los-trabajos-de-fumigacion-en-esteban-echeverria-5/",
+    "fecha": "2026-12-11",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "continuan-los-trabajos-de-fumigacion-en-esteban-echeverria"
+  },
+  {
     "titulo": "FERNANDO GRAY ENTREGÓ 74 NOTEBOOKS DEL PROGRAMA CONECTAR IGUALDAD DE LA PROVINCIA DE BUENOS AIRES A EGRESADAS Y EGRESADOS DE EDUCACIÓN ESPECIAL ESTATAL",
     "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, participó de la entrega de 74 notebooks del Programa Conectar Igualdad de la provincia de Buenos Aires destinadas a egresadas y egresados de establecimientos de Educación Especial del distrito. El acto se llevó a cabo en el Salón de los Espejos del Polo Judicial de Monte Grande. “Esta política pública para que las chicas y los chicos tengan mejores herramientas informáticas es muy importante y debe mantener una continuidad. Esto les permitirá a las alumnas y los alumnos desarrollarse mejor en su futuro desempeño educativo, profesional y en todos los emprendimientos que lleven adelante”, señaló Fernando Gray. El jefe comunal estuvo acompañado por el director de Educación Especial de la provincia de Buenos Aires, &#160;Sebastián Urquiza; la presidenta del Honorable Concejo Deliberante, Valeria Bellizzi; el presidente del Consejo Escolar, David De Lio; la subsecretaria de Desarrollo Social, Valeria Alonso; la jefa regional de Educación, María Inés Centurión; y la inspectora de Educación Especial, Julieta Ávalos.También participaron integrantes de los equipos directivos de los establecimientos educativos y del equipo de Educación de la Dirección de Tecnología Educativa de la Región 5. Durante el encuentro se realizó la entrega simbólica de 15 equipos, correspondientes a un total de 74 notebooks destinadas a estudiantes de la Escuela Especial N.º 501 “Hijos de la Tierra”; la Escuela Especial N.º 502 “Quillagua”; la Escuela Especial N.º 503; el Centro de Formación Integral de la Escuela Especial N.º 1; y la Escuela Especial N.º 504, de 9 de Abril. El programa bonaerense Conectar Igualdad es una iniciativa impulsada por la Dirección General de Cultura y Educación, cuyo objetivo es reducir la brecha digital, fortalecer los aprendizajes y generar igualdad de oportunidades educativas.",
     "imagenUrl": null,
@@ -408,6 +428,26 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "programa-oftalmologico-echeverria-controles-visuales-a-estudiantes-de-escuela-primarias-y-secundarias-del-distrito"
+  },
+  {
+    "titulo": "Finalizó la segunda edición del curso \"Gestión en Comunicación de Riesgos\"",
+    "descripcion": "De la propuesta participaron 22 municipios bonaerenses, 19 provincias argentinas y dos países, en un espacio de formación e intercambio sobre el rol de la comunicación en la gestión del riesgo",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Foto_curso_riesgo.jfif_.jpeg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/finaliz%C3%B3_la_segunda_edici%C3%B3n_del_curso_gesti%C3%B3n_en_comunicaci%C3%B3n_de",
+    "fecha": null,
+    "volanta": "COMUNICACIÓN",
+    "fuente": "gba",
+    "slug": "finalizo-la-segunda-edicion-del-curso-gestion-en-comunicacion-de-riesgos"
+  },
+  {
+    "titulo": "LLEGA EL FESTIVAL “UNIDOS POR ESCALADA” CON LOS SHOWS DE RÁFAGA, LOS AUTÉNTICOS DECADENTES Y LOS TULIPANES",
+    "descripcion": "Lanús Gobierno informa que el sábado 12 de diciembre, a partir de las 16, se realizará el Festival Solidario “Unidos por Escalada” en la plaza Mariano Moreno, ubicada en la avenida Hipólito Yrigoyen N° 6200, en Remedios de Escalada, donde se presentarán variados conjuntos musicales y también habrá propuestas gastronómicas, sorteos y muchas más sorpresas.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/slide-j2Tw2.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4720-llega-el-festival-unidos-por-escalada-con-los-shows-de-rafaga-los-autenticos-decadentes-y-los-tulipanes",
+    "fecha": "2026-12-07",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "llega-el-festival-unidos-por-escalada-con-los-shows-de-rafaga-los-autenticos-decadentes-y-los-tulipanes"
   },
   {
     "titulo": "FERNANDO GRAY ASISTIÓ A LA CELEBRACIÓN DEL 42° ANIVERSARIO DE LA UNIÓN TRADICIONALISTA EL PIAL DE ESTEBAN ECHEVERRÍA",
