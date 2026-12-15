@@ -1,5 +1,35 @@
 [
   {
+    "titulo": "El Ministerio de Comunicación Pública y Ediciones Bonaerenses presentan “Pequeñas Grandes Historias”",
+    "descripcion": "Se trata de una publicación que narra hechos y destaca personajes de la historia de la provincia de Buenos Aires y que nació de las columnas de la historiadora Eugenia Younis en Radio Provincia.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/WhatsApp%20Image%202026-12-15%20at%2009.47.16.jpeg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/el_ministerio_de_comunicaci%C3%B3n_p%C3%BAblica_y_ediciones_bonaerenses",
+    "fecha": null,
+    "volanta": "TERRITORIO E IDENTIDAD",
+    "fuente": "gba",
+    "slug": "el-ministerio-de-comunicacion-publica-y-ediciones-bonaerenses-presentan-pequenas-grandes-historias"
+  },
+  {
+    "titulo": "Kicillof recorrió el nuevo Centro de Atención Primaria de la Salud de Mar del Tuyú",
+    "descripcion": "Equipado con cuatro consultorios, shockroom y farmacia, el espacio suma además una ambulancia de alta complejidad para fortalecer el sistema público de atención sanitaria.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Mar%20del%20tuyu.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_recorri%C3%B3_el_nuevo_centro_de_atenci%C3%B3n_primaria_de_la_salud_0",
+    "fecha": null,
+    "volanta": "PARTIDO DE LA COSTA",
+    "fuente": "gba",
+    "slug": "kicillof-recorrio-el-nuevo-centro-de-atencion-primaria-de-la-salud-de-mar-del-tuyu"
+  },
+  {
+    "titulo": "Kicillof inauguró la transformación en Autovía de la Ruta 11 entre Villa Gesell y Mar Chiquita",
+    "descripcion": "La obra mejorará la seguridad vial para los más de 7.000 vehículos diarios que circulan durante la temporada de verano.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_235.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_inaugur%C3%B3_la_transformaci%C3%B3n_en_autov%C3%ADa_de_la_ruta_11_entre",
+    "fecha": null,
+    "volanta": "INFRAESTRUCTURA",
+    "fuente": "gba",
+    "slug": "kicillof-inauguro-la-transformacion-en-autovia-de-la-ruta-11-entre-villa-gesell-y-mar-chiquita"
+  },
+  {
     "titulo": "Kicillof encabezó el acto de egreso de 2.600 oficiales de la Policía provincial",
     "descripcion": "Fue en el marco del 205º aniversario de la creación de la fuerza, donde además se entregaron reconocimientos y distinciones al personal.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_234.jpg",
@@ -90,34 +120,34 @@
     "slug": "kicillof-suscribio-convenios-de-cooperacion-en-la-provincia-de-santa-fe"
   },
   {
-    "titulo": "Kicillof y Alak presentaron la 3° etapa del Plan Integral de Seguridad Municipal",
-    "descripcion": "El programa incorpora 1.200 cámaras nuevas, 2.400 dispositivos de videovigilancia, más de 500 km de fibra óptica, drones, un anillo digital de lectura de patentes y la formación del Grupo Especial de Prevención (GEP)",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/COM.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_alak_presentaron_la_3%C2%B0_etapa_del_plan_integral_de",
-    "fecha": null,
-    "volanta": "LA PLATA",
-    "fuente": "gba",
-    "slug": "kicillof-y-alak-presentaron-la-3-etapa-del-plan-integral-de-seguridad-municipal"
+    "titulo": "JULIÁN ÁLVAREZ RECORRIÓ EL COMIENZO DE LA OBRA DE PUESTA EN VALOR DEL BOULEVARD DE LA AVENIDA REMEDIOS DE ESCALADA DE SAN MARTÍN",
+    "descripcion": "El intendente de Lanús, Julián Álvarez, supervisó el inicio de la obra de puesta en valor del boulevard de la avenida Remedios de Escalada de San Martín, desde Rivadavia hasta Santiago Plaul en Gerli Oeste, con el objetivo de crear un nuevo paseo peatonal para el disfrute de las vecinas y de los vecinos.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/julian-alvarez-recorrio-el-comienzo-de-la-obra-de-puesta-en-valor-del-boulevard-de-la-avenida-remedios-de-escalada-de-san-martin-4nSRL.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4737-julian-alvarez-recorrio-el-comienzo-de-la-obra-de-puesta-en-valor-del-boulevard-de-la-avenida-remedios-de-escalada-de-san-martin",
+    "fecha": "2026-12-14",
+    "volanta": "Obras Públicas",
+    "fuente": "lanus",
+    "slug": "julian-alvarez-recorrio-el-comienzo-de-la-obra-de-puesta-en-valor-del-boulevard-de-la-avenida-remedios-de-escalada-de-san-martin"
   },
   {
-    "titulo": "Kicillof entregó 156 viviendas a familias de Ensenada",
-    "descripcion": "Las obras fueron reactivadas por la Provincia y el municipio luego de haber sido abandonadas por el Gobierno nacional pese a contar con un 60% de avance.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_231.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_156_viviendas_familias_de_ensenada",
-    "fecha": null,
-    "volanta": "HÁBITAT",
-    "fuente": "gba",
-    "slug": "kicillof-entrego-156-viviendas-a-familias-de-ensenada"
+    "titulo": "EL COLECTIVO SANITARIO VA A ESTAR EN VALENTÍN ALSINA",
+    "descripcion": "Lanús Gobierno informa que el Colectivo Sanitario estará presente este miércoles 16, jueves 17 y viernes 18 de diciembre, de 10 a 14, en la Plaza 20 de Junio ubicada en Eduardo Madero N° 1567, en Valentín Alsina. El objetivo es facilitar el acceso de los vecinos y las vecinas del distrito a controles preventivos y distintas prestaciones médicas gratuitas.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-14-at-40920-pm-z9F3N.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4736-el-colectivo-sanitario-va-a-estar-en-valentin-alsina",
+    "fecha": "2026-12-14",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "el-colectivo-sanitario-va-a-estar-en-valentin-alsina"
   },
   {
-    "titulo": "Kicillof se reunió con intendentes y entregó equipamiento para fortalecer la respuesta ante el fenómeno de El Niño",
-    "descripcion": "Cada kit de gestión del riesgo cuenta con una motobomba, un generador eléctrico, gomones, catres, motosierras, podadoras de altura, motoguadañas, como así también indumentaria de trabajo y de protección.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20EL%20NI%C3%91O.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_se_reuni%C3%B3_con_intendentes_y_entreg%C3%B3_equipamiento_para",
-    "fecha": null,
-    "volanta": "LA PLATA",
-    "fuente": "gba",
-    "slug": "kicillof-se-reunio-con-intendentes-y-entrego-equipamiento-para-fortalecer-la-respuesta-ante-el-fenomeno-de-el-nino"
+    "titulo": "PAPÁ NOEL LLEGA A LOS DIFERENTES BARRIOS DE LANÚS",
+    "descripcion": "Lanús Gobierno informa que durante el jueves 17, viernes 18, sábado 19, lunes 21, martes 22 y miércoles 23 de diciembre, se realizará la tradicional visita de Papá Noel por los diferentes barrios de la ciudad, con el objetivo de que los niños y las niñas puedan acercarse a conocerlo, sacarse una foto y dejarle sus cartas con todos sus deseos para esta Navidad.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-14-at-122958-s27Qw.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4735-papa-noel-llega-a-los-diferentes-barrios-de-lanus",
+    "fecha": "2026-12-14",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "papa-noel-llega-a-los-diferentes-barrios-de-lanus"
   },
   {
     "titulo": "SE VIENEN NUEVAS JORNADAS DEL PROGRAMA “PLAZAS SALUDABLES”",
@@ -180,34 +210,24 @@
     "slug": "se-desarrollara-una-nueva-jornada-de-autocuidado-lanus-se-prepara-en-el-parque-central-las-colonias"
   },
   {
-    "titulo": "SE LLEVA A CABO UNA NUEVA EDICIÓN DE LA FERIA DE ARTESANÍAS",
-    "descripcion": "Lanús Gobierno informa que este viernes 11, sábado 12 y domingo 13 de diciembre se realizará la tradicional Feria de Artesanías, Paseo de Compras y Puestos Gastronómicos en diferentes lugares abiertos del distrito, con la finalidad de respaldar la labor comercial de los emprendedores y las emprendedoras locales y acercar alternativas de consumo a precios populares. El viernes y el sábado, la Feria de Artesanías permanecerá ubicada en las plazas Constitución (avenida Tte. Gral. Juan Domingo Perón N° 3000, Valentín Alsina, de 11 a 19:30), Sarmiento (avenida 9 de Julio N° 1900, Lanús Este, de 11 a 19:30) y Mariano Moreno (avenida Hipólito Yrigoyen N° 6200, Remedios de Escalada, de 10 a 21). En esta edición, los días viernes, sábado y domingo, de 11 a 00, la Feria de Emprendimientos y Puestos Gastronómicos se hará en las plazas San Martín (Santiago Plaul Nº 1900) y Arias (Carlos Gardel Nº 1300), en Lanús Oeste. El sábado, seguirán abiertos al público los Paseos de Compras Auyero (Parque Central Las Colonias en Córdoba N° 2300, Remedios de Escalada, de 10 a 18), 29 de Septiembre (29 de Septiembre N° 2100, Lanús Este, de 10 a 18) y Del Oeste (Joaquín V. González N° 2900, Lanús Oeste, de 13:30 a 16:30). El domingo continuará la Feria de Artesanías en las plazas Constitución de 11 a 19:30, Mariano Moreno de 10 a 21 y el Paseo de Compras Auyero se mantendrá en el Parque Central Las Colonias de 10 a 18.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-11-at-105001-yRo2O.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4728-se-lleva-a-cabo-una-nueva-edicion-de-la-feria-de-artesanias",
-    "fecha": "2026-12-11",
-    "volanta": "Control Comunal",
-    "fuente": "lanus",
-    "slug": "se-lleva-a-cabo-una-nueva-edicion-de-la-feria-de-artesanias"
+    "titulo": "Se realizó una degustación y cata de vinos bonaerenses en el Centro Vitícola de Avellaneda",
+    "descripcion": "Magdalena Sierra participó de la actividad que busca revalorizar el patrimonio cultural y la producción artesanal.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-12-at-17.16.08-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/se-realizo-una-degustacion-y-cata-de-vinos-bonaerenses-en-el-centro-viticola-de-avellaneda/",
+    "fecha": "2026-12-14",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "se-realizo-una-degustacion-y-cata-de-vinos-bonaerenses-en-el-centro-viticola-de-avellaneda"
   },
   {
-    "titulo": "SE HARÁN NUEVAS EDICIONES DE LA FERIA DE LA ECONOMÍA SOCIAL \"HECHO EN LANÚS\"",
-    "descripcion": "Lanús Gobierno informa que el sábado 12 y domingo 13 de diciembre, de 16 a 20, se realizarán dos nuevas jornadas de la Feria de la Economía Social “Hecho en Lanús” en las plazas Sarmiento (avenida 9 de Julio Nº 1900) y Villa Obrera (Eva Perón N° 2400), situadas en Lanús Este.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus-0gU7z.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4727-se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus",
-    "fecha": "2026-12-10",
-    "volanta": "Control Comunal",
-    "fuente": "lanus",
-    "slug": "se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus"
-  },
-  {
-    "titulo": "CONTINÚAN LOS TRABAJOS DE REPOTENCIACIÓN DE LUMINARIAS EN GERLI",
-    "descripcion": "Lanús Gobierno avanza con las tareas de repotenciación lumínica sobre la avenida Teodoro Sánchez de Bustamante, en el tramo entre Gral. Deheza y Cnel. Martín Paulino Lacarra en Gerli, con el objetivo de reforzar la iluminación existente con tecnología LED, mejorar la visibilidad nocturna y brindar mayor prevención en materia de seguridad a las y los lanusenses.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli-N1UnC.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4726-continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli",
-    "fecha": "2026-12-10",
-    "volanta": "Espacios y Servicios Públicos",
-    "fuente": "lanus",
-    "slug": "continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli"
+    "titulo": "Más de 20 mil personas visitaron la Fiesta Nacional del Pan Dulce en Avellaneda",
+    "descripcion": "Se desarrolló durante el fin de semana en el Parque La Estación. Magdalena Sierra y Jorge Ferraresi compartieron la jornada junto a la comunidad.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-21.03.58-1-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/mas-de-20-mil-personas-visitaron-la-fiesta-nacional-del-pan-dulce-en-avellaneda/",
+    "fecha": "2026-12-14",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "mas-de-20-mil-personas-visitaron-la-fiesta-nacional-del-pan-dulce-en-avellaneda"
   },
   {
     "titulo": "En el Día de los Derechos Humanos, Magdalena Sierra participó del “Encuentro de Soberanía y Género” en el Museo Malvinas",
@@ -238,6 +258,16 @@
     "volanta": null,
     "fuente": "avellaneda",
     "slug": "gran-convocatoria-en-la-batukada-2026-en-el-parque-dominico"
+  },
+  {
+    "titulo": "Productos económicos cerca de tu casa",
+    "descripcion": null,
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/10/CanastaBWeb-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/vuelve-la-canasta-basica-avellaneda/",
+    "fecha": "2026-12-09",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "productos-economicos-cerca-de-tu-casa"
   },
   {
     "titulo": "Magdalena Sierra inauguró el Parque Navideño",
@@ -300,34 +330,14 @@
     "slug": "magdalena-sierra-presenta-el-plan-hidrico-2026-2027-por-los-barrios-de-la-ciudad"
   },
   {
-    "titulo": "Más de 1500 inscriptos en el plan de viviendas “Tu casa, tu futuro” de Avellaneda",
-    "descripcion": "La mayor parte del total de registrados para las 326 viviendas, distribuidas en cuatro edificios, pertenece al sector privado (35,4 %).",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/mas-de-1500-inscriptos-en-el-plan-de-viviendas-tu-casa-tu-futuro-de-avellaneda/",
-    "fecha": "2026-12-01",
+    "titulo": "FERNANDO GRAY ENTREGÓ CERTIFICADOS DEL PROGRAMA COPRET A 400 ESTUDIANTES",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, encabezó la entrega de 400 certificados de acreditación de prácticas educativas y laborales a estudiantes del distrito que participaron del programa COPRET. La jornada se desarrolló en el mini estadio del Campo Recreativo Pasteleros, en 9 de Abril. “Es muy importante que las chicas y los chicos que están terminando sus estudios secundarios cuenten con estos programas que les permiten empezar a capacitarse para ingresar al mercado laboral y, además, proyectar su futuro estudiando una carrera o aprendiendo un oficio. Es un orgullo poder acompañarlos en este día y continuar apoyando a la educación pública y a las y los estudiantes de Esteban Echeverría para que puedan cumplir sus sueños”, expresó Fernando Gray, acompañado por la referente regional de COPRET, Ivanna Venditti; la jefa distrital, Lucía Ibarra; el secretario de Desarrollo Social, Emiliano Valentino; y la vicepresidenta del Consejo Escolar local, Yesica Lucero. Asimismo, se entregaron certificados de reconocimiento a las instituciones que, junto con el Municipio de Esteban Echeverría, ofrecieron pasantías y capacitaciones laborales en el marco del programa. El Consejo Provincial de Educación y Trabajo (COPRET) es un órgano de la Dirección General de Cultura y Educación de la provincia de Buenos Aires. Su función es articular y desarrollar estrategias, programas y acuerdos entre el sistema educativo provincial, en sus distintos niveles y modalidades, y los sectores vinculados al desarrollo de la producción y el trabajo. Su misión es fortalecer la Educación Técnico Profesional (ETP) en todo el territorio de la provincia de Buenos Aires.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-entrego-certificados-del-programa-copret-a-400-estudiantes/",
+    "fecha": "2026-12-14",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "mas-de-1500-inscriptos-en-el-plan-de-viviendas-tu-casa-tu-futuro-de-avellaneda"
-  },
-  {
-    "titulo": "Avellaneda lanzó una licitación pública para incorporar cámaras corporales portátiles para su Policía Municipal",
-    "descripcion": "Los dispositivos formarán parte del equipamiento de la nueva fuerza de seguridad que lleva adelante la gestión de la intendenta Magdalena Sierra.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-6-1-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/avellaneda-lanzo-una-licitacion-publica-para-incorporar-camaras-corporales-portatiles-para-su-policia-municipal/",
-    "fecha": "2026-11-25",
-    "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "avellaneda-lanzo-una-licitacion-publica-para-incorporar-camaras-corporales-portatiles-para-su-policia-municipal"
-  },
-  {
-    "titulo": "Magdalena Sierra lanzó el Plan de Viviendas “Tu casa, tu futuro” en Avellaneda",
-    "descripcion": "Desde hoy está abierta la inscripción para acceder a 326 viviendas ubicadas en cuatro desarrollos habitacionales de la ciudad. Además, la Intendenta anunció la construcción de otras 390 con recursos municipales.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-4-1-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-lanzo-el-plan-de-viviendas-tu-casa-tu-futuro-en-avellaneda/",
-    "fecha": "2026-11-24",
-    "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "magdalena-sierra-lanzo-el-plan-de-viviendas-tu-casa-tu-futuro-en-avellaneda"
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-entrego-certificados-del-programa-copret-a-400-estudiantes"
   },
   {
     "titulo": "OPERATIVOS DE SEGURIDAD Y CONTROL VEHICULAR EN PLAZAS DE MONTE GRANDE, 9 DE ABRIL Y EL JAGÜEL",
@@ -418,6 +428,96 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "el-jaguel-continuan-las-obras-de-bacheo"
+  },
+  {
+    "titulo": "Kicillof y Alak presentaron la 3° etapa del Plan Integral de Seguridad Municipal",
+    "descripcion": "El programa incorpora 1.200 cámaras nuevas, 2.400 dispositivos de videovigilancia, más de 500 km de fibra óptica, drones, un anillo digital de lectura de patentes y la formación del Grupo Especial de Prevención (GEP)",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/COM.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_alak_presentaron_la_3%C2%B0_etapa_del_plan_integral_de",
+    "fecha": null,
+    "volanta": "LA PLATA",
+    "fuente": "gba",
+    "slug": "kicillof-y-alak-presentaron-la-3-etapa-del-plan-integral-de-seguridad-municipal"
+  },
+  {
+    "titulo": "Kicillof entregó 156 viviendas a familias de Ensenada",
+    "descripcion": "Las obras fueron reactivadas por la Provincia y el municipio luego de haber sido abandonadas por el Gobierno nacional pese a contar con un 60% de avance.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_231.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_156_viviendas_familias_de_ensenada",
+    "fecha": null,
+    "volanta": "HÁBITAT",
+    "fuente": "gba",
+    "slug": "kicillof-entrego-156-viviendas-a-familias-de-ensenada"
+  },
+  {
+    "titulo": "Kicillof se reunió con intendentes y entregó equipamiento para fortalecer la respuesta ante el fenómeno de El Niño",
+    "descripcion": "Cada kit de gestión del riesgo cuenta con una motobomba, un generador eléctrico, gomones, catres, motosierras, podadoras de altura, motoguadañas, como así también indumentaria de trabajo y de protección.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20EL%20NI%C3%91O.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_se_reuni%C3%B3_con_intendentes_y_entreg%C3%B3_equipamiento_para",
+    "fecha": null,
+    "volanta": "LA PLATA",
+    "fuente": "gba",
+    "slug": "kicillof-se-reunio-con-intendentes-y-entrego-equipamiento-para-fortalecer-la-respuesta-ante-el-fenomeno-de-el-nino"
+  },
+  {
+    "titulo": "SE LLEVA A CABO UNA NUEVA EDICIÓN DE LA FERIA DE ARTESANÍAS",
+    "descripcion": "Lanús Gobierno informa que este viernes 11, sábado 12 y domingo 13 de diciembre se realizará la tradicional Feria de Artesanías, Paseo de Compras y Puestos Gastronómicos en diferentes lugares abiertos del distrito, con la finalidad de respaldar la labor comercial de los emprendedores y las emprendedoras locales y acercar alternativas de consumo a precios populares. El viernes y el sábado, la Feria de Artesanías permanecerá ubicada en las plazas Constitución (avenida Tte. Gral. Juan Domingo Perón N° 3000, Valentín Alsina, de 11 a 19:30), Sarmiento (avenida 9 de Julio N° 1900, Lanús Este, de 11 a 19:30) y Mariano Moreno (avenida Hipólito Yrigoyen N° 6200, Remedios de Escalada, de 10 a 21). En esta edición, los días viernes, sábado y domingo, de 11 a 00, la Feria de Emprendimientos y Puestos Gastronómicos se hará en las plazas San Martín (Santiago Plaul Nº 1900) y Arias (Carlos Gardel Nº 1300), en Lanús Oeste. El sábado, seguirán abiertos al público los Paseos de Compras Auyero (Parque Central Las Colonias en Córdoba N° 2300, Remedios de Escalada, de 10 a 18), 29 de Septiembre (29 de Septiembre N° 2100, Lanús Este, de 10 a 18) y Del Oeste (Joaquín V. González N° 2900, Lanús Oeste, de 13:30 a 16:30). El domingo continuará la Feria de Artesanías en las plazas Constitución de 11 a 19:30, Mariano Moreno de 10 a 21 y el Paseo de Compras Auyero se mantendrá en el Parque Central Las Colonias de 10 a 18.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-11-at-105001-yRo2O.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4728-se-lleva-a-cabo-una-nueva-edicion-de-la-feria-de-artesanias",
+    "fecha": "2026-12-11",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "se-lleva-a-cabo-una-nueva-edicion-de-la-feria-de-artesanias"
+  },
+  {
+    "titulo": "SE HARÁN NUEVAS EDICIONES DE LA FERIA DE LA ECONOMÍA SOCIAL \"HECHO EN LANÚS\"",
+    "descripcion": "Lanús Gobierno informa que el sábado 12 y domingo 13 de diciembre, de 16 a 20, se realizarán dos nuevas jornadas de la Feria de la Economía Social “Hecho en Lanús” en las plazas Sarmiento (avenida 9 de Julio Nº 1900) y Villa Obrera (Eva Perón N° 2400), situadas en Lanús Este.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus-0gU7z.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4727-se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus",
+    "fecha": "2026-12-10",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "se-haran-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus"
+  },
+  {
+    "titulo": "CONTINÚAN LOS TRABAJOS DE REPOTENCIACIÓN DE LUMINARIAS EN GERLI",
+    "descripcion": "Lanús Gobierno avanza con las tareas de repotenciación lumínica sobre la avenida Teodoro Sánchez de Bustamante, en el tramo entre Gral. Deheza y Cnel. Martín Paulino Lacarra en Gerli, con el objetivo de reforzar la iluminación existente con tecnología LED, mejorar la visibilidad nocturna y brindar mayor prevención en materia de seguridad a las y los lanusenses.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli-N1UnC.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4726-continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli",
+    "fecha": "2026-12-10",
+    "volanta": "Espacios y Servicios Públicos",
+    "fuente": "lanus",
+    "slug": "continuan-los-trabajos-de-repotenciacion-de-luminarias-en-gerli"
+  },
+  {
+    "titulo": "Más de 1500 inscriptos en el plan de viviendas “Tu casa, tu futuro” de Avellaneda",
+    "descripcion": "La mayor parte del total de registrados para las 326 viviendas, distribuidas en cuatro edificios, pertenece al sector privado (35,4 %).",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/mas-de-1500-inscriptos-en-el-plan-de-viviendas-tu-casa-tu-futuro-de-avellaneda/",
+    "fecha": "2026-12-01",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "mas-de-1500-inscriptos-en-el-plan-de-viviendas-tu-casa-tu-futuro-de-avellaneda"
+  },
+  {
+    "titulo": "Avellaneda lanzó una licitación pública para incorporar cámaras corporales portátiles para su Policía Municipal",
+    "descripcion": "Los dispositivos formarán parte del equipamiento de la nueva fuerza de seguridad que lleva adelante la gestión de la intendenta Magdalena Sierra.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-6-1-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/avellaneda-lanzo-una-licitacion-publica-para-incorporar-camaras-corporales-portatiles-para-su-policia-municipal/",
+    "fecha": "2026-11-25",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "avellaneda-lanzo-una-licitacion-publica-para-incorporar-camaras-corporales-portatiles-para-su-policia-municipal"
+  },
+  {
+    "titulo": "Magdalena Sierra lanzó el Plan de Viviendas “Tu casa, tu futuro” en Avellaneda",
+    "descripcion": "Desde hoy está abierta la inscripción para acceder a 326 viviendas ubicadas en cuatro desarrollos habitacionales de la ciudad. Además, la Intendenta anunció la construcción de otras 390 con recursos municipales.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/11/Proyecto-nuevo-4-1-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-lanzo-el-plan-de-viviendas-tu-casa-tu-futuro-en-avellaneda/",
+    "fecha": "2026-11-24",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "magdalena-sierra-lanzo-el-plan-de-viviendas-tu-casa-tu-futuro-en-avellaneda"
   },
   {
     "titulo": "CONTINÚAN LOS TRABAJOS DE FUMIGACIÓN EN ESTEBAN ECHEVERRÍA",
@@ -2058,16 +2158,6 @@
     "volanta": "Espacios y Servicios Públicos",
     "fuente": "lanus",
     "slug": "nuevas-jornadas-de-autocuidado-lanus-se-prepara-en-el-distrito"
-  },
-  {
-    "titulo": "Productos económicos cerca de tu casa",
-    "descripcion": null,
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/10/CanastaBWeb-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/vuelve-la-canasta-basica-avellaneda/",
-    "fecha": "2026-11-02",
-    "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "productos-economicos-cerca-de-tu-casa"
   },
   {
     "titulo": "EL MUNICIPIO REALIZÓ OPERATIVOSDE SEGURIDAD Y CONTROL VEHICULAR EN MONTE GRANDE",
