@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "El Ministerio de Comunicación Pública elaboró un cuadernillo educativo para prevenir riesgos en canteras, tosqueras o cavas",
+    "descripcion": "El material está destinado a niñas y niños en edad escolar de nivel primario y fue desarrollado en el marco de la Mesa Interministerial de Seguridad Socioambiental para Aperturas de Suelo (MISSAS).",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Teru_%20flyer%20alta%20_1.png",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/el_ministerio_de_comunicaci%C3%B3n_p%C3%BAblica_elabor%C3%B3_un_cuadernillo",
+    "fecha": null,
+    "volanta": "COMUNICACIÓN",
+    "fuente": "gba",
+    "slug": "el-ministerio-de-comunicacion-publica-elaboro-un-cuadernillo-educativo-para-prevenir-riesgos-en-canteras-tosqueras-o-cavas"
+  },
+  {
     "titulo": "El Ministerio de Comunicación Pública y Ediciones Bonaerenses presentan “Pequeñas Grandes Historias”",
     "descripcion": "Se trata de una publicación que narra hechos y destaca personajes de la historia de la provincia de Buenos Aires y que nació de las columnas de la historiadora Eugenia Younis en Radio Provincia.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/WhatsApp%20Image%202026-12-15%20at%2009.47.16.jpeg",
@@ -110,14 +120,14 @@
     "slug": "kicillof-se-reunio-con-representantes-de-distintos-sectores-productivos"
   },
   {
-    "titulo": "Kicillof suscribió convenios de cooperación en la provincia de Santa Fe",
-    "descripcion": "El Gobernador firmó acuerdos con el presidente provisional del Senado, Felipe Michlig, y el intendente de Reconquista, Enrique Vallejos.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_5AB3420.jpg.jpeg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_suscribi%C3%B3_convenios_de_cooperaci%C3%B3n_en_la_provincia_de_santa",
-    "fecha": null,
-    "volanta": "SANTA FE",
-    "fuente": "gba",
-    "slug": "kicillof-suscribio-convenios-de-cooperacion-en-la-provincia-de-santa-fe"
+    "titulo": "SE HARÁ UNA NUEVA EDICIÓN DEL OPERATIVO “LANÚS TU GOBIERNO” EN LANÚS OESTE",
+    "descripcion": "Lanús Gobierno informa que este viernes 18 de diciembre, de 9 a 13, se hará una nueva edición del operativo territorial “Lanús Tu Gobierno” en Remedios de Escalada de San Martín entre Jujuy y Santiago del Estero, en Lanús Oeste. El mismo permitirá que las vecinas y los vecinos accedan a asesorías, información sobre políticas públicas y gestiones vinculadas a distintas áreas del Municipio cerca de sus hogares.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-16-at-50158-pm-Z1ZsV.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4742-se-hara-una-nueva-edicion-del-operativo-lanus-tu-gobierno-en-lanus-oeste",
+    "fecha": "2026-12-16",
+    "volanta": "Atención vecinal",
+    "fuente": "lanus",
+    "slug": "se-hara-una-nueva-edicion-del-operativo-lanus-tu-gobierno-en-lanus-oeste"
   },
   {
     "titulo": "SE HARÁ EL FESTIVAL “DISFRUTÁ NAVIDAD EN LANÚS”",
@@ -200,14 +210,34 @@
     "slug": "se-vienen-nuevas-jornadas-del-programa-plazas-saludables"
   },
   {
-    "titulo": "SE REALIZARÁN NUEVAS JORNADAS DE SALUD PARA INFANCIAS EN LANÚS ESTE Y OESTE",
-    "descripcion": "Lanús Gobierno informa que el lunes 14 de diciembre, desde las 8, se otorgarán turnos presenciales en dos Unidades Sanitarias del distrito para acceder a nuevas jornadas de salud destinadas a las infancias. La propuesta permitirá que las familias lanusenses cuenten con distintas prestaciones médicas gratuitas cerca de sus hogares.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/foto-2-imOBX.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4733-se-realizaran-nuevas-jornadas-de-salud-para-infancias-en-lanus-este-y-oeste",
-    "fecha": "2026-12-13",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "se-realizaran-nuevas-jornadas-de-salud-para-infancias-en-lanus-este-y-oeste"
+    "titulo": "La intendenta Magdalena Sierra y el ministro Javier Alonso encabezaron un homenaje por el 205° aniversario de la Policía de la Provincia de Buenos Aires",
+    "descripcion": "Durante la ceremonia en el Teatro Roma se entregaron medallas a las y los efectivos policiales y distinciones al personal destacado.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.06.26-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/la-intendenta-magdalena-sierra-y-el-ministro-javier-alonso-encabezaron-un-homenaje-por-el-205-aniversario-de-la-policia-de-la-provincia-de-buenos-aires/",
+    "fecha": "2026-12-16",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "la-intendenta-magdalena-sierra-y-el-ministro-javier-alonso-encabezaron-un-homenaje-por-el-205-aniversario-de-la-policia-de-la-provincia-de-buenos-aires"
+  },
+  {
+    "titulo": "Magdalena Sierra entregó Certificados de Aptitud Ambiental",
+    "descripcion": "Empresarios y empresarias de Avellaneda recibieron la acreditación en el Centro Municipal de Arte.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-11.56.00-4-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-entrego-certificados-de-aptitud-ambiental/",
+    "fecha": "2026-12-16",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "magdalena-sierra-entrego-certificados-de-aptitud-ambiental"
+  },
+  {
+    "titulo": "La intendenta Sierra presentó el “Plan Hídrico 2026-2027” en todas las localidades de Avellaneda",
+    "descripcion": "En cada reunión, la jefa comunal estuvo acompañada por representantes de instituciones, Defensa Civil, Bomberos y funcionarios del gabinete municipal.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-2-3-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-presento-el-plan-hidrico-2026-2027-en-todas-las-localidades-de-avellaneda/",
+    "fecha": "2026-12-16",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "la-intendenta-sierra-presento-el-plan-hidrico-2026-2027-en-todas-las-localidades-de-avellaneda"
   },
   {
     "titulo": "Se realizó una degustación y cata de vinos bonaerenses en el Centro Vitícola de Avellaneda",
@@ -300,34 +330,64 @@
     "slug": "magdalena-sierra-entrego-640-diplomas-a-egresados-y-egresadas-de-fines"
   },
   {
-    "titulo": "UNICEF reconoció a Avellaneda por su trabajo en políticas públicas de infancias y adolescencias",
-    "descripcion": "Fue durante una jornada donde se destacó el compromiso con la niñez de 100 municipios de la Provincia de Buenos Aires.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-2-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/unicef-reconocio-a-avellaneda-por-su-trabajo-en-politicas-publicas-de-infancias-y-adolescencias/",
-    "fecha": "2026-12-03",
+    "titulo": "FERNANDO GRAY SE REUNIÓ CON REPRESENTANTES DE CLUBES DE MONTE GRANDE Y EL JAGÜEL",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, recibió a dirigentes de la Sociedad de Fomento San Francisco de Asís (Monte Grande) y la Asociación de Padres Altos de Monte Grande (El Jagüel), con quienes dialogó sobre el trabajo que llevan adelante, las actividades que desarrollan y las necesidades de ambas instituciones. “Los clubes de barrio son un punto de encuentro fundamental para las familias y los vecinos, y el espacio ideal para que chicas y chicos hagan deporte y crezcan alejados de la calle. Por eso, desde el Municipio acompañamos de cerca cada institución para que sigan creciendo y brinden cada vez mejores condiciones” manifestó Fernando Gray, quien estuvo acompañado por la subsecretaria de Entidades Intermedias, Tamara Crosta. Además, estuvieron presentes el presidente de la Sociedad de Fomento San Francisco de Asís, Wilfrido López; la secretaria, Ramona Mendoza; el vocal, Alan Riquelme; la revisora de cuentas, Raquel Ríos; y los colaboradores Ignacio Irala y Cristian Vera. De parte de la Asociación de Padre Altos de Monte Grande participaron el presidente, Maximiliano Marturano; el vicepresidente, Carlos Lazo; el secretario, Rodrigo Serrano; la tesorera, Soledad Guatta; y las vocales, Camila Campos y Yésica Bustamante.&#160; Durante el encuentro, el jefe comunal hizo entrega de materiales de construcción destinados a realizar las mejoras necesarias en los vestuarios e instalaciones de ambas instituciones.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-se-reunio-con-representantes-de-clubes-de-monte-grande-y-el-jaguel/",
+    "fecha": "2026-12-16",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "unicef-reconocio-a-avellaneda-por-su-trabajo-en-politicas-publicas-de-infancias-y-adolescencias"
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-se-reunio-con-representantes-de-clubes-de-monte-grande-y-el-jaguel"
   },
   {
-    "titulo": "Se inaugura el Parque Navideño de Avellaneda",
-    "descripcion": "El sábado 5 será el encendido del árbol en el Parque La Estación y la expo temática se extenderá hasta el 23 de diciembre. El sábado 12 y domingo 13, se sumará la “Fiesta Nacional del Pan Dulce”. Entrada libre y gratuita.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-1-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/se-inaugura-el-parque-navideno-de-avellaneda/",
-    "fecha": "2026-12-02",
+    "titulo": "NUEVO OPERATIVO DE RECARGA DE GARRAFAS A PRECIO ACCESIBLE",
+    "descripcion": "El Municipio de Esteban Echeverría, realizará un nuevo operativo de recarga de garrafas este jueves 17 de diciembre, de 11 a 12:30 horas. En esta ocasión tendrá lugar en la plaza Manuel Belgrano, entre Elcano y Santa Magdalena, barrio El Manzanar (Nueve de Abril). Durante la jornada, las vecinas y los vecinos podrán acceder a la recarga del envase de 10 kg por un precio de $25.500, un valor menor al que ofrece el mercado. El pago se podrá realizar en efectivo o mediante código QR.&#160; Esta iniciativa forma parte de las políticas que impulsa el Municipio para facilitar el acceso a servicios esenciales y acompañar la economía de la comunidad.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/nuevo-operativo-de-recarga-de-garrafas-a-precio-accesible/",
+    "fecha": "2026-12-16",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "se-inaugura-el-parque-navideno-de-avellaneda"
+    "fuente": "esteban-echeverria",
+    "slug": "nuevo-operativo-de-recarga-de-garrafas-a-precio-accesible"
   },
   {
-    "titulo": "Magdalena Sierra presenta el Plan Hídrico 2026-2027 por los barrios de la ciudad",
-    "descripcion": "Ante la comunidad, la jefa comunal detalla cómo se prepara la gestión frente al fenómeno climático de “El Niño”.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-17.55.17-8-350x240.jpeg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-presenta-el-plan-hidrico-2026-2027-por-los-barrios-de-la-ciudad/",
-    "fecha": "2026-12-01",
+    "titulo": "FERNANDO GRAY ENTREGÓ SILLAS DE RUEDAS A VECINAS Y VECINOS DEL DISTRITO",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, entregó 10 sillas de ruedas a vecinas y vecinos del distrito que se encuentran atravesando distintas situaciones graves de salud y que requieren de asistencia para mejorar su movilidad. “Frente a la difícil situación que atraviesa el país, desde el Municipio seguimos estando al lado de quienes más lo necesitan, trabajando día a día para llevar soluciones concretas a las familias de Esteban Echeverría” expresó Fernando Gray, quien estuvo acompañado por la coordinara de Servicio Comunitario, Natalia Juárez; la coordinadora de Adultos Mayores, Candelaria Ruiz; y la coordinadora de Discapacidad, Natalia Bacchetto. El Municipio lleva adelante estas entregas con el objetivo de brindar asistencia a las personas que presentan dificultades serias de movilidad y contribuir de esa forma a mejorar su calidad de vida. Las sillas de ruedas se destinan a vecinas y vecinos que requieren este elemento de apoyo ante distintas situaciones complejas sociales y de salud.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-entrego-sillas-de-ruedas-a-vecinas-y-vecinos-del-distrito/",
+    "fecha": "2026-12-16",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "magdalena-sierra-presenta-el-plan-hidrico-2026-2027-por-los-barrios-de-la-ciudad"
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-entrego-sillas-de-ruedas-a-vecinas-y-vecinos-del-distrito-2"
+  },
+  {
+    "titulo": "NUEVOS TRABAJOS DE BACHEO EN EL JAGÜEL",
+    "descripcion": "Como parte de las acciones de mantenimiento de la red vial urbana, los equipos de trabajo del Municipio de Esteban Echeverría realizaron tareas de bacheo sobre la calle Juan Miguel Barberena, entre la avenida Pedro Dreyer y El Molino, en El Jagüel. Las obras se llevaron a cabo mediante la aplicación de asfalto caliente, una técnica que emplea mezcla asfáltica a alta temperatura que permite recomponer la superficie de la calzada y garantizar condiciones adecuadas de circulación para las vecinas y vecinos. Estas tareas se financian con recursos municipales y forman parte de un plan integral que también incluye pavimentación en asfalto y hormigón, repavimentación y sellado de juntas en distintos puntos de las cinco localidades del distrito.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/nuevos-trabajos-de-bacheo-en-el-jaguel-3/",
+    "fecha": "2026-12-15",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "nuevos-trabajos-de-bacheo-en-el-jaguel"
+  },
+  {
+    "titulo": "FERNANDO GRAY ENTREGÓ DIPLOMAS A EGRESADAS Y EGRESADOS DE LA UTN",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, participó de la entrega de 128 diplomas a egresadas y egresados de la Universidad Tecnológica Nacional (UTN) que se graduaron en la Diplomatura en Administración de Instituciones; la Diplomatura en Transporte, Tránsito y Logística; y la Tecnicatura Universitaria en Logística. “Felicito a cada una y cada uno por el esfuerzo y la dedicación para finalizar estas carreras. Seguiremos trabajando por el acceso a la educación pública, gratuita y de calidad en nuestro distrito”, afirmó Fernando Gray, acompañado por el secretario de Gobierno, Alejandro Bonomo. Acompañaron la ceremonia, el director del C3T Rectorado de la UTN, Enrique Filgueira; el director de las Diplomaturas en Transporte y Administración; Jorge Bonnefón; el coordinador general de Tecnicaturas Regional Delta, Carlos Palmieri; el subsecretario de Transferencia Tecnológica, Sergio Cavalchini; la coordinadora de las Diplomaturas, Eliana Villarreal; la coordinadora de Tecnicaturas Universitarias, Ana Quinteros y miembros del cuerpo docente.&#160; Mediante el convenio firmado entre la UTN y el Municipio de Esteban Echeverría, la comunidad del partido tiene la posibilidad de inscribirse en diversas carreras para continuar sus estudios. De esta manera, se promueve la formación de profesionales en disciplinas vinculadas al sector productivo del distrito y se brindan mayores oportunidades de inserción laboral.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-entrego-diplomas-a-egresadas-y-egresados-de-la-utn-2/",
+    "fecha": "2026-12-15",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-entrego-diplomas-a-egresadas-y-egresados-de-la-utn"
+  },
+  {
+    "titulo": "FERNANDO GRAY ENTREGÓ DIPLOMAS A 1.052 EGRESADAS Y EGRESADOS ADULTOS DE DIFERENTES MODALIDADES",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, encabezó la entrega de diplomas y medallas a 1.052 estudiantes que egresaron de las diferentes modalidades de educación para adultos del distrito. La jornada tuvo como sede al microestadio del Centro Recreativo de Pasteleros, el 9 de Abril. “Este es un paso muy importante que les permitirá seguir creciendo en el ámbito profesional y les brindará más posibilidades laborales. Tienen que seguir capacitándose y cuentan con muchas opciones dentro del municipio para continuar con su formación”, aseguró Fernando Gray de cara a las egresadas y los egresados, acompañado por la presidenta del Concejo Deliberante, Valeria Bellizzi; el presidente del Consejo Escolar, David De Lio; el secretario de Desarrollo Social, Emiliano Valentino; la subsecretaria de Promoción y Protección Social, Valeria Alonso; y la directora general de Abordaje Territorial, Claudia Delgaudio. Asimismo, también participó de esta jornada la Jefa Regional, María Inés Centurión; la Jefa Distrital, Lucía Ibarra; el inspector de Educación de Adultos de Esteban Echeverría., Diego Bracca; el referente técnico Territorial de Educación de Adultos, Mario Salvatierra; el referente técnico Territorial de Educación de Adultos, Jorge Arean; la referente técnica Territorial de Educación de Jóvenes Adultos y Adultos Mayores, Ana Airala; la referente técnica territorial de Educación de Jóvenes Adultos y Adultos Mayores, Susana Luque; y la coordinadora distrital del Programa FINES, Ana María Rocca. En esta oportunidad se celebró el egreso de estudiantes de las modalidades FINES, EEPA, CENS y CEBAS. Durante el evento, también se entregó un diploma a modo de reconocimiento a las entidades que prestaron sus establecimientos para brindar las clases durante todo el año.&#160; Estos programas permiten que las vecinas y los vecinos de la comunidad tengan acceso a la educación de manera gratuita y en forma presencial en sedes descentralizadas y en horarios flexibles.&#160;",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-entrego-diplomas-a-1-052-egresadas-y-egresados-adultos-de-diferentes-modalidades/",
+    "fecha": "2026-12-14",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-entrego-diplomas-a-1052-egresadas-y-egresados-adultos-de-diferentes-modalidades"
   },
   {
     "titulo": "FERNANDO GRAY ENTREGÓ CERTIFICADOS DEL PROGRAMA COPRET A 400 ESTUDIANTES",
@@ -368,6 +428,56 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "fernando-gray-visito-la-iglesia-vida-abundante-de-monte-grande-con-motivo-de-su-52-aniversario"
+  },
+  {
+    "titulo": "Kicillof suscribió convenios de cooperación en la provincia de Santa Fe",
+    "descripcion": "El Gobernador firmó acuerdos con el presidente provisional del Senado, Felipe Michlig, y el intendente de Reconquista, Enrique Vallejos.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_5AB3420.jpg.jpeg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_suscribi%C3%B3_convenios_de_cooperaci%C3%B3n_en_la_provincia_de_santa",
+    "fecha": null,
+    "volanta": "SANTA FE",
+    "fuente": "gba",
+    "slug": "kicillof-suscribio-convenios-de-cooperacion-en-la-provincia-de-santa-fe"
+  },
+  {
+    "titulo": "SE REALIZARÁN NUEVAS JORNADAS DE SALUD PARA INFANCIAS EN LANÚS ESTE Y OESTE",
+    "descripcion": "Lanús Gobierno informa que el lunes 14 de diciembre, desde las 8, se otorgarán turnos presenciales en dos Unidades Sanitarias del distrito para acceder a nuevas jornadas de salud destinadas a las infancias. La propuesta permitirá que las familias lanusenses cuenten con distintas prestaciones médicas gratuitas cerca de sus hogares.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/foto-2-imOBX.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4733-se-realizaran-nuevas-jornadas-de-salud-para-infancias-en-lanus-este-y-oeste",
+    "fecha": "2026-12-13",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "se-realizaran-nuevas-jornadas-de-salud-para-infancias-en-lanus-este-y-oeste"
+  },
+  {
+    "titulo": "UNICEF reconoció a Avellaneda por su trabajo en políticas públicas de infancias y adolescencias",
+    "descripcion": "Fue durante una jornada donde se destacó el compromiso con la niñez de 100 municipios de la Provincia de Buenos Aires.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-2-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/unicef-reconocio-a-avellaneda-por-su-trabajo-en-politicas-publicas-de-infancias-y-adolescencias/",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "unicef-reconocio-a-avellaneda-por-su-trabajo-en-politicas-publicas-de-infancias-y-adolescencias"
+  },
+  {
+    "titulo": "Se inaugura el Parque Navideño de Avellaneda",
+    "descripcion": "El sábado 5 será el encendido del árbol en el Parque La Estación y la expo temática se extenderá hasta el 23 de diciembre. El sábado 12 y domingo 13, se sumará la “Fiesta Nacional del Pan Dulce”. Entrada libre y gratuita.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-1-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/se-inaugura-el-parque-navideno-de-avellaneda/",
+    "fecha": "2026-12-02",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "se-inaugura-el-parque-navideno-de-avellaneda"
+  },
+  {
+    "titulo": "Magdalena Sierra presenta el Plan Hídrico 2026-2027 por los barrios de la ciudad",
+    "descripcion": "Ante la comunidad, la jefa comunal detalla cómo se prepara la gestión frente al fenómeno climático de “El Niño”.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-17.55.17-8-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-presenta-el-plan-hidrico-2026-2027-por-los-barrios-de-la-ciudad/",
+    "fecha": "2026-12-01",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "magdalena-sierra-presenta-el-plan-hidrico-2026-2027-por-los-barrios-de-la-ciudad"
   },
   {
     "titulo": "FERNANDO GRAY SE REUNIÓ CON AUTORIDADES DEL CONSULADO GENERAL DE LA REPÚBLICA ORIENTAL DEL URUGUAY EN BUENOS AIRES",
