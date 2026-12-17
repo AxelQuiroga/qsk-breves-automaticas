@@ -120,6 +120,26 @@
     "slug": "kicillof-se-reunio-con-representantes-de-distintos-sectores-productivos"
   },
   {
+    "titulo": "NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
+    "descripcion": "Lanús Gobierno informa que el viernes 18 de diciembre, a partir de las 9 y hasta agotar cupos, se otorgará una nueva tanda de turnos presenciales para acceder al servicio de castración itinerante gratuito de perros y gatos en la sede NIDO Jardín, ubicada en la calle José María Moreno N° 3864, en Lanús Oeste.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-17-at-155945-KAS0q.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4744-nueva-edicion-del-punto-de-castracion-itinerante",
+    "fecha": "2026-12-17",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "nueva-edicion-del-punto-de-castracion-itinerante"
+  },
+  {
+    "titulo": "LLEGAN NUEVAS EDICIONES DE LA FERIA DE LA ECONOMÍA SOCIAL \"HECHO EN LANÚS\"",
+    "descripcion": "Lanús Gobierno informa que el sábado 19 y domingo 20 de diciembre, de 16 a 20, se llevarán a cabo nuevas jornadas de la Feria de la Economía Social “Hecho en Lanús” en las plazas Mariano Moreno (avenida Hipólito Yrigoyen Nº 6200, Remedios de Escalada) y Sarmiento (avenida 9 de Julio N° 1900, Lanús Este). Como así también se hará otra el viernes 21 de diciembre, de 18 a 20, en el Centro Cultural Leonardo Favio (avenida 25 de Mayo N° 131, Lanús Oeste).",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-17-at-122451-x8uZP.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4743-llegan-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus",
+    "fecha": "2026-12-17",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "llegan-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus"
+  },
+  {
     "titulo": "SE HARÁ UNA NUEVA EDICIÓN DEL OPERATIVO “LANÚS TU GOBIERNO” EN LANÚS OESTE",
     "descripcion": "Lanús Gobierno informa que este viernes 18 de diciembre, de 9 a 13, se hará una nueva edición del operativo territorial “Lanús Tu Gobierno” en Remedios de Escalada de San Martín entre Jujuy y Santiago del Estero, en Lanús Oeste. El mismo permitirá que las vecinas y los vecinos accedan a asesorías, información sobre políticas públicas y gestiones vinculadas a distintas áreas del Municipio cerca de sus hogares.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-16-at-50158-pm-Z1ZsV.jpeg",
@@ -188,26 +208,6 @@
     "volanta": "Salud",
     "fuente": "lanus",
     "slug": "el-colectivo-sanitario-va-a-estar-en-valentin-alsina"
-  },
-  {
-    "titulo": "PAPÁ NOEL LLEGA A LOS DIFERENTES BARRIOS DE LANÚS",
-    "descripcion": "Lanús Gobierno informa que durante el jueves 17, viernes 18, sábado 19, lunes 21, martes 22 y miércoles 23 de diciembre, se realizará la tradicional visita de Papá Noel por los diferentes barrios de la ciudad, con el objetivo de que los niños y las niñas puedan acercarse a conocerlo, sacarse una foto y dejarle sus cartas con todos sus deseos para esta Navidad.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-14-at-122958-s27Qw.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4735-papa-noel-llega-a-los-diferentes-barrios-de-lanus",
-    "fecha": "2026-12-14",
-    "volanta": "Control Comunal",
-    "fuente": "lanus",
-    "slug": "papa-noel-llega-a-los-diferentes-barrios-de-lanus"
-  },
-  {
-    "titulo": "SE VIENEN NUEVAS JORNADAS DEL PROGRAMA “PLAZAS SALUDABLES”",
-    "descripcion": "Lanús Gobierno informa que del lunes 14 al viernes 18 de diciembre, de 9 a 12, se realizarán nuevas jornadas del programa “Plazas Saludables” en diferentes espacios públicos del distrito. La propuesta tiene como finalidad acercar prestaciones médicas gratuitas a las vecinas y los vecinos, promover el cuidado de la salud e incentivar la práctica de actividad física.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/4943223817296260505-1-tq65U.jpg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4734-se-vienen-nuevas-jornadas-del-programa-plazas-saludables",
-    "fecha": "2026-12-13",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "se-vienen-nuevas-jornadas-del-programa-plazas-saludables"
   },
   {
     "titulo": "La intendenta Magdalena Sierra y el ministro Javier Alonso encabezaron un homenaje por el 205° aniversario de la Policía de la Provincia de Buenos Aires",
@@ -328,6 +328,26 @@
     "volanta": null,
     "fuente": "avellaneda",
     "slug": "magdalena-sierra-entrego-640-diplomas-a-egresados-y-egresadas-de-fines"
+  },
+  {
+    "titulo": "PAPÁ NOEL LLEGA A LOS DIFERENTES BARRIOS DE LANÚS",
+    "descripcion": "Lanús Gobierno informa que durante el jueves 17, viernes 18, sábado 19, lunes 21, martes 22 y miércoles 23 de diciembre, se realizará la tradicional visita de Papá Noel por los diferentes barrios de la ciudad, con el objetivo de que los niños y las niñas puedan acercarse a conocerlo, sacarse una foto y dejarle sus cartas con todos sus deseos para esta Navidad.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-14-at-122958-s27Qw.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4735-papa-noel-llega-a-los-diferentes-barrios-de-lanus",
+    "fecha": "2026-12-14",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "papa-noel-llega-a-los-diferentes-barrios-de-lanus"
+  },
+  {
+    "titulo": "SE VIENEN NUEVAS JORNADAS DEL PROGRAMA “PLAZAS SALUDABLES”",
+    "descripcion": "Lanús Gobierno informa que del lunes 14 al viernes 18 de diciembre, de 9 a 12, se realizarán nuevas jornadas del programa “Plazas Saludables” en diferentes espacios públicos del distrito. La propuesta tiene como finalidad acercar prestaciones médicas gratuitas a las vecinas y los vecinos, promover el cuidado de la salud e incentivar la práctica de actividad física.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/4943223817296260505-1-tq65U.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4734-se-vienen-nuevas-jornadas-del-programa-plazas-saludables",
+    "fecha": "2026-12-13",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "se-vienen-nuevas-jornadas-del-programa-plazas-saludables"
   },
   {
     "titulo": "FERNANDO GRAY SE REUNIÓ CON REPRESENTANTES DE CLUBES DE MONTE GRANDE Y EL JAGÜEL",
