@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Kicillof presentó el Operativo de Sol a Sol 2026/27",
+    "descripcion": "El despliegue dispondrá de 30.000 policías, más de 200 patrulleros, 35 ambulancias y un helicóptero sanitario.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_DON9749.JPG",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_present%C3%B3_el_operativo_de_sol_sol_202627",
+    "fecha": null,
+    "volanta": "NECOCHEA",
+    "fuente": "gba",
+    "slug": "kicillof-presento-el-operativo-de-sol-a-sol-202627"
+  },
+  {
     "titulo": "El Ministerio de Comunicación Pública elaboró un cuadernillo educativo para prevenir riesgos en canteras, tosqueras o cavas",
     "descripcion": "El material está destinado a niñas y niños en edad escolar de nivel primario y fue desarrollado en el marco de la Mesa Interministerial de Seguridad Socioambiental para Aperturas de Suelo (MISSAS).",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Teru_%20flyer%20alta%20_1.png",
@@ -110,14 +120,24 @@
     "slug": "la-provincia-fue-designada-como-la-capital-mundial-de-la-salud-mental-2026-2029"
   },
   {
-    "titulo": "Kicillof se reunió con representantes de distintos sectores productivos",
-    "descripcion": "Además, el Gobernador encabezó un encuentro con referentes gremiales en la sede de la CGT regional.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20SANTA%20FE.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_se_reuni%C3%B3_con_representantes_de_distintos_sectores_1",
-    "fecha": null,
-    "volanta": "SANTA FE",
-    "fuente": "gba",
-    "slug": "kicillof-se-reunio-con-representantes-de-distintos-sectores-productivos"
+    "titulo": "LLEGA UN NUEVO \"BAILE POR LA INCLUSIÓN\" BAJO LA TEMÁTICA DE FIESTA FLÚO",
+    "descripcion": "Lanús Gobierno informa que este sábado 19 de diciembre, de 18 a 20, se realizará una nueva edición del programa “Baile por la Inclusión” en el Club Leloir, ubicado en la avenida Hipólito Yrigoyen N° 2956, en Gerli, bajo la temática “Fiesta Flúo de fin de año”. El mismo tiene como objetivo brindar un espacio de encuentro, recreación y disfrute a través de la música y el baile.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-18-at-120137-K0Kic.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4746-llega-un-nuevo-baile-por-la-inclusion-bajo-la-tematica-de-fiesta-fluo",
+    "fecha": "2026-12-18",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "llega-un-nuevo-baile-por-la-inclusion-bajo-la-tematica-de-fiesta-fluo"
+  },
+  {
+    "titulo": "FERIA DE ARTESANÍAS: CONOCÉ LAS NUEVAS JORNADAS QUE SE HARÁN EN EL DISTRITO",
+    "descripcion": "Lanús Gobierno informa que este viernes 18, sábado 19 y domingo 20 de diciembre continuará la tradicional Feria de Artesanías, Paseo de Compras y Puestos Gastronómicos en diferentes espacios abiertos de la ciudad, con el objetivo de fortalecer la actividad comercial de los emprendedores y las emprendedoras locales y ofrecer alternativas de consumo a precios populares.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-18-at-103335-ahsUe.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4745-feria-de-artesanias-conoce-las-nuevas-jornadas-que-se-haran-en-el-distrito",
+    "fecha": "2026-12-18",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "feria-de-artesanias-conoce-las-nuevas-jornadas-que-se-haran-en-el-distrito"
   },
   {
     "titulo": "NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
@@ -190,24 +210,14 @@
     "slug": "abrio-la-preinscripcion-para-la-colonia-de-verano-inclusiva"
   },
   {
-    "titulo": "JULIÁN ÁLVAREZ RECORRIÓ EL COMIENZO DE LA OBRA DE PUESTA EN VALOR DEL BOULEVARD DE LA AVENIDA REMEDIOS DE ESCALADA DE SAN MARTÍN",
-    "descripcion": "El intendente de Lanús, Julián Álvarez, supervisó el inicio de la obra de puesta en valor del boulevard de la avenida Remedios de Escalada de San Martín, desde Rivadavia hasta Santiago Plaul en Gerli Oeste, con el objetivo de crear un nuevo paseo peatonal para el disfrute de las vecinas y de los vecinos.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/julian-alvarez-recorrio-el-comienzo-de-la-obra-de-puesta-en-valor-del-boulevard-de-la-avenida-remedios-de-escalada-de-san-martin-4nSRL.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4737-julian-alvarez-recorrio-el-comienzo-de-la-obra-de-puesta-en-valor-del-boulevard-de-la-avenida-remedios-de-escalada-de-san-martin",
-    "fecha": "2026-12-14",
-    "volanta": "Obras Públicas",
-    "fuente": "lanus",
-    "slug": "julian-alvarez-recorrio-el-comienzo-de-la-obra-de-puesta-en-valor-del-boulevard-de-la-avenida-remedios-de-escalada-de-san-martin"
-  },
-  {
-    "titulo": "EL COLECTIVO SANITARIO VA A ESTAR EN VALENTÍN ALSINA",
-    "descripcion": "Lanús Gobierno informa que el Colectivo Sanitario estará presente este miércoles 16, jueves 17 y viernes 18 de diciembre, de 10 a 14, en la Plaza 20 de Junio ubicada en Eduardo Madero N° 1567, en Valentín Alsina. El objetivo es facilitar el acceso de los vecinos y las vecinas del distrito a controles preventivos y distintas prestaciones médicas gratuitas.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-14-at-40920-pm-z9F3N.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4736-el-colectivo-sanitario-va-a-estar-en-valentin-alsina",
-    "fecha": "2026-12-14",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "el-colectivo-sanitario-va-a-estar-en-valentin-alsina"
+    "titulo": "Están disponibles los resultados al plan de viviendas municipal “Tu casa, tu futuro”",
+    "descripcion": "La iniciativa anunciada por la intendenta de Avellaneda, Magdalena Sierra, convocó a más de 2400 inscriptos.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-17-at-16.51.30-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/estan-disponibles-los-resultados-al-plan-de-viviendas-municipal-tu-casa-tu-futuro/",
+    "fecha": "2026-12-18",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "estan-disponibles-los-resultados-al-plan-de-viviendas-municipal-tu-casa-tu-futuro"
   },
   {
     "titulo": "La intendenta Magdalena Sierra y el ministro Javier Alonso encabezaron un homenaje por el 205° aniversario de la Policía de la Provincia de Buenos Aires",
@@ -320,14 +330,14 @@
     "slug": "la-intendenta-sierra-encabezo-la-gala-de-premiacion-avellaneda-deportiva-2026"
   },
   {
-    "titulo": "Magdalena Sierra entregó 640 diplomas a egresados y egresadas de FinEs",
-    "descripcion": "Además, a través del programa “Avellaneda Conectada”, las y los estudiantes recibieron netbooks.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-3-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-entrego-640-diplomas-a-egresados-y-egresadas-de-fines/",
-    "fecha": "2026-12-03",
+    "titulo": "FERNANDO GRAY Y GABRIEL KATOPODIS ENCABEZARON UNA REUNIÓN Y RECORRIDA DE OBRA EN ESTEBAN ECHEVERRÍA",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, y el ministro de Infraestructura y Servicios Públicos de la provincia de Buenos Aires, Gabriel Katopodis, compartieron una jornada de actividades en el distrito que incluyó una reunión inicial, una recorrida de obra en la calle Marxer y la entrega de subsidios a dos escuelas públicas para equipar su Salón de Usos Múltiples (SUM). Del encuentro también participó la directora de Articulación Técnica de la Región Metropolitana de Buenos Aires, Mercedes Moreno. “Es fundamental sostener el trabajo conjunto con la Provincia para impulsar iniciativas que transforman el espacio público, fortalecen la accesibilidad y acompañan de forma concreta a las instituciones educativas de nuestro distrito”, expresó Fernando Gray. Luego de la reunión, supervisaron los avances de las obras de pavimentación y repavimentación de la calle Marxer, enmarcadas en el Programa de Movilidad y Accesibilidad Sostenible (MAS) y el Programa de Corredores Viales del Área Metropolitana de Buenos Aires. El proyecto, que abarca 1.500 metros de extensión, contempla pavimento de hormigón, veredas y luminarias. La jornada finalizó con la recorrida de la Escuela Primaria N° 18 y la Escuela Secundaria N° 28 con sus respectivas autoridades, Andrea Rodríguez y Lidia Gerez. Allí, desde el Municipio se hizo entrega un subsidio para cada institución, que será destinado a la compra de aires acondicionados.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-y-gabriel-katopodis-encabezaron-una-reunion-y-recorrida-de-obra-en-esteban-echeverria/",
+    "fecha": "2026-12-18",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "magdalena-sierra-entrego-640-diplomas-a-egresados-y-egresadas-de-fines"
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-y-gabriel-katopodis-encabezaron-una-reunion-y-recorrida-de-obra-en-esteban-echeverria"
   },
   {
     "titulo": "FERNANDO GRAY SE REUNIÓ CON EL SUBSECRETARIO DE FISCALIZACIÓN Y CONTROL POLICIAL DEL AMBA",
@@ -418,6 +428,46 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "fernando-gray-entrego-sillas-de-ruedas-a-vecinas-y-vecinos-del-distrito-2"
+  },
+  {
+    "titulo": "Kicillof se reunió con representantes de distintos sectores productivos",
+    "descripcion": "Además, el Gobernador encabezó un encuentro con referentes gremiales en la sede de la CGT regional.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20SANTA%20FE.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_se_reuni%C3%B3_con_representantes_de_distintos_sectores_1",
+    "fecha": null,
+    "volanta": "SANTA FE",
+    "fuente": "gba",
+    "slug": "kicillof-se-reunio-con-representantes-de-distintos-sectores-productivos"
+  },
+  {
+    "titulo": "JULIÁN ÁLVAREZ RECORRIÓ EL COMIENZO DE LA OBRA DE PUESTA EN VALOR DEL BOULEVARD DE LA AVENIDA REMEDIOS DE ESCALADA DE SAN MARTÍN",
+    "descripcion": "El intendente de Lanús, Julián Álvarez, supervisó el inicio de la obra de puesta en valor del boulevard de la avenida Remedios de Escalada de San Martín, desde Rivadavia hasta Santiago Plaul en Gerli Oeste, con el objetivo de crear un nuevo paseo peatonal para el disfrute de las vecinas y de los vecinos.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/julian-alvarez-recorrio-el-comienzo-de-la-obra-de-puesta-en-valor-del-boulevard-de-la-avenida-remedios-de-escalada-de-san-martin-4nSRL.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4737-julian-alvarez-recorrio-el-comienzo-de-la-obra-de-puesta-en-valor-del-boulevard-de-la-avenida-remedios-de-escalada-de-san-martin",
+    "fecha": "2026-12-14",
+    "volanta": "Obras Públicas",
+    "fuente": "lanus",
+    "slug": "julian-alvarez-recorrio-el-comienzo-de-la-obra-de-puesta-en-valor-del-boulevard-de-la-avenida-remedios-de-escalada-de-san-martin"
+  },
+  {
+    "titulo": "EL COLECTIVO SANITARIO VA A ESTAR EN VALENTÍN ALSINA",
+    "descripcion": "Lanús Gobierno informa que el Colectivo Sanitario estará presente este miércoles 16, jueves 17 y viernes 18 de diciembre, de 10 a 14, en la Plaza 20 de Junio ubicada en Eduardo Madero N° 1567, en Valentín Alsina. El objetivo es facilitar el acceso de los vecinos y las vecinas del distrito a controles preventivos y distintas prestaciones médicas gratuitas.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-14-at-40920-pm-z9F3N.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4736-el-colectivo-sanitario-va-a-estar-en-valentin-alsina",
+    "fecha": "2026-12-14",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "el-colectivo-sanitario-va-a-estar-en-valentin-alsina"
+  },
+  {
+    "titulo": "Magdalena Sierra entregó 640 diplomas a egresados y egresadas de FinEs",
+    "descripcion": "Además, a través del programa “Avellaneda Conectada”, las y los estudiantes recibieron netbooks.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-3-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-entrego-640-diplomas-a-egresados-y-egresadas-de-fines/",
+    "fecha": "2026-12-03",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "magdalena-sierra-entrego-640-diplomas-a-egresados-y-egresadas-de-fines"
   },
   {
     "titulo": "NUEVOS TRABAJOS DE BACHEO EN EL JAGÜEL",
