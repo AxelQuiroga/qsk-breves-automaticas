@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Kicillof entregó viviendas y escrituras a familias de General Paz",
+    "descripcion": "Además, se inauguró la puesta en valor del Escuadrón de Caballería y la sala de resonancia magnética del hospital municipal.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_1AB7980.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_viviendas_y_escrituras_familias_de_general_paz",
+    "fecha": null,
+    "volanta": "HÁBITAT",
+    "fuente": "gba",
+    "slug": "kicillof-entrego-viviendas-y-escrituras-a-familias-de-general-paz"
+  },
+  {
     "titulo": "Kicillof presentó el Operativo de Sol a Sol 2026/27",
     "descripcion": "El despliegue dispondrá de 30.000 policías, más de 200 patrulleros, 35 ambulancias y un helicóptero sanitario.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_DON9749.JPG",
@@ -108,16 +118,6 @@
     "volanta": "TEATRO ARGENTINO",
     "fuente": "gba",
     "slug": "kicillof-y-bianco-encabezaron-el-cierre-del-4-encuentro-provincial-del-programa-puentes"
-  },
-  {
-    "titulo": "La Provincia fue designada como la Capital Mundial de la Salud Mental 2026-2029",
-    "descripcion": "El reconocimiento de la Federación Mundial de Salud Mental reconoce el proceso de transformación del modelo de atención impulsado por el Gobierno bonaerense.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_232.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/la_provincia_fue_designada_como_la_capital_mundial_de_la_salud",
-    "fecha": null,
-    "volanta": "DISTINCIÓN INTERNACIONAL",
-    "fuente": "gba",
-    "slug": "la-provincia-fue-designada-como-la-capital-mundial-de-la-salud-mental-2026-2029"
   },
   {
     "titulo": "LLEGA UN NUEVO \"BAILE POR LA INCLUSIÓN\" BAJO LA TEMÁTICA DE FIESTA FLÚO",
@@ -428,6 +428,16 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "fernando-gray-entrego-sillas-de-ruedas-a-vecinas-y-vecinos-del-distrito-2"
+  },
+  {
+    "titulo": "La Provincia fue designada como la Capital Mundial de la Salud Mental 2026-2029",
+    "descripcion": "El reconocimiento de la Federación Mundial de Salud Mental reconoce el proceso de transformación del modelo de atención impulsado por el Gobierno bonaerense.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_232.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/la_provincia_fue_designada_como_la_capital_mundial_de_la_salud",
+    "fecha": null,
+    "volanta": "DISTINCIÓN INTERNACIONAL",
+    "fuente": "gba",
+    "slug": "la-provincia-fue-designada-como-la-capital-mundial-de-la-salud-mental-2026-2029"
   },
   {
     "titulo": "Kicillof se reunió con representantes de distintos sectores productivos",
