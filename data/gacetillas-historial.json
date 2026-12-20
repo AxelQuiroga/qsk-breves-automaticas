@@ -120,6 +120,16 @@
     "slug": "kicillof-y-bianco-encabezaron-el-cierre-del-4-encuentro-provincial-del-programa-puentes"
   },
   {
+    "titulo": "SE CONCRETARÁ UN NUEVO OPERATIVO ¡AMBIENTE SÍ!",
+    "descripcion": "Lanús Gobierno informa que del lunes 21 al miércoles 23 y el sábado 26 de diciembre se desarrollará una nueva edición del operativo ¡Ambiente Sí! en distintos espacios públicos del distrito. La propuesta busca promover la separación de residuos y facilitar que las vecinas y los vecinos acerquen materiales reciclables y retiren semillas de temporada. Las postas funcionarán de lunes a miércoles de 10 a 13 y el sábado de 10 a 17.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/foto-lqWQH.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4749-se-concretara-un-nuevo-operativo-ambiente-si",
+    "fecha": "2026-12-20",
+    "volanta": "Ambiente",
+    "fuente": "lanus",
+    "slug": "se-concretara-un-nuevo-operativo-ambiente-si"
+  },
+  {
     "titulo": "NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
     "descripcion": "Lanús Gobierno informa que el lunes 21 y miércoles 23 de diciembre, de 13:30 a 16:30, abrirá sus puertas el tradicional Paseo de Compras 25 de Mayo, ubicado en Santiago Plaul N° 3201, en Lanús Oeste.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/photo-5021802670636862554-y-2qYQ2.jpg",
@@ -198,16 +208,6 @@
     "volanta": null,
     "fuente": "lanus",
     "slug": "se-hara-el-festival-disfruta-navidad-en-lanus"
-  },
-  {
-    "titulo": "CONTINÚA LA EJECUCIÓN DEL PLAN DE PAVIMENTACIÓN EN GERLI OESTE",
-    "descripcion": "Lanús Gobierno sigue con el avance del Plan de Pavimentación en los diferentes barrios de la ciudad, cuyo financiamiento es 100% municipal, con el objetivo de mejorar la circulación vehicular, la seguridad vial y la calidad de vida de los vecinos y de las vecinas.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-15-at-160826-5wCFL.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4740-continua-la-ejecucion-del-plan-de-pavimentacion-en-gerli-oeste",
-    "fecha": "2026-12-15",
-    "volanta": null,
-    "fuente": "lanus",
-    "slug": "continua-la-ejecucion-del-plan-de-pavimentacion-en-gerli-oeste"
   },
   {
     "titulo": "Están disponibles los resultados al plan de viviendas municipal “Tu casa, tu futuro”",
@@ -428,6 +428,16 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "fernando-gray-se-reunio-con-el-subsecretario-de-fiscalizacion-y-control-policial-del-amba"
+  },
+  {
+    "titulo": "CONTINÚA LA EJECUCIÓN DEL PLAN DE PAVIMENTACIÓN EN GERLI OESTE",
+    "descripcion": "Lanús Gobierno sigue con el avance del Plan de Pavimentación en los diferentes barrios de la ciudad, cuyo financiamiento es 100% municipal, con el objetivo de mejorar la circulación vehicular, la seguridad vial y la calidad de vida de los vecinos y de las vecinas.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-15-at-160826-5wCFL.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4740-continua-la-ejecucion-del-plan-de-pavimentacion-en-gerli-oeste",
+    "fecha": "2026-12-15",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "continua-la-ejecucion-del-plan-de-pavimentacion-en-gerli-oeste"
   },
   {
     "titulo": "EL JAGÜEL: TRES DETENIDOS POR ROBO Y VENTA DE DROGAS",
