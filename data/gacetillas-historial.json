@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Kicillof anunció el inicio de la obra que mejora el acceso al Parque Industrial Pilar",
+    "descripcion": "Se trata de la intervención integral de los primeros 5 kilómetros de la Av. Frondizi, que conecta con la colectora de la RN N°8.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_236.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_anunci%C3%B3_el_inicio_de_la_obra_que_mejora_el_acceso_al_parque",
+    "fecha": null,
+    "volanta": "INFRAESTRUCTURA",
+    "fuente": "gba",
+    "slug": "kicillof-anuncio-el-inicio-de-la-obra-que-mejora-el-acceso-al-parque-industrial-pilar"
+  },
+  {
     "titulo": "Kicillof entregó viviendas y escrituras a familias de General Paz",
     "descripcion": "Además, se inauguró la puesta en valor del Escuadrón de Caballería y la sala de resonancia magnética del hospital municipal.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_1AB7980.jpg",
@@ -10,14 +20,14 @@
     "slug": "kicillof-entrego-viviendas-y-escrituras-a-familias-de-general-paz"
   },
   {
-    "titulo": "Kicillof presentó el Operativo de Sol a Sol 2026/27",
+    "titulo": "Kicillof presentó el Operativo De Sol a Sol 2026-2027",
     "descripcion": "El despliegue dispondrá de 30.000 policías, más de 200 patrulleros, 35 ambulancias y un helicóptero sanitario.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_DON9749.JPG",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_present%C3%B3_el_operativo_de_sol_sol_202627",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_present%C3%B3_el_operativo_de_sol_sol_2026_2027",
     "fecha": null,
     "volanta": "NECOCHEA",
     "fuente": "gba",
-    "slug": "kicillof-presento-el-operativo-de-sol-a-sol-202627"
+    "slug": "kicillof-presento-el-operativo-de-sol-a-sol-2026-2027"
   },
   {
     "titulo": "El Ministerio de Comunicación Pública elaboró un cuadernillo educativo para prevenir riesgos en canteras, tosqueras o cavas",
@@ -110,16 +120,6 @@
     "slug": "kicillof-asistio-a-un-acto-de-reconocimiento-a-lula-da-silva-y-se-reunio-con-el-presidente-yamandu-orsi"
   },
   {
-    "titulo": "Kicillof y Bianco encabezaron el cierre del 4° Encuentro provincial del Programa Puentes",
-    "descripcion": "Además se lanzó oficialmente Puentes Digital, programa destinado a promover el acceso a internet y computadoras en los establecimientos de la Red Bonaerense de Centros Universitarios.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/puentes%204.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_bianco_encabezaron_el_cierre_del_4%C2%B0_encuentro_provincial",
-    "fecha": null,
-    "volanta": "TEATRO ARGENTINO",
-    "fuente": "gba",
-    "slug": "kicillof-y-bianco-encabezaron-el-cierre-del-4-encuentro-provincial-del-programa-puentes"
-  },
-  {
     "titulo": "LLEGA UNA NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
     "descripcion": "Lanús Gobierno informa que el miércoles 23 de diciembre, a partir de las 9 y hasta agotar cupos, se otorgará una nueva tanda de turnos presenciales para acceder al servicio de castración itinerante gratuito de perros y gatos en la sede NIDO Jardín, ubicada en la calle José María Moreno N° 3864, en Lanús Oeste.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-21-at-111243-UxYlD.jpeg",
@@ -208,6 +208,36 @@
     "volanta": "Control Comunal",
     "fuente": "lanus",
     "slug": "llegan-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus"
+  },
+  {
+    "titulo": "Magdalena Sierra inauguró la temporada 2026-2027 del Parque del Río",
+    "descripcion": "Acompañada por Jorge Ferraresi, dialogó con los visitantes y supervisó las obras de ampliación.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-5-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-inauguro-la-temporada-2026-2027-del-parque-del-rio/",
+    "fecha": "2026-12-21",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "magdalena-sierra-inauguro-la-temporada-2026-2027-del-parque-del-rio"
+  },
+  {
+    "titulo": "Más de 50 mil personas en el recital de “Kapanga” en Avellaneda",
+    "descripcion": "Como cierre del año, compartimos un show navideño gratuito en el Parque La Estación.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-4-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/mas-de-50-mil-personas-en-el-recital-de-kapanga-en-avellaneda/",
+    "fecha": "2026-12-21",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "mas-de-50-mil-personas-en-el-recital-de-kapanga-en-avellaneda"
+  },
+  {
+    "titulo": "Plenario de Secundarios en el Delfo Cabrera",
+    "descripcion": "Con la presencia de Magdalena Sierra y Jorge Ferraresi, contó con la participación de estudiantes de las escuelas secundarias de Avellaneda.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-4-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/plenario-de-secundarios-en-el-delfo-cabrera/",
+    "fecha": "2026-12-21",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "plenario-de-secundarios-en-el-delfo-cabrera"
   },
   {
     "titulo": "Están disponibles los resultados al plan de viviendas municipal “Tu casa, tu futuro”",
@@ -300,34 +330,14 @@
     "slug": "gran-convocatoria-en-la-batukada-2026-en-el-parque-dominico"
   },
   {
-    "titulo": "Productos económicos cerca de tu casa",
-    "descripcion": null,
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/10/CanastaBWeb-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/vuelve-la-canasta-basica-avellaneda/",
-    "fecha": "2026-12-09",
+    "titulo": "EL MUNICIPIO REALIZA TAREAS DE LIMPIEZA Y SANEAMIENTO ANTE LAS INTENSAS LLUVIAS",
+    "descripcion": "El Municipio de Esteban Echeverría lleva adelante un operativo de limpieza y saneamiento en calles y avenidas del distrito, con el objetivo de facilitar la circulación y el drenaje de agua para reducir los efectos que pueden ocasionar las intensas lluvias. Los equipos realizan tareas de limpieza de sumideros, drenajes pluviales y bocas de tormenta; recolección de basura y residuos que obstruyen el escurrimiento del agua en los arroyos; y retiro de ramas caídas en la vía pública. La Comuna recuerda a la comunidad que es importante que contribuya al mantenimiento y el cuidado de la vía pública. Durante los días de lluvia es fundamental que no se arrojen residuos y objetos que perjudiquen el escurrimiento del agua en calles, avenidas y arroyos. Ante cualquier inconveniente, las vecinas y los vecinos pueden comunicarse con el Centro de Atención al Vecino (CAV), al 0810-999-6800 o, por WhatsApp, al 11-5131-6800.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/el-municipio-realiza-tareas-de-limpieza-y-saneamiento-ante-las-intensas-lluvias-6/",
+    "fecha": "2026-12-21",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "productos-economicos-cerca-de-tu-casa"
-  },
-  {
-    "titulo": "Magdalena Sierra inauguró el Parque Navideño",
-    "descripcion": "Ubicado en Güemes 700, estará abierto de lunes a viernes, de 16 a 21 hs. Sábados, domingos y feriados, de 14 a 21 hs. El lunes 7 y martes 8, funcionará en horario de feriado. Entrada libre y gratuita.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/33040/",
-    "fecha": "2026-12-05",
-    "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "magdalena-sierra-inauguro-el-parque-navideno-de-avellaneda"
-  },
-  {
-    "titulo": "La intendenta Sierra encabezó la Gala de premiación «Avellaneda Deportiva 2026»",
-    "descripcion": "En su tercera edición, el “Avellaneda de oro” se lo llevó el skater Juan Pablo Mateos.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-2-350x240.jpg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/la-intendenta-sierra-encabezo-la-gala-de-premiacion-avellaneda-deportiva-2026/",
-    "fecha": "2026-12-04",
-    "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "la-intendenta-sierra-encabezo-la-gala-de-premiacion-avellaneda-deportiva-2026"
+    "fuente": "esteban-echeverria",
+    "slug": "el-municipio-realiza-tareas-de-limpieza-y-saneamiento-ante-las-intensas-lluvias-2"
   },
   {
     "titulo": "ESTE MARTES Y MIÉRCOLES, EL CENTRO COMERCIAL DE MONTE GRANDE SERÁ PEATONAL PARA FOMENTAR LAS COMPRAS NAVIDEÑAS",
@@ -418,6 +428,56 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "avanzan-las-tareas-de-tomado-de-juntas-en-el-jaguel"
+  },
+  {
+    "titulo": "Kicillof presentó el Operativo de Sol a Sol 2026/27",
+    "descripcion": "El despliegue dispondrá de 30.000 policías, más de 200 patrulleros, 35 ambulancias y un helicóptero sanitario.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_DON9749.JPG",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_present%C3%B3_el_operativo_de_sol_sol_202627",
+    "fecha": null,
+    "volanta": "NECOCHEA",
+    "fuente": "gba",
+    "slug": "kicillof-presento-el-operativo-de-sol-a-sol-202627"
+  },
+  {
+    "titulo": "Kicillof y Bianco encabezaron el cierre del 4° Encuentro provincial del Programa Puentes",
+    "descripcion": "Además se lanzó oficialmente Puentes Digital, programa destinado a promover el acceso a internet y computadoras en los establecimientos de la Red Bonaerense de Centros Universitarios.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/puentes%204.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_bianco_encabezaron_el_cierre_del_4%C2%B0_encuentro_provincial",
+    "fecha": null,
+    "volanta": "TEATRO ARGENTINO",
+    "fuente": "gba",
+    "slug": "kicillof-y-bianco-encabezaron-el-cierre-del-4-encuentro-provincial-del-programa-puentes"
+  },
+  {
+    "titulo": "Productos económicos cerca de tu casa",
+    "descripcion": null,
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/10/CanastaBWeb-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/vuelve-la-canasta-basica-avellaneda/",
+    "fecha": "2026-12-09",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "productos-economicos-cerca-de-tu-casa"
+  },
+  {
+    "titulo": "Magdalena Sierra inauguró el Parque Navideño",
+    "descripcion": "Ubicado en Güemes 700, estará abierto de lunes a viernes, de 16 a 21 hs. Sábados, domingos y feriados, de 14 a 21 hs. El lunes 7 y martes 8, funcionará en horario de feriado. Entrada libre y gratuita.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/33040/",
+    "fecha": "2026-12-05",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "magdalena-sierra-inauguro-el-parque-navideno-de-avellaneda"
+  },
+  {
+    "titulo": "La intendenta Sierra encabezó la Gala de premiación «Avellaneda Deportiva 2026»",
+    "descripcion": "En su tercera edición, el “Avellaneda de oro” se lo llevó el skater Juan Pablo Mateos.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-2-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/la-intendenta-sierra-encabezo-la-gala-de-premiacion-avellaneda-deportiva-2026/",
+    "fecha": "2026-12-04",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "la-intendenta-sierra-encabezo-la-gala-de-premiacion-avellaneda-deportiva-2026"
   },
   {
     "titulo": "FERNANDO GRAY PARTICIPÓ DE LA PRESENTACIÓN DEL LIBRO DE GUSTAVO VERA: “LA AMISTAD NO SE NEGOCIA”",
