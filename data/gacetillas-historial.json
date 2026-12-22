@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Kicillof y Cuattromo firmaron convenios con municipios para la compra de bienes de capital",
+    "descripcion": "El gobernador Axel Kicillof y el presidente del Banco Provincia, Juan Cuattromo, firmaron convenios con 25 municipios bonaerenses para la compra de maquinaria, vehículos y equipamiento clave en salud, seguridad y obra pública.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20leasing.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_y_cuattromo_firmaron_convenios_con_municipios_para_la_8",
+    "fecha": null,
+    "volanta": "PROVINCIA LEASING",
+    "fuente": "gba",
+    "slug": "kicillof-y-cuattromo-firmaron-convenios-con-municipios-para-la-compra-de-bienes-de-capital"
+  },
+  {
     "titulo": "Kicillof anunció el inicio de la obra que mejora el acceso al Parque Industrial Pilar",
     "descripcion": "Se trata de la intervención integral de los primeros 5 kilómetros de la Av. Frondizi, que conecta con la colectora de la RN N°8.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_236.jpg",
@@ -110,14 +120,34 @@
     "slug": "kicillof-participo-de-la-inauguracion-del-camping-de-satsaid"
   },
   {
-    "titulo": "Kicillof asistió a un acto de reconocimiento a Lula da Silva y se reunió con el presidente Yamandú Orsi",
-    "descripcion": "En el marco del reconocimiento al mandatario brasileño por su compromiso con la unidad latinoamericana, el gobernador bonaerense acompañó la distinción en la Intendencia de Montevideo.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK_Lula1.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_asisti%C3%B3_un_acto_de_reconocimiento_lula_da_silva_y_se_reuni%C3%B3",
-    "fecha": null,
-    "volanta": "URUGUAY",
-    "fuente": "gba",
-    "slug": "kicillof-asistio-a-un-acto-de-reconocimiento-a-lula-da-silva-y-se-reunio-con-el-presidente-yamandu-orsi"
+    "titulo": "CONTINÚAN LAS OBRAS DE MEJORAMIENTO DEL ESPACIO PÚBLICO EN LANÚS ESTE",
+    "descripcion": "Lanús Gobierno sigue con las tareas de mejoramiento del espacio público en la intersección de las calles Margarita Weild y Héroes de Malvinas, en el barrio Villa General Güemes de Lanús Este, donde hubo un microbasural durante más de 13 años que perjudicó a los vecinos y a las vecinas de la zona.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-22-at-160907-trmJT.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4754-continuan-las-obras-de-mejoramiento-del-espacio-publico-en-lanus-este",
+    "fecha": "2026-12-22",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "continuan-las-obras-de-mejoramiento-del-espacio-publico-en-lanus-este"
+  },
+  {
+    "titulo": "SE REALIZA LA PUESTA EN VALOR DE LA CANCHA DE HOCKEY DEL PARQUE CENTRAL LAS COLONIAS",
+    "descripcion": "Lanús Gobierno avanza con las obras de renovación de la cancha de hockey emplazada en el Parque Central Las Colonias, ubicado en Domingo Purita y Córdoba en Remedios de Escalada, con el objetivo de continuar con la optimización de la infraestructura deportiva en el gran pulmón verde de la ciudad.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-22-at-113233-k0dKk.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4753-se-realiza-la-puesta-en-valor-de-la-cancha-de-hockey-del-parque-central-las-colonias",
+    "fecha": "2026-12-22",
+    "volanta": "Deportes",
+    "fuente": "lanus",
+    "slug": "se-realiza-la-puesta-en-valor-de-la-cancha-de-hockey-del-parque-central-las-colonias"
+  },
+  {
+    "titulo": "CONTINÚA LA PREINSCRIPCIÓN PARA LA COLONIA DE VERANO 2027",
+    "descripcion": "Lanús Gobierno informa que hasta el lunes 28 de diciembre sigue abierta la preinscripción para que niños y niñas lanusenses, de 6 a 12 años inclusive, puedan participar de la Colonia de Verano 2027 en el distrito, con el objetivo de que disfruten de distintas actividades recreativas por la temporada estival.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-22-at-110821-1-rpliT.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4752-continua-la-preinscripcion-para-la-colonia-de-verano-2027",
+    "fecha": "2026-12-22",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "continua-la-preinscripcion-para-la-colonia-de-verano-2027"
   },
   {
     "titulo": "LLEGA UNA NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
@@ -178,36 +208,6 @@
     "volanta": "Control Comunal",
     "fuente": "lanus",
     "slug": "llega-un-nuevo-baile-por-la-inclusion-bajo-la-tematica-de-fiesta-fluo"
-  },
-  {
-    "titulo": "FERIA DE ARTESANÍAS: CONOCÉ LAS NUEVAS JORNADAS QUE SE HARÁN EN EL DISTRITO",
-    "descripcion": "Lanús Gobierno informa que este viernes 18, sábado 19 y domingo 20 de diciembre continuará la tradicional Feria de Artesanías, Paseo de Compras y Puestos Gastronómicos en diferentes espacios abiertos de la ciudad, con el objetivo de fortalecer la actividad comercial de los emprendedores y las emprendedoras locales y ofrecer alternativas de consumo a precios populares.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-18-at-103335-ahsUe.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4745-feria-de-artesanias-conoce-las-nuevas-jornadas-que-se-haran-en-el-distrito",
-    "fecha": "2026-12-18",
-    "volanta": "Control Comunal",
-    "fuente": "lanus",
-    "slug": "feria-de-artesanias-conoce-las-nuevas-jornadas-que-se-haran-en-el-distrito"
-  },
-  {
-    "titulo": "NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
-    "descripcion": "Lanús Gobierno informa que el viernes 18 de diciembre, a partir de las 9 y hasta agotar cupos, se otorgará una nueva tanda de turnos presenciales para acceder al servicio de castración itinerante gratuito de perros y gatos en la sede NIDO Jardín, ubicada en la calle José María Moreno N° 3864, en Lanús Oeste.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-17-at-155945-KAS0q.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4744-nueva-edicion-del-punto-de-castracion-itinerante",
-    "fecha": "2026-12-17",
-    "volanta": null,
-    "fuente": "lanus",
-    "slug": "nueva-edicion-del-punto-de-castracion-itinerante"
-  },
-  {
-    "titulo": "LLEGAN NUEVAS EDICIONES DE LA FERIA DE LA ECONOMÍA SOCIAL \"HECHO EN LANÚS\"",
-    "descripcion": "Lanús Gobierno informa que el sábado 19 y domingo 20 de diciembre, de 16 a 20, se llevarán a cabo nuevas jornadas de la Feria de la Economía Social “Hecho en Lanús” en las plazas Mariano Moreno (avenida Hipólito Yrigoyen Nº 6200, Remedios de Escalada) y Sarmiento (avenida 9 de Julio N° 1900, Lanús Este). Como así también se hará otra el viernes 21 de diciembre, de 18 a 20, en el Centro Cultural Leonardo Favio (avenida 25 de Mayo N° 131, Lanús Oeste).",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-17-at-122451-x8uZP.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4743-llegan-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus",
-    "fecha": "2026-12-17",
-    "volanta": "Control Comunal",
-    "fuente": "lanus",
-    "slug": "llegan-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus"
   },
   {
     "titulo": "Magdalena Sierra inauguró la temporada 2026-2027 del Parque del Río",
@@ -428,6 +428,46 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "fernando-gray-participo-de-la-celebracion-por-el-25-aniversario-del-movimiento-cristiano-y-misionero-elim"
+  },
+  {
+    "titulo": "Kicillof asistió a un acto de reconocimiento a Lula da Silva y se reunió con el presidente Yamandú Orsi",
+    "descripcion": "En el marco del reconocimiento al mandatario brasileño por su compromiso con la unidad latinoamericana, el gobernador bonaerense acompañó la distinción en la Intendencia de Montevideo.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK_Lula1.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_asisti%C3%B3_un_acto_de_reconocimiento_lula_da_silva_y_se_reuni%C3%B3",
+    "fecha": null,
+    "volanta": "URUGUAY",
+    "fuente": "gba",
+    "slug": "kicillof-asistio-a-un-acto-de-reconocimiento-a-lula-da-silva-y-se-reunio-con-el-presidente-yamandu-orsi"
+  },
+  {
+    "titulo": "FERIA DE ARTESANÍAS: CONOCÉ LAS NUEVAS JORNADAS QUE SE HARÁN EN EL DISTRITO",
+    "descripcion": "Lanús Gobierno informa que este viernes 18, sábado 19 y domingo 20 de diciembre continuará la tradicional Feria de Artesanías, Paseo de Compras y Puestos Gastronómicos en diferentes espacios abiertos de la ciudad, con el objetivo de fortalecer la actividad comercial de los emprendedores y las emprendedoras locales y ofrecer alternativas de consumo a precios populares.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-18-at-103335-ahsUe.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4745-feria-de-artesanias-conoce-las-nuevas-jornadas-que-se-haran-en-el-distrito",
+    "fecha": "2026-12-18",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "feria-de-artesanias-conoce-las-nuevas-jornadas-que-se-haran-en-el-distrito"
+  },
+  {
+    "titulo": "NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
+    "descripcion": "Lanús Gobierno informa que el viernes 18 de diciembre, a partir de las 9 y hasta agotar cupos, se otorgará una nueva tanda de turnos presenciales para acceder al servicio de castración itinerante gratuito de perros y gatos en la sede NIDO Jardín, ubicada en la calle José María Moreno N° 3864, en Lanús Oeste.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-17-at-155945-KAS0q.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4744-nueva-edicion-del-punto-de-castracion-itinerante",
+    "fecha": "2026-12-17",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "nueva-edicion-del-punto-de-castracion-itinerante"
+  },
+  {
+    "titulo": "LLEGAN NUEVAS EDICIONES DE LA FERIA DE LA ECONOMÍA SOCIAL \"HECHO EN LANÚS\"",
+    "descripcion": "Lanús Gobierno informa que el sábado 19 y domingo 20 de diciembre, de 16 a 20, se llevarán a cabo nuevas jornadas de la Feria de la Economía Social “Hecho en Lanús” en las plazas Mariano Moreno (avenida Hipólito Yrigoyen Nº 6200, Remedios de Escalada) y Sarmiento (avenida 9 de Julio N° 1900, Lanús Este). Como así también se hará otra el viernes 21 de diciembre, de 18 a 20, en el Centro Cultural Leonardo Favio (avenida 25 de Mayo N° 131, Lanús Oeste).",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-17-at-122451-x8uZP.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4743-llegan-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus",
+    "fecha": "2026-12-17",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "llegan-nuevas-ediciones-de-la-feria-de-la-economia-social-hecho-en-lanus"
   },
   {
     "titulo": "CONTINÚAN LAS TAREAS DE FUMIGACIÓN EN ESTEBAN ECHEVERRÍA",
