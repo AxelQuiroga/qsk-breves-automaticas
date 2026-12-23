@@ -1,5 +1,25 @@
 [
   {
+    "titulo": "Kicillof: \"En la Provincia esperamos las fiestas junto a familias que cumplieron el sueño de la casa propia\"",
+    "descripcion": "Fue durante el acto de entrega de las 36 viviendas del barrio República para familias de Brandsen.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_5AB8859.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_en_la_provincia_esperamos_las_fiestas_junto_familias_que",
+    "fecha": null,
+    "volanta": "HÁBITAT",
+    "fuente": "gba",
+    "slug": "kicillof-en-la-provincia-esperamos-las-fiestas-junto-a-familias-que-cumplieron-el-sueno-de-la-casa-propia"
+  },
+  {
+    "titulo": "Kicillof entregó viviendas a familias de Alejandro Korn",
+    "descripcion": "Las mismas poseen 56 metros cuadrados y forman parte de un proyecto habitacional de 200 casas.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/_1AB0053.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_entreg%C3%B3_viviendas_familias_de_alejandro_korn",
+    "fecha": null,
+    "volanta": "SAN VICENTE",
+    "fuente": "gba",
+    "slug": "kicillof-entrego-viviendas-a-familias-de-alejandro-korn"
+  },
+  {
     "titulo": "Kicillof y Cuattromo firmaron convenios con municipios para la compra de bienes de capital",
     "descripcion": "El gobernador Axel Kicillof y el presidente del Banco Provincia, Juan Cuattromo, firmaron convenios con 25 municipios bonaerenses para la compra de maquinaria, vehículos y equipamiento clave en salud, seguridad y obra pública.",
     "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/AK%20leasing.jpg",
@@ -100,26 +120,6 @@
     "slug": "kicillof-encabezo-una-clase-magistral-de-economia-politica"
   },
   {
-    "titulo": "Más de 500 agentes municipales participaron de las capacitaciones en comunicación en 2026",
-    "descripcion": "Con el cierre de las propuestas virtuales y presenciales, consolidaron un año de formación continua destinada a fortalecer las capacidades técnicas de los equipos de comunicación de los 135 distritos bonaerenses.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/WhatsApp%20Image%202026-12-09%20at%2016.10.39.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/m%C3%A1s_de_500_agentes_municipales_participaron_de_las_capacitaciones_en",
-    "fecha": null,
-    "volanta": "FORMACIÓN",
-    "fuente": "gba",
-    "slug": "mas-de-500-agentes-municipales-participaron-de-las-capacitaciones-en-comunicacion-en-2026"
-  },
-  {
-    "titulo": "Kicillof participó de la inauguración del camping de SATSAID",
-    "descripcion": "Durante el acto se descubrieron dos esculturas en homenaje a los excombatientes de Malvinas y a los 30.000 desaparecidos durante la última dictadura cívico-militar.",
-    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_233.jpg",
-    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_particip%C3%B3_de_la_inauguraci%C3%B3n_del_camping_de_satsaid",
-    "fecha": null,
-    "volanta": "LA PLATA",
-    "fuente": "gba",
-    "slug": "kicillof-participo-de-la-inauguracion-del-camping-de-satsaid"
-  },
-  {
     "titulo": "CONTINÚAN LAS OBRAS DE MEJORAMIENTO DEL ESPACIO PÚBLICO EN LANÚS ESTE",
     "descripcion": "Lanús Gobierno sigue con las tareas de mejoramiento del espacio público en la intersección de las calles Margarita Weild y Héroes de Malvinas, en el barrio Villa General Güemes de Lanús Este, donde hubo un microbasural durante más de 13 años que perjudicó a los vecinos y a las vecinas de la zona.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-22-at-160907-trmJT.jpeg",
@@ -210,6 +210,16 @@
     "slug": "llega-un-nuevo-baile-por-la-inclusion-bajo-la-tematica-de-fiesta-fluo"
   },
   {
+    "titulo": "La intendenta Sierra en el encuentro de fin de año de la Unión Industrial de Avellaneda",
+    "descripcion": "La jefa comunal valoró la agenda de trabajo compartida y consolidada entre el Municipio, el entramado productivo de nuestra ciudad y el Puerto.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-2-4-350x240.jpg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-en-el-encuentro-de-fin-de-ano-de-la-union-industrial-de-avellaneda/",
+    "fecha": "2026-12-23",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "la-intendenta-sierra-en-el-encuentro-de-fin-de-ano-de-la-union-industrial-de-avellaneda"
+  },
+  {
     "titulo": "Magdalena Sierra estuvo presente en la apertura de sobres de la licitación del entubamiento del arroyo Sarandí",
     "descripcion": "La obra representa una inversión de 51 mil millones de pesos y se realizará en dos etapas.",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-4-1-350x240.jpg",
@@ -220,7 +230,7 @@
     "slug": "magdalena-sierra-estuvo-presente-en-la-apertura-de-sobres-de-la-licitacion-del-entubamiento-del-arroyo-sarandi"
   },
   {
-    "titulo": "Magdalena Sierra inauguró la temporada 2026-2027 del Parque del Río",
+    "titulo": "Quedó inaugurada la temporada 2026-2027 del Parque del Río",
     "descripcion": "Acompañada por Jorge Ferraresi, dialogó con los visitantes y supervisó las obras de ampliación.",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/Proyecto-nuevo-1-5-350x240.jpg",
     "urlNoticia": "https://www.mda.gob.ar/noticias/magdalena-sierra-inauguro-la-temporada-2026-2027-del-parque-del-rio/",
@@ -260,7 +270,7 @@
     "slug": "estan-disponibles-los-resultados-al-plan-de-viviendas-municipal-tu-casa-tu-futuro"
   },
   {
-    "titulo": "La intendenta Magdalena Sierra y el ministro Javier Alonso encabezaron un homenaje por el 205° aniversario de la Policía de la Provincia de Buenos Aires",
+    "titulo": "La intendenta Sierra y el ministro Alonso encabezaron un homenaje por los 205 años de la Policía bonaerense",
     "descripcion": "Durante la ceremonia en el Teatro Roma se entregaron medallas a las y los efectivos policiales y distinciones al personal destacado.",
     "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-16-at-14.06.26-350x240.jpeg",
     "urlNoticia": "https://www.mda.gob.ar/noticias/la-intendenta-magdalena-sierra-y-el-ministro-javier-alonso-encabezaron-un-homenaje-por-el-205-aniversario-de-la-policia-de-la-provincia-de-buenos-aires/",
@@ -320,14 +330,14 @@
     "slug": "en-el-dia-de-los-derechos-humanos-magdalena-sierra-participo-del-encuentro-de-soberania-y-genero-en-el-museo-malvinas"
   },
   {
-    "titulo": "Más de 25 mil personas ya visitaron el Parque Navideño de Avellaneda",
-    "descripcion": "Este fin de semana se suma “La Fiesta Nacional del Pan Dulce”, con la mejor gastronomía, sorteos y recitales en vivo.",
-    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-20.55.45-3-350x240.jpeg",
-    "urlNoticia": "https://www.mda.gob.ar/noticias/mas-de-25-mil-personas-ya-visitaron-el-parque-navideno-de-avellaneda/",
-    "fecha": "2026-12-10",
+    "titulo": "CRONOGRAMA DE SERVICIOS MUNICIPALES DURANTE LAS FIESTAS DE NAVIDAD",
+    "descripcion": "El Municipio de Esteban Echeverría informa el cronograma de servicios públicos durante el jueves 24 y viernes 25 de diciembre, con motivo de las festividades de Nochebuena y Navidad. Servicio de recolección de residuos • &#160; &#160;Funcionará normalmente el 24 y no prestará servicio el 25 y el edificio municipal permanecerá cerrado ambos días. Servicio de salud • &#160; &#160;Hospital Municipal Santamarina (Gral. Alvear 350, Monte Grande): atención durante las 24 horas a través de guardias, sin turnos programados. • &#160; &#160;Unidad Sanitaria N° 6 (Restelli 1505, 9 de Abril) y Unidad Sanitaria N° 24 (Laprida 2733, El Jagüel): mantendrán las guardias de 24 horas. • &#160; &#160;Unidad Sanitaria N° 3 (Medel y El Ceibo, El Jagüel) y Unidad Sanitaria N° 4 (San Pedrito 416, Monte Grande Sur): funcionarán de 8 a 20 horas. Centro de Atención al Vecino (CAV) • &#160; &#160;Las vecinas y los vecinos podrán comunicarse con el CAV al 0810-999-6800 o, a través de WhatsApp, al 15-5131-6800, de 6 a 22 horas. Cementerio municipal • &#160; &#160;Horario de atención para visitas: de 7 a 18 horas.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/cronograma-de-servicios-municipales-durante-las-fiestas-de-navidad-3/",
+    "fecha": "2026-12-23",
     "volanta": null,
-    "fuente": "avellaneda",
-    "slug": "mas-de-25-mil-personas-ya-visitaron-el-parque-navideno-de-avellaneda"
+    "fuente": "esteban-echeverria",
+    "slug": "cronograma-de-servicios-municipales-durante-las-fiestas-de-navidad"
   },
   {
     "titulo": "FERNANDO GRAY ENTREGÓ EL 1° TRÁMITE DE EXENCIÓN IMPOSITIVA A MAYORES DE 75 AÑOS",
@@ -418,6 +428,36 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "con-gran-concurrencia-se-realizaron-los-paseos-de-compras-peatonales-en-9-de-abril-y-el-jaguel"
+  },
+  {
+    "titulo": "Más de 500 agentes municipales participaron de las capacitaciones en comunicación en 2026",
+    "descripcion": "Con el cierre de las propuestas virtuales y presenciales, consolidaron un año de formación continua destinada a fortalecer las capacidades técnicas de los equipos de comunicación de los 135 distritos bonaerenses.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/WhatsApp%20Image%202026-12-09%20at%2016.10.39.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/m%C3%A1s_de_500_agentes_municipales_participaron_de_las_capacitaciones_en",
+    "fecha": null,
+    "volanta": "FORMACIÓN",
+    "fuente": "gba",
+    "slug": "mas-de-500-agentes-municipales-participaron-de-las-capacitaciones-en-comunicacion-en-2026"
+  },
+  {
+    "titulo": "Kicillof participó de la inauguración del camping de SATSAID",
+    "descripcion": "Durante el acto se descubrieron dos esculturas en homenaje a los excombatientes de Malvinas y a los 30.000 desaparecidos durante la última dictadura cívico-militar.",
+    "imagenUrl": "https://www.gba.gob.ar/sites/default/files/comunicacion_publica/imagenes/Axel%20Kicillof_233.jpg",
+    "urlNoticia": "https://www.gba.gob.ar/comunicacion_publica/gacetillas/kicillof_particip%C3%B3_de_la_inauguraci%C3%B3n_del_camping_de_satsaid",
+    "fecha": null,
+    "volanta": "LA PLATA",
+    "fuente": "gba",
+    "slug": "kicillof-participo-de-la-inauguracion-del-camping-de-satsaid"
+  },
+  {
+    "titulo": "Más de 25 mil personas ya visitaron el Parque Navideño de Avellaneda",
+    "descripcion": "Este fin de semana se suma “La Fiesta Nacional del Pan Dulce”, con la mejor gastronomía, sorteos y recitales en vivo.",
+    "imagenUrl": "https://www.mda.gob.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-05-at-20.55.45-3-350x240.jpeg",
+    "urlNoticia": "https://www.mda.gob.ar/noticias/mas-de-25-mil-personas-ya-visitaron-el-parque-navideno-de-avellaneda/",
+    "fecha": "2026-12-10",
+    "volanta": null,
+    "fuente": "avellaneda",
+    "slug": "mas-de-25-mil-personas-ya-visitaron-el-parque-navideno-de-avellaneda"
   },
   {
     "titulo": "AVANZAN LOS TRABAJOS DE BACHEO EN LUIS GUILLÓN",
