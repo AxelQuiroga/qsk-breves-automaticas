@@ -120,6 +120,16 @@
     "slug": "kicillof-encabezo-una-clase-magistral-de-economia-politica"
   },
   {
+    "titulo": "SE MONTARÁ UNA NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
+    "descripcion": "Lanús Gobierno informa que el lunes 28 y miércoles 30 de diciembre, de 13:30 a 16:30, el tradicional Paseo de Compras 25 de Mayo volverá a funcionar en Santiago Plaul N° 3201, en Lanús Oeste.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5179461900637941471-ZJ62Y.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4755-se-montara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo",
+    "fecha": "2026-12-26",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "se-montara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo-2"
+  },
+  {
     "titulo": "CONTINÚAN LAS OBRAS DE MEJORAMIENTO DEL ESPACIO PÚBLICO EN LANÚS ESTE",
     "descripcion": "Lanús Gobierno sigue con las tareas de mejoramiento del espacio público en la intersección de las calles Margarita Weild y Héroes de Malvinas, en el barrio Villa General Güemes de Lanús Este, donde hubo un microbasural durante más de 13 años que perjudicó a los vecinos y a las vecinas de la zona.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-22-at-160907-trmJT.jpeg",
@@ -198,16 +208,6 @@
     "volanta": "Salud",
     "fuente": "lanus",
     "slug": "sigue-el-quirofano-movil-en-el-parque-municipal-general-san-martin"
-  },
-  {
-    "titulo": "LLEGA UN NUEVO \"BAILE POR LA INCLUSIÓN\" BAJO LA TEMÁTICA DE FIESTA FLÚO",
-    "descripcion": "Lanús Gobierno informa que este sábado 19 de diciembre, de 18 a 20, se realizará una nueva edición del programa “Baile por la Inclusión” en el Club Leloir, ubicado en la avenida Hipólito Yrigoyen N° 2956, en Gerli, bajo la temática “Fiesta Flúo de fin de año”. El mismo tiene como objetivo brindar un espacio de encuentro, recreación y disfrute a través de la música y el baile.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-18-at-120137-K0Kic.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4746-llega-un-nuevo-baile-por-la-inclusion-bajo-la-tematica-de-fiesta-fluo",
-    "fecha": "2026-12-18",
-    "volanta": "Control Comunal",
-    "fuente": "lanus",
-    "slug": "llega-un-nuevo-baile-por-la-inclusion-bajo-la-tematica-de-fiesta-fluo"
   },
   {
     "titulo": "La intendenta Sierra en el encuentro de fin de año de la Unión Industrial de Avellaneda",
@@ -330,6 +330,26 @@
     "slug": "en-el-dia-de-los-derechos-humanos-magdalena-sierra-participo-del-encuentro-de-soberania-y-genero-en-el-museo-malvinas"
   },
   {
+    "titulo": "FERNANDO GRAY SE REUNIÓ CON REPRESENTANTES DE LA IGLESIA MISIÓN CRISTIANA EMANUEL",
+    "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, mantuvo un encuentro con representantes de la iglesia Misión Cristiana Emanuel de Luis Guillón, que acaba de celebrar su 51° aniversario. “Un orgullo poder acompañar a esta institución que desde hace más de 50 años realiza una labor social tan importante para las vecinas y los vecinos de Luis Guillón”, expresó Fernando Gray, quien estuvo acompañado por el apóstol de la iglesia y su esposa, Juan Climenti y Susana Climenti; y por la directora general de Gobierno local, Mariana Ferreyra. Durante la reunión, el intendente hizo entrega de materiales para la reparación del techo del establecimiento. La iglesia Misión Cristiana Emanuel se encarga de acompañar a la comunidad del barrio Villa de Mayo.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/fernando-gray-se-reuni-con-representantes-de-la-iglesia-misin-cristiana-emanuel/",
+    "fecha": "2026-12-26",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "fernando-gray-se-reunio-con-representantes-de-la-iglesia-mision-cristiana-emanuel"
+  },
+  {
+    "titulo": "AVANZAN LAS TAREAS DE FUMIGACIÓN EN ESTEBAN ECHEVERRÍA",
+    "descripcion": "Los equipos del Municipio de Esteban Echeverría continúan realizando tareas de fumigación en el distrito para prevenir la reproducción del mosquito Aedes aegypti, transmisor de enfermedades virales como el dengue. En esta oportunidad, los trabajos se realizaron en los barrios Las Torres, El Gaucho, Transradio, San Francisco (9 de Abril); Santa Catalina, Parish Robertson (Luis Guillón); Don Conrado, Primo, Las Talitas (Monte Grande); El Jagüel, Don Mariano, Altos de Monte Grande, Siglo XX, El Lucero, Aguaribay, La Morita, Montana, Coca Cola (El Jagüel); San Roque, Montecarlo (Monte Grande Sur). Como complemento de estas acciones, se recomienda a la comunidad realizar la limpieza de jardines, eliminar objetos que puedan acumular agua y utilizar repelentes, tanto ambientales como personales. Los operativos son gratuitos y están a cargo de personal autorizado por la comuna. Se recuerda que dicho personal no está facultado para realizar cobros por estos trabajos en la vía pública. Ante cualquier consulta o denuncia, las vecinas y los vecinos pueden comunicarse con el Centro de Atención al Vecino (CAV) llamando al 0810-999-6800, por WhatsApp al 15-5131-6800 (solo para chats) o enviando un correo electrónico a cavee@estebanecheverria.gob.ar.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/avanzan-las-tareas-de-fumigacin-en-esteban-echeverra-4/",
+    "fecha": "2026-12-26",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "avanzan-las-tareas-de-fumigacion-en-esteban-echeverria-7"
+  },
+  {
     "titulo": "CON EL ANILLO DIGITAL DE ESTEBAN ECHEVERRÍA SE DETUVO A UN HOMBRE CON PEDIDO DE CAPTURA NACIONAL E INTERNACIONAL",
     "descripcion": "Debido a la activación del Anillo Digital de Esteban Echeverría, y con el apoyo de las imágenes de las cámaras municipales del Centro Operativo de Monitoreo (COM), la Policía bonaerense detuvo en Monte Grande a un hombre con perdido de captura nacional e internacional por hurto agravado. El operativo comenzó cuando el Anillo Digital ubicado en la Rotonda de Llavallol y Boulevard Buenos Aires detectó el ingreso al partido de Esteban Echeverría de un Chevrolet Prisma negro con pedido de secuestro activo. De inmediato se comenzó el seguimiento del rodado a través de las cámaras del COM y se puso en marcha un operativo cerrojo. Tras un rápido accionar policial, el vehículo fue interceptado por personal de la Comisaría 1ª de Monte Grande en Boulevard Buenos Aires y Sofía Terrero de Santamarina, frente a la Plaza Mitre. Allí se identificó a un hombre de 50 años sobre el que pesaba un pedido de captura nacional e internacional por hurto agravado. Se lo detuvo y se lo ytrasladó a la dependencia policial para realizar las actuaciones correspondientes. El Municipio de Esteban Echeverría cuenta actualmente con 1.783 cámaras fijas y domos de 360 grados en funcionamiento durante todo el año. El sistema se complementa con paradas seguras, tótems de emergencia y el Anillo Digital de Seguridad, que incorpora lectoras de patentes para detectar vehículos con pedido de secuestro o denuncia de robo.",
     "imagenUrl": null,
@@ -408,6 +428,16 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "fernando-gray-encabezo-la-toma-de-firmas-de-123-escrituras-para-familias-del-distrito"
+  },
+  {
+    "titulo": "LLEGA UN NUEVO \"BAILE POR LA INCLUSIÓN\" BAJO LA TEMÁTICA DE FIESTA FLÚO",
+    "descripcion": "Lanús Gobierno informa que este sábado 19 de diciembre, de 18 a 20, se realizará una nueva edición del programa “Baile por la Inclusión” en el Club Leloir, ubicado en la avenida Hipólito Yrigoyen N° 2956, en Gerli, bajo la temática “Fiesta Flúo de fin de año”. El mismo tiene como objetivo brindar un espacio de encuentro, recreación y disfrute a través de la música y el baile.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-18-at-120137-K0Kic.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4746-llega-un-nuevo-baile-por-la-inclusion-bajo-la-tematica-de-fiesta-fluo",
+    "fecha": "2026-12-18",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "llega-un-nuevo-baile-por-la-inclusion-bajo-la-tematica-de-fiesta-fluo"
   },
   {
     "titulo": "LUIS GUILLÓN: NUEVOS TRABAJOS DE TOMADO DE JUNTAS",
