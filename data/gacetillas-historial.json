@@ -120,6 +120,26 @@
     "slug": "kicillof-encabezo-una-clase-magistral-de-economia-politica"
   },
   {
+    "titulo": "SE LLEVARÁN ADELANTE TRES NUEVAS JORNADAS DEL PROGRAMA “PLAZAS SALUDABLES”",
+    "descripcion": "Lanús Gobierno informa que del lunes 28 al miércoles 30 de diciembre, de 9 a 12, se desarrollará una nueva edición del programa “Plazas Saludables” en distintos espacios públicos de la ciudad. La iniciativa busca facilitar el acceso a controles médicos gratuitos, incentivar la actividad física y fomentar hábitos saludables entre las vecinas y los vecinos.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5161500184201071622-noe8j.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4757-se-llevaran-adelante-tres-nuevas-jornadas-del-programa-plazas-saludables",
+    "fecha": "2026-12-27",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "se-llevaran-adelante-tres-nuevas-jornadas-del-programa-plazas-saludables"
+  },
+  {
+    "titulo": "ÚLTIMA EDICIÓN DEL AÑO DEL OPERATIVO ¡AMBIENTE SÍ!",
+    "descripcion": "Lanús Gobierno informa que del lunes 28 al miércoles 30 de diciembre y el sábado 2 de enero se llevarán adelante nuevas jornadas del operativo ¡Ambiente Sí! en distintos espacios públicos del distrito. La iniciativa permitirá que las vecinas y los vecinos acerquen materiales reciclables, retiren semillas de temporada y participen de acciones vinculadas al cuidado del ambiente. Las postas funcionarán de lunes a miércoles de 10 a 13 y el sábado de 10 a 17.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/foto-gwD1C.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4756-ultima-edicion-del-ano-del-operativo-ambiente-si",
+    "fecha": "2026-12-27",
+    "volanta": "Ambiente",
+    "fuente": "lanus",
+    "slug": "ultima-edicion-del-ano-del-operativo-ambiente-si"
+  },
+  {
     "titulo": "SE MONTARÁ UNA NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
     "descripcion": "Lanús Gobierno informa que el lunes 28 y miércoles 30 de diciembre, de 13:30 a 16:30, el tradicional Paseo de Compras 25 de Mayo volverá a funcionar en Santiago Plaul N° 3201, en Lanús Oeste.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/5179461900637941471-ZJ62Y.jpg",
@@ -188,26 +208,6 @@
     "volanta": "Ambiente",
     "fuente": "lanus",
     "slug": "se-concretara-un-nuevo-operativo-ambiente-si"
-  },
-  {
-    "titulo": "NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
-    "descripcion": "Lanús Gobierno informa que el lunes 21 y miércoles 23 de diciembre, de 13:30 a 16:30, abrirá sus puertas el tradicional Paseo de Compras 25 de Mayo, ubicado en Santiago Plaul N° 3201, en Lanús Oeste.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/photo-5021802670636862554-y-2qYQ2.jpg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4748-nueva-edicion-del-paseo-de-compras-25-de-mayo",
-    "fecha": "2026-12-19",
-    "volanta": "Control Comunal",
-    "fuente": "lanus",
-    "slug": "nueva-edicion-del-paseo-de-compras-25-de-mayo"
-  },
-  {
-    "titulo": "SIGUE EL QUIRÓFANO MÓVIL EN EL PARQUE MUNICIPAL GENERAL SAN MARTÍN",
-    "descripcion": "Lanús Gobierno informa que el lunes 21 de diciembre, desde las 9 y hasta agotar cupos disponibles, se otorgarán nuevos turnos presenciales para realizar castraciones gratuitas de perros y gatos en el Quirófano Móvil instalado en el Parque Municipal General San Martín, ubicado en Coronel Sayos N° 2302, en Valentín Alsina.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/photo-5069316961820847864-w-Cd6dk.jpg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4747-sigue-el-quirofano-movil-en-el-parque-municipal-general-san-martin",
-    "fecha": "2026-12-19",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "sigue-el-quirofano-movil-en-el-parque-municipal-general-san-martin"
   },
   {
     "titulo": "La intendenta Sierra en el encuentro de fin de año de la Unión Industrial de Avellaneda",
@@ -330,6 +330,16 @@
     "slug": "en-el-dia-de-los-derechos-humanos-magdalena-sierra-participo-del-encuentro-de-soberania-y-genero-en-el-museo-malvinas"
   },
   {
+    "titulo": "OPERATIVOS DE SEGURIDAD Y CONTROL VEHICULAR EN PLAZAS DE MONTE GRANDE Y EL JAGÜEL",
+    "descripcion": "Durante la noche del sábado 26 de diciembre, los equipos de Tránsito y Guardia Urbana local junto con la Policía bonaerense, realizaron operativos de seguridad y control vehicular en las plazas Salta de Monte Grande y Plaza de la Cultura de El Jagüel.&#160; En los puntos se realizaron test de alcoholemia y estupefacientes. Además, se revisó la documentación obligatoria para circular (licencia de conducir, VTV, seguro y cédula) y se trabajó en la concientización a conductoras y conductores acerca del uso de casco y cinturón de seguridad. &#160; &#160; &#160; Como resultado de los operativos realizados, se secuestraron tres vehículos por faltas a la Ley Nacional de Tránsito Nº 24.449.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/operativos-de-seguridad-y-control-vehicular-en-plazas-de-monte-grande-y-el-jagel/",
+    "fecha": "2026-12-27",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "operativos-de-seguridad-y-control-vehicular-en-plazas-de-monte-grande-y-el-jaguel"
+  },
+  {
     "titulo": "FERNANDO GRAY SE REUNIÓ CON REPRESENTANTES DE LA IGLESIA MISIÓN CRISTIANA EMANUEL",
     "descripcion": "El intendente de Esteban Echeverría, Fernando Gray, mantuvo un encuentro con representantes de la iglesia Misión Cristiana Emanuel de Luis Guillón, que acaba de celebrar su 51° aniversario. “Un orgullo poder acompañar a esta institución que desde hace más de 50 años realiza una labor social tan importante para las vecinas y los vecinos de Luis Guillón”, expresó Fernando Gray, quien estuvo acompañado por el apóstol de la iglesia y su esposa, Juan Climenti y Susana Climenti; y por la directora general de Gobierno local, Mariana Ferreyra. Durante la reunión, el intendente hizo entrega de materiales para la reparación del techo del establecimiento. La iglesia Misión Cristiana Emanuel se encarga de acompañar a la comunidad del barrio Villa de Mayo.",
     "imagenUrl": null,
@@ -351,7 +361,7 @@
   },
   {
     "titulo": "CON EL ANILLO DIGITAL DE ESTEBAN ECHEVERRÍA SE DETUVO A UN HOMBRE CON PEDIDO DE CAPTURA NACIONAL E INTERNACIONAL",
-    "descripcion": "Debido a la activación del Anillo Digital de Esteban Echeverría, y con el apoyo de las imágenes de las cámaras municipales del Centro Operativo de Monitoreo (COM), la Policía bonaerense detuvo en Monte Grande a un hombre con perdido de captura nacional e internacional por hurto agravado. El operativo comenzó cuando el Anillo Digital ubicado en la Rotonda de Llavallol y Boulevard Buenos Aires detectó el ingreso al partido de Esteban Echeverría de un Chevrolet Prisma negro con pedido de secuestro activo. De inmediato se comenzó el seguimiento del rodado a través de las cámaras del COM y se puso en marcha un operativo cerrojo. Tras un rápido accionar policial, el vehículo fue interceptado por personal de la Comisaría 1ª de Monte Grande en Boulevard Buenos Aires y Sofía Terrero de Santamarina, frente a la Plaza Mitre. Allí se identificó a un hombre de 50 años sobre el que pesaba un pedido de captura nacional e internacional por hurto agravado. Se lo detuvo y se lo ytrasladó a la dependencia policial para realizar las actuaciones correspondientes. El Municipio de Esteban Echeverría cuenta actualmente con 1.783 cámaras fijas y domos de 360 grados en funcionamiento durante todo el año. El sistema se complementa con paradas seguras, tótems de emergencia y el Anillo Digital de Seguridad, que incorpora lectoras de patentes para detectar vehículos con pedido de secuestro o denuncia de robo.",
+    "descripcion": "Debido a la activación del Anillo Digital de Esteban Echeverría, y con el apoyo de las imágenes de las cámaras municipales del Centro Operativo de Monitoreo (COM), la Policía bonaerense detuvo en Monte Grande a un hombre con pedido de captura nacional e internacional por hurto agravado. El operativo comenzó cuando el Anillo Digital ubicado en la Rotonda de Llavallol y Boulevard Buenos Aires detectó el ingreso al partido de Esteban Echeverría de un Chevrolet Prisma negro con pedido de secuestro activo. De inmediato se comenzó el seguimiento del rodado a través de las cámaras del COM y se puso en marcha un operativo cerrojo. Tras un rápido accionar policial, el vehículo fue interceptado por personal de la Comisaría 1ª de Monte Grande en Boulevard Buenos Aires y Sofía Terrero de Santamarina, frente a la Plaza Mitre. Allí se identificó a un hombre de 50 años sobre el que pesaba un pedido de captura nacional e internacional por hurto agravado. Se lo detuvo y se lo trasladó a la dependencia policial para realizar las actuaciones correspondientes. El Municipio de Esteban Echeverría cuenta actualmente con 1.783 cámaras fijas y domos de 360 grados en funcionamiento durante todo el año. El sistema se complementa con paradas seguras, tótems de emergencia y el Anillo Digital de Seguridad, que incorpora lectoras de patentes para detectar vehículos con pedido de secuestro o denuncia de robo.",
     "imagenUrl": null,
     "urlNoticia": "https://www.estebanecheverria.gob.ar/con-el-anillo-digital-de-esteban-echeverra-se-detuvo-a-un-hombre-con-pedido-de-captura-nacional-e-internacional/",
     "fecha": "2026-12-25",
@@ -361,7 +371,7 @@
   },
   {
     "titulo": "EQUIPOS DEL MUNICIPIO DECOMISARON PIROTECNIA TRAS PROHIBIR SU COMERCIALIZACIÓN",
-    "descripcion": "Durante las jornadas del martes 23 y miércoles 24 de diciembre, los equipos de trabajo del Municipio de Esteban Echeverría decomisaron pirotecnia comercializada de manera ilegal. La venta de estos productos está prohibida a través de la ordenanza 9051/CD/2018 y del decreto reglamentario municipal 294/2018.&#160; Toda la mercadería secuestrada fue retirada por el personal de la Dirección de Explosivos Departamental Lanús, dependiente de la Policía de la Provincia de Buenos Aires, para su destrucción luego de que el Juzgado de Faltas de Esteban Echeverría lo ordene y aplique las multas correspondientes. La ordenanza impide la comercialización de pirotecnia en el distrito con el fin de disminuir el posible daño que implica su uso y también el impacto ambiental. La utilización de los mismos disminuyó considerablemente en los últimos años con la colaboración de vecinas y vecinos que realizan las denuncias y gracias a los operativos que lleva adelante el Municipio para frenar la venta ilegal. Los efectos del uso de pirotecnia perjudican a personas del espectro autista, bebés y personas adultas mayores; también a los animales. A su vez, una manipulación imprudente de productos de pirotecnia puede causar lesiones oculares, quemaduras, problemas auditivos y otros traumatismos de gravedad.Las personas que adviertan la presencia y el funcionamiento de puntos de venta de pirotecnia pueden comunicarse al Centro de Atención al Vecino (CAV) al 0810-999-6800 o, por WhatsApp, al 15-5131-6800.",
+    "descripcion": "Durante las jornadas del martes 22 y miércoles 23 de diciembre, los equipos de trabajo del Municipio de Esteban Echeverría decomisaron pirotecnia comercializada de manera ilegal. La venta de estos productos está prohibida a través de la ordenanza 9051/CD/2018 y del decreto reglamentario municipal 294/2018. Toda la mercadería secuestrada fue retirada por el personal de la Dirección de Explosivos Departamental Lanús, dependiente de la Policía de la Provincia de Buenos Aires, para su destrucción luego de que el Juzgado de Faltas de Esteban Echeverría lo ordene y aplique las multas correspondientes. La ordenanza impide la comercialización de pirotecnia en el distrito con el fin de disminuir el posible daño que implica su uso y también el impacto ambiental. La utilización de los mismos disminuyó considerablemente en los últimos años con la colaboración de vecinas y vecinos que realizan las denuncias y gracias a los operativos que lleva adelante el Municipio para frenar la venta ilegal. Los efectos del uso de pirotecnia perjudican a personas del espectro autista, bebés y personas adultas mayores; también a los animales. A su vez, una manipulación imprudente de productos de pirotecnia puede causar lesiones oculares, quemaduras, problemas auditivos y otros traumatismos de gravedad.Las personas que adviertan la presencia y el funcionamiento de puntos de venta de pirotecnia pueden comunicarse al Centro de Atención al Vecino (CAV) al 0810-999-6800 o, por WhatsApp, al 15-5131-6800.",
     "imagenUrl": null,
     "urlNoticia": "https://www.estebanecheverria.gob.ar/equipos-del-municipio-decomisaron-pirotecnia-tras-prohibir-su-comercializacin/",
     "fecha": "2026-12-25",
@@ -418,6 +428,26 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "fernando-gray-entrego-el-1-tramite-de-exencion-impositiva-a-mayores-de-75-anos"
+  },
+  {
+    "titulo": "NUEVA EDICIÓN DEL PASEO DE COMPRAS 25 DE MAYO",
+    "descripcion": "Lanús Gobierno informa que el lunes 21 y miércoles 23 de diciembre, de 13:30 a 16:30, abrirá sus puertas el tradicional Paseo de Compras 25 de Mayo, ubicado en Santiago Plaul N° 3201, en Lanús Oeste.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/photo-5021802670636862554-y-2qYQ2.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4748-nueva-edicion-del-paseo-de-compras-25-de-mayo",
+    "fecha": "2026-12-19",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "nueva-edicion-del-paseo-de-compras-25-de-mayo"
+  },
+  {
+    "titulo": "SIGUE EL QUIRÓFANO MÓVIL EN EL PARQUE MUNICIPAL GENERAL SAN MARTÍN",
+    "descripcion": "Lanús Gobierno informa que el lunes 21 de diciembre, desde las 9 y hasta agotar cupos disponibles, se otorgarán nuevos turnos presenciales para realizar castraciones gratuitas de perros y gatos en el Quirófano Móvil instalado en el Parque Municipal General San Martín, ubicado en Coronel Sayos N° 2302, en Valentín Alsina.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/photo-5069316961820847864-w-Cd6dk.jpg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4747-sigue-el-quirofano-movil-en-el-parque-municipal-general-san-martin",
+    "fecha": "2026-12-19",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "sigue-el-quirofano-movil-en-el-parque-municipal-general-san-martin"
   },
   {
     "titulo": "FERNANDO GRAY ENCABEZÓ LA TOMA DE FIRMAS DE 123 ESCRITURAS PARA FAMILIAS DEL DISTRITO",
