@@ -120,6 +120,26 @@
     "slug": "kicillof-encabezo-una-clase-magistral-de-economia-politica"
   },
   {
+    "titulo": "LOS REYES MAGOS LLEGAN A LOS DIFERENTES BARRIOS DE LANÚS",
+    "descripcion": "Lanús Gobierno informa que durante el sábado 2, lunes 4 y martes 5 de enero, se llevará adelante la tradicional visita de los Reyes Magos por los diferentes barrios de la ciudad, con la finalidad de que los niños y las niñas puedan acercarse a conocerlos y sacarse una foto.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-29-at-21225-pm-Ht0ZV.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4760-los-reyes-magos-llegan-a-los-diferentes-barrios-de-lanus",
+    "fecha": "2026-12-29",
+    "volanta": "Cultura",
+    "fuente": "lanus",
+    "slug": "los-reyes-magos-llegan-a-los-diferentes-barrios-de-lanus"
+  },
+  {
+    "titulo": "SIGUE EL PLAN DE OBRAS DEL NUEVO POLIDEPORTIVO EN EL BARRIO LA MAQUINITA",
+    "descripcion": "Lanús Gobierno continúa con el desarrollo del plan de obras para la construcción del nuevo polideportivo del barrio La Maquinita en Gerli, en el predio delimitado por las calles Héctor Guidi, Blanco Encalada, General Madariaga y la avenida Raúl Alfonsín, con el objetivo de que los vecinos y las vecinas de las inmediaciones puedan disfrutar de un espacio público renovado, con equipamiento deportivo, urbano y en las mejores condiciones.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-29-at-121956-giIKG.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4759-sigue-el-plan-de-obras-del-nuevo-polideportivo-en-el-barrio-la-maquinita",
+    "fecha": "2026-12-29",
+    "volanta": "Espacios y Servicios Públicos",
+    "fuente": "lanus",
+    "slug": "sigue-el-plan-de-obras-del-nuevo-polideportivo-en-el-barrio-la-maquinita"
+  },
+  {
     "titulo": "CONOCÉ DÓNDE SE HARÁ LA NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
     "descripcion": "Lanús Gobierno informa que este miércoles 30 de diciembre, a partir de las 9 y hasta agotar cupos, se darán nuevos turnos presenciales para acceder al servicio de castración itinerante gratuito de perros y gatos en la sede NIDO Villa Jardín, ubicada en la calle José María Moreno N° 3864, en Lanús Oeste.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-28-at-132035-ZcHp1.jpeg",
@@ -188,26 +208,6 @@
     "volanta": "Control Comunal",
     "fuente": "lanus",
     "slug": "continua-la-preinscripcion-para-la-colonia-de-verano-2027"
-  },
-  {
-    "titulo": "LLEGA UNA NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
-    "descripcion": "Lanús Gobierno informa que el miércoles 23 de diciembre, a partir de las 9 y hasta agotar cupos, se otorgará una nueva tanda de turnos presenciales para acceder al servicio de castración itinerante gratuito de perros y gatos en la sede NIDO Jardín, ubicada en la calle José María Moreno N° 3864, en Lanús Oeste.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-21-at-111243-UxYlD.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4751-llega-una-nueva-edicion-del-punto-de-castracion-itinerante",
-    "fecha": "2026-12-21",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "llega-una-nueva-edicion-del-punto-de-castracion-itinerante-2"
-  },
-  {
-    "titulo": "PROGRAMA “PLAZAS SALUDABLES”: CONOCÉ DÓNDE SE HARÁN LAS PRÓXIMAS JORNADAS",
-    "descripcion": "Lanús Gobierno informa que desde el lunes 21 hasta el miércoles 23 de diciembre el programa “Plazas Saludables” estará presente en distintos espacios públicos del distrito. Las postas funcionarán de 9 a 12, con el objetivo de acercar controles médicos gratuitos, fomentar la actividad física y promover hábitos saludables entre las vecinas y los vecinos.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-20-at-31512-pm-PY6pD.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4750-programa-plazas-saludables-conoce-donde-se-haran-las-proximas-jornadas",
-    "fecha": "2026-12-20",
-    "volanta": "Salud",
-    "fuente": "lanus",
-    "slug": "programa-plazas-saludables-conoce-donde-se-haran-las-proximas-jornadas"
   },
   {
     "titulo": "La intendenta Sierra en el encuentro de fin de año de la Unión Industrial de Avellaneda",
@@ -330,6 +330,16 @@
     "slug": "en-el-dia-de-los-derechos-humanos-magdalena-sierra-participo-del-encuentro-de-soberania-y-genero-en-el-museo-malvinas"
   },
   {
+    "titulo": "DOS DETENIDOS Y ESTUPEFACIENTES SECUESTRADOS TRAS UN ALLANAMIENTO EN MONTE GRANDE SUR",
+    "descripcion": "El operativo fue llevado a cabo por la Policía bonaerense en una vivienda de la calle Florencio Sánchez, en Monte Grande Sur, a partir de una investigación iniciada tras una denuncia por venta de estupefacientes. El procedimiento culminó con la detención de dos personas mayores de edad y el secuestro de una importante cantidad de drogas ilícitas. La causa —iniciada en junio y supervisada por la Unidad Funcional de Instrucción (UFI) N° 14 de Lomas de Zamora— incluyó tareas encubiertas, registros fílmicos y trabajo de campo que permitieron comprobar el funcionamiento de un punto de venta al menudeo en el lugar. Según se desprende del expediente, la actividad era regenteada por una pareja oriunda de Canning. Con las pruebas reunidas, el Juzgado de Garantías N° 2 de Esteban Echeverría emitió la orden de allanamiento correspondiente. Durante el despliegue, los efectivos aprehendieron a un hombre de 47 años y a una mujer de 48, quienes quedaron a disposición de la Justicia. En el domicilio, la Policía incautó tres trozos compactos (piedras) de clorhidrato de cocaína (1.597 gramos), 36 envoltorios de la misma sustancia (9,4 gramos), 35 envoltorios de marihuana (7,94 gramos) y dinero en efectivo de baja denominación, presunto producto de la comercialización. Los detenidos fueron trasladados a la fiscalía interviniente para continuar con las actuaciones judiciales de rigor.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/dos-detenidos-y-estupefacientes-secuestrados-tras-un-allanamiento-en-monte-grande-sur/",
+    "fecha": "2026-12-29",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "dos-detenidos-y-estupefacientes-secuestrados-tras-un-allanamiento-en-monte-grande-sur"
+  },
+  {
     "titulo": "NUEVOS TRABAJOS DE BACHEO EN MONTE GRANDE",
     "descripcion": "Los equipos de trabajo del Municipio de Esteban Echeverría llevaron a cabo tareas de bacheo en la intersección de las calles Tte. Benjamín Matienzo y Dr. Emilio Cardeza, en Monte Grande. Estos trabajos forman parte de las acciones de mantenimiento de la red vial urbana de todo el distrito que se realizan con financiamiento propio. Mediante la aplicación de asfalto caliente, las cuadrillas municipales concretaron la reparación de sectores con deterioro del pavimento para recomponer la superficie de la calzada y garantizar una circulación segura para las vecinas y los vecinos. Estas obras se enmarcan en el plan integral de mantenimiento vial que contempla tareas de bacheo, pavimentación, repavimentación y sellado de juntas en calles y avenidas de las distintas localidades del distrito.",
     "imagenUrl": null,
@@ -418,6 +428,26 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "monte-grande-continuan-los-trabajos-de-bacheo-en-calles-y-avenidas-2"
+  },
+  {
+    "titulo": "LLEGA UNA NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
+    "descripcion": "Lanús Gobierno informa que el miércoles 23 de diciembre, a partir de las 9 y hasta agotar cupos, se otorgará una nueva tanda de turnos presenciales para acceder al servicio de castración itinerante gratuito de perros y gatos en la sede NIDO Jardín, ubicada en la calle José María Moreno N° 3864, en Lanús Oeste.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-21-at-111243-UxYlD.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4751-llega-una-nueva-edicion-del-punto-de-castracion-itinerante",
+    "fecha": "2026-12-21",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "llega-una-nueva-edicion-del-punto-de-castracion-itinerante-2"
+  },
+  {
+    "titulo": "PROGRAMA “PLAZAS SALUDABLES”: CONOCÉ DÓNDE SE HARÁN LAS PRÓXIMAS JORNADAS",
+    "descripcion": "Lanús Gobierno informa que desde el lunes 21 hasta el miércoles 23 de diciembre el programa “Plazas Saludables” estará presente en distintos espacios públicos del distrito. Las postas funcionarán de 9 a 12, con el objetivo de acercar controles médicos gratuitos, fomentar la actividad física y promover hábitos saludables entre las vecinas y los vecinos.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-20-at-31512-pm-PY6pD.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4750-programa-plazas-saludables-conoce-donde-se-haran-las-proximas-jornadas",
+    "fecha": "2026-12-20",
+    "volanta": "Salud",
+    "fuente": "lanus",
+    "slug": "programa-plazas-saludables-conoce-donde-se-haran-las-proximas-jornadas"
   },
   {
     "titulo": "MONTE GRANDE: COMPRAS NAVIDEÑAS EN ALEM PEATONAL",
