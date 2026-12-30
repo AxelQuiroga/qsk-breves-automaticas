@@ -120,6 +120,26 @@
     "slug": "kicillof-encabezo-una-clase-magistral-de-economia-politica"
   },
   {
+    "titulo": "SE VIENEN NUEVAS JORNADAS DE LA FERIA DE ARTESANÍAS",
+    "descripcion": "Lanús Gobierno informa a las vecinas y a los vecinos que este viernes 1, sábado 2 y domingo 3 de enero se realizará una nueva edición de la tradicional Feria de Artesanías, Paseo de Compras y Puestos Gastronómicos en distintos espacios públicos del distrito, con el objetivo de impulsar la labor de las emprendedoras y los emprendedores locales y acercar opciones de consumo a precios populares.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-30-at-40452-pm-U1cpG.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4763-se-vienen-nuevas-jornadas-de-la-feria-de-artesanias",
+    "fecha": "2026-12-30",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "se-vienen-nuevas-jornadas-de-la-feria-de-artesanias"
+  },
+  {
+    "titulo": "SIGUE EL RECAMBIO DE LUMINARIAS SOBRE LA AVENIDA INTENDENTE MANUEL QUINDIMIL EN LANÚS OESTE",
+    "descripcion": "Lanús Gobierno continúa con las tareas de recambio y repotenciación de luminarias sobre la avenida Intendente Manuel Quindimil, en el tramo entre la avenida Rivadavia y la avenida Hipólito Yrigoyen en Lanús Oeste, con el objetivo de mejorar la visibilidad nocturna y brindar mayor prevención en materia de seguridad a las y los lanusenses.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/sigue-el-recambio-de-luminarias-sobre-la-avenida-intendente-manuel-quindimil-en-lanus-oeste-1-2nVmF.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4762-sigue-el-recambio-de-luminarias-sobre-la-avenida-intendente-manuel-quindimil-en-lanus-oeste",
+    "fecha": "2026-12-30",
+    "volanta": "Obras Públicas",
+    "fuente": "lanus",
+    "slug": "sigue-el-recambio-de-luminarias-sobre-la-avenida-intendente-manuel-quindimil-en-lanus-oeste"
+  },
+  {
     "titulo": "CONTINÚAN LAS OBRAS DEL PLAN DE PAVIMENTACIÓN EN VILLA CARAZA",
     "descripcion": "Lanús Gobierno sigue con el desarrollo del Plan de Pavimentación 2024 – 2027 en los diferentes barrios del distrito, con la finalidad de mejorar la circulación vehicular, peatonal y brindar mayor seguridad vial en beneficio de las ciudadanas y los ciudadanos.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-29-at-171718-1-AHanA.jpeg",
@@ -188,26 +208,6 @@
     "volanta": "Control Comunal",
     "fuente": "lanus",
     "slug": "se-montara-una-nueva-edicion-del-paseo-de-compras-25-de-mayo-2"
-  },
-  {
-    "titulo": "CONTINÚAN LAS OBRAS DE MEJORAMIENTO DEL ESPACIO PÚBLICO EN LANÚS ESTE",
-    "descripcion": "Lanús Gobierno sigue con las tareas de mejoramiento del espacio público en la intersección de las calles Margarita Weild y Héroes de Malvinas, en el barrio Villa General Güemes de Lanús Este, donde hubo un microbasural durante más de 13 años que perjudicó a los vecinos y a las vecinas de la zona.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-22-at-160907-trmJT.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4754-continuan-las-obras-de-mejoramiento-del-espacio-publico-en-lanus-este",
-    "fecha": "2026-12-22",
-    "volanta": null,
-    "fuente": "lanus",
-    "slug": "continuan-las-obras-de-mejoramiento-del-espacio-publico-en-lanus-este"
-  },
-  {
-    "titulo": "SE REALIZA LA PUESTA EN VALOR DE LA CANCHA DE HOCKEY DEL PARQUE CENTRAL LAS COLONIAS",
-    "descripcion": "Lanús Gobierno avanza con las obras de renovación de la cancha de hockey emplazada en el Parque Central Las Colonias, ubicado en Domingo Purita y Córdoba en Remedios de Escalada, con el objetivo de continuar con la optimización de la infraestructura deportiva en el gran pulmón verde de la ciudad.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-22-at-113233-k0dKk.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4753-se-realiza-la-puesta-en-valor-de-la-cancha-de-hockey-del-parque-central-las-colonias",
-    "fecha": "2026-12-22",
-    "volanta": "Deportes",
-    "fuente": "lanus",
-    "slug": "se-realiza-la-puesta-en-valor-de-la-cancha-de-hockey-del-parque-central-las-colonias"
   },
   {
     "titulo": "La intendenta Sierra en el encuentro de fin de año de la Unión Industrial de Avellaneda",
@@ -330,6 +330,16 @@
     "slug": "en-el-dia-de-los-derechos-humanos-magdalena-sierra-participo-del-encuentro-de-soberania-y-genero-en-el-museo-malvinas"
   },
   {
+    "titulo": "CRONOGRAMA DE SERVICIOS MUNICIPALES DURANTE LAS FIESTAS DE AÑO NUEVO",
+    "descripcion": "El Municipio de Esteban Echeverría informa el cronograma de servicios públicos durante el jueves 31 de diciembre y viernes 1° de enero, con motivo de las fiestas de Año Nuevo. El servicio de recolección de residuos funcionará normalmente el jueves mientras que el viernes no prestará servicio. El edificio municipal estará cerrado ambos días. Servicio de salud • Hospital Municipal Santamarina (Gral. Alvear 350, Monte Grande): atención durante las 24 horas a través de guardias, sin turnos programados. • Unidad Sanitaria N° 6 (Restelli 1505, 9 de Abril) y Unidad Sanitaria N° 24 (Laprida 2733, El Jagüel): mantendrán las guardias de 24 horas. • Unidad Sanitaria N° 3 (Medel y El Ceibo, El Jagüel) y Unidad Sanitaria N° 4 (San Pedrito 416, Monte Grande Sur): funcionarán de 8 a 20 horas. Centro de Atención al Vecino (CAV) • Las vecinas y los vecinos podrán comunicarse con el CAV al 0810-999-6800 o, a través de WhatsApp, al 15-5131-6800, de 6 a 22 horas. Cementerio municipal • Horario de atención para visitas: de 7 a 18 horas.",
+    "imagenUrl": null,
+    "urlNoticia": "https://www.estebanecheverria.gob.ar/cronograma-de-servicios-municipales-durante-las-fiestas-de-ano-nuevo-3/",
+    "fecha": "2026-12-30",
+    "volanta": null,
+    "fuente": "esteban-echeverria",
+    "slug": "cronograma-de-servicios-municipales-durante-las-fiestas-de-ano-nuevo"
+  },
+  {
     "titulo": "DOS DETENIDOS Y ESTUPEFACIENTES SECUESTRADOS TRAS UN ALLANAMIENTO EN MONTE GRANDE SUR",
     "descripcion": "El operativo fue llevado a cabo por la Policía bonaerense en una vivienda de la calle Florencio Sánchez, en Monte Grande Sur, a partir de una investigación iniciada tras una denuncia por venta de estupefacientes. El procedimiento culminó con la detención de dos personas mayores de edad y el secuestro de una importante cantidad de drogas ilícitas. La causa —iniciada en junio y supervisada por la Unidad Funcional de Instrucción (UFI) N° 14 de Lomas de Zamora— incluyó tareas encubiertas, registros fílmicos y trabajo de campo que permitieron comprobar el funcionamiento de un punto de venta al menudeo en el lugar. Según se desprende del expediente, la actividad era regenteada por una pareja oriunda de Canning. Con las pruebas reunidas, el Juzgado de Garantías N° 2 de Esteban Echeverría emitió la orden de allanamiento correspondiente. Durante el despliegue, los efectivos aprehendieron a un hombre de 47 años y a una mujer de 48, quienes quedaron a disposición de la Justicia. En el domicilio, la Policía incautó tres trozos compactos (piedras) de clorhidrato de cocaína (1.597 gramos), 36 envoltorios de la misma sustancia (9,4 gramos), 35 envoltorios de marihuana (7,94 gramos) y dinero en efectivo de baja denominación, presunto producto de la comercialización. Los detenidos fueron trasladados a la fiscalía interviniente para continuar con las actuaciones judiciales de rigor.",
     "imagenUrl": null,
@@ -418,6 +428,26 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "fernando-gray-entrego-diplomas-y-calzado-deportivo-a-quienes-egresaron-del-instructorado-municipal-en-aerolatino-y-ritmos"
+  },
+  {
+    "titulo": "CONTINÚAN LAS OBRAS DE MEJORAMIENTO DEL ESPACIO PÚBLICO EN LANÚS ESTE",
+    "descripcion": "Lanús Gobierno sigue con las tareas de mejoramiento del espacio público en la intersección de las calles Margarita Weild y Héroes de Malvinas, en el barrio Villa General Güemes de Lanús Este, donde hubo un microbasural durante más de 13 años que perjudicó a los vecinos y a las vecinas de la zona.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-22-at-160907-trmJT.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4754-continuan-las-obras-de-mejoramiento-del-espacio-publico-en-lanus-este",
+    "fecha": "2026-12-22",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "continuan-las-obras-de-mejoramiento-del-espacio-publico-en-lanus-este"
+  },
+  {
+    "titulo": "SE REALIZA LA PUESTA EN VALOR DE LA CANCHA DE HOCKEY DEL PARQUE CENTRAL LAS COLONIAS",
+    "descripcion": "Lanús Gobierno avanza con las obras de renovación de la cancha de hockey emplazada en el Parque Central Las Colonias, ubicado en Domingo Purita y Córdoba en Remedios de Escalada, con el objetivo de continuar con la optimización de la infraestructura deportiva en el gran pulmón verde de la ciudad.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-22-at-113233-k0dKk.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4753-se-realiza-la-puesta-en-valor-de-la-cancha-de-hockey-del-parque-central-las-colonias",
+    "fecha": "2026-12-22",
+    "volanta": "Deportes",
+    "fuente": "lanus",
+    "slug": "se-realiza-la-puesta-en-valor-de-la-cancha-de-hockey-del-parque-central-las-colonias"
   },
   {
     "titulo": "MONTE GRANDE: CONTINÚAN LOS TRABAJOS DE BACHEO EN CALLES Y AVENIDAS",
