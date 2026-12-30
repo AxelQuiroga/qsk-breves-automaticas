@@ -120,6 +120,16 @@
     "slug": "kicillof-encabezo-una-clase-magistral-de-economia-politica"
   },
   {
+    "titulo": "CONTINÚAN LAS OBRAS DEL PLAN DE PAVIMENTACIÓN EN VILLA CARAZA",
+    "descripcion": "Lanús Gobierno sigue con el desarrollo del Plan de Pavimentación 2024 – 2027 en los diferentes barrios del distrito, con la finalidad de mejorar la circulación vehicular, peatonal y brindar mayor seguridad vial en beneficio de las ciudadanas y los ciudadanos.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-29-at-171718-1-AHanA.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4761-continuan-las-obras-del-plan-de-pavimentacion-en-villa-caraza",
+    "fecha": "2026-12-29",
+    "volanta": null,
+    "fuente": "lanus",
+    "slug": "continuan-las-obras-del-plan-de-pavimentacion-en-villa-caraza"
+  },
+  {
     "titulo": "LOS REYES MAGOS LLEGAN A LOS DIFERENTES BARRIOS DE LANÚS",
     "descripcion": "Lanús Gobierno informa que durante el sábado 2, lunes 4 y martes 5 de enero, se llevará adelante la tradicional visita de los Reyes Magos por los diferentes barrios de la ciudad, con la finalidad de que los niños y las niñas puedan acercarse a conocerlos y sacarse una foto.",
     "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-29-at-21225-pm-Ht0ZV.jpeg",
@@ -198,16 +208,6 @@
     "volanta": "Deportes",
     "fuente": "lanus",
     "slug": "se-realiza-la-puesta-en-valor-de-la-cancha-de-hockey-del-parque-central-las-colonias"
-  },
-  {
-    "titulo": "CONTINÚA LA PREINSCRIPCIÓN PARA LA COLONIA DE VERANO 2027",
-    "descripcion": "Lanús Gobierno informa que hasta el lunes 28 de diciembre sigue abierta la preinscripción para que niños y niñas lanusenses, de 6 a 12 años inclusive, puedan participar de la Colonia de Verano 2027 en el distrito, con el objetivo de que disfruten de distintas actividades recreativas por la temporada estival.",
-    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-22-at-110821-1-rpliT.jpeg",
-    "urlNoticia": "https://www.lanus.gob.ar/noticias/4752-continua-la-preinscripcion-para-la-colonia-de-verano-2027",
-    "fecha": "2026-12-22",
-    "volanta": "Control Comunal",
-    "fuente": "lanus",
-    "slug": "continua-la-preinscripcion-para-la-colonia-de-verano-2027"
   },
   {
     "titulo": "La intendenta Sierra en el encuentro de fin de año de la Unión Industrial de Avellaneda",
@@ -428,6 +428,16 @@
     "volanta": null,
     "fuente": "esteban-echeverria",
     "slug": "monte-grande-continuan-los-trabajos-de-bacheo-en-calles-y-avenidas-2"
+  },
+  {
+    "titulo": "CONTINÚA LA PREINSCRIPCIÓN PARA LA COLONIA DE VERANO 2027",
+    "descripcion": "Lanús Gobierno informa que hasta el lunes 28 de diciembre sigue abierta la preinscripción para que niños y niñas lanusenses, de 6 a 12 años inclusive, puedan participar de la Colonia de Verano 2027 en el distrito, con el objetivo de que disfruten de distintas actividades recreativas por la temporada estival.",
+    "imagenUrl": "https://www.lanus.gob.ar/storage/fichas/imagenes/whatsapp-image-2026-12-22-at-110821-1-rpliT.jpeg",
+    "urlNoticia": "https://www.lanus.gob.ar/noticias/4752-continua-la-preinscripcion-para-la-colonia-de-verano-2027",
+    "fecha": "2026-12-22",
+    "volanta": "Control Comunal",
+    "fuente": "lanus",
+    "slug": "continua-la-preinscripcion-para-la-colonia-de-verano-2027"
   },
   {
     "titulo": "LLEGA UNA NUEVA EDICIÓN DEL PUNTO DE CASTRACIÓN ITINERANTE",
